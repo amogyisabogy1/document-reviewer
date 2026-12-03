@@ -6,8 +6,8 @@ tradeoffs.
 
 ## Run it
 
-Needs Node 22.18+ and Python 3.9+. Reading scanned PDFs that you upload uses Apple Vision OCR, so it needs macOS
-(with the Xcode command line tools); everything else runs anywhere.
+Needs Node 22.18+ and Python 3.9+. Tested on macOS. Reading scanned PDFs that you upload uses Apple Vision OCR,
+which needs macOS with the Xcode command line tools.
 
 ```sh
 npm ci
