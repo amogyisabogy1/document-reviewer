@@ -1,0 +1,371 @@
+{
+  "runId": "08ca3cf0-7ec4-4597-85ce-c9a7b78c4486",
+  "reviewId": "stability-protocols",
+  "model": "mock",
+  "startedAt": "2026-12-01T01:16:18.694Z",
+  "scope": {
+    "confirmed": true,
+    "note": "5 bundles, 19 documents",
+    "units": [
+      "STP-TLV-001",
+      "STP-ZPR-002",
+      "STP-NXF-003",
+      "STP-RVS-004",
+      "STP-TLV-005"
+    ]
+  },
+  "rows": [
+    {
+      "rowId": "STP-NXF-003",
+      "unitId": "STP-NXF-003"
+    },
+    {
+      "rowId": "STP-RVS-004",
+      "unitId": "STP-RVS-004"
+    },
+    {
+      "rowId": "STP-TLV-001",
+      "unitId": "STP-TLV-001"
+    },
+    {
+      "rowId": "STP-TLV-005",
+      "unitId": "STP-TLV-005"
+    },
+    {
+      "rowId": "STP-ZPR-002",
+      "unitId": "STP-ZPR-002"
+    }
+  ],
+  "splitCells": {},
+  "cells": {
+    "STP-NXF-003": {
+      "timepoints": {
+        "value": {
+          "columns": [
+            "text"
+          ],
+          "rows": [
+            [
+              "Condition Timepoints"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-NXF-003",
+            "docVersion": "1.0",
+            "chunkId": "STP-NXF-003@1.0#p1.c2",
+            "page": 1,
+            "charStart": 696,
+            "charEnd": 716,
+            "quote": "Condition Timepoints",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 995
+      }
+    },
+    "STP-RVS-004": {
+      "timepoints": {
+        "value": {
+          "columns": [
+            "text"
+          ],
+          "rows": [
+            [
+              "Condition Timepoints"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-RVS-004",
+            "docVersion": "1.0",
+            "chunkId": "STP-RVS-004@1.0#p1.c2",
+            "page": 1,
+            "charStart": 733,
+            "charEnd": 753,
+            "quote": "Condition Timepoints",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 767
+      }
+    },
+    "STP-TLV-001": {
+      "timepoints": {
+        "value": {
+          "columns": [
+            "text"
+          ],
+          "rows": [
+            [
+              "Condition Timepoints"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-TLV-001",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-001@1.0#p1.c1",
+            "page": 1,
+            "charStart": 626,
+            "charEnd": 646,
+            "quote": "Condition Timepoints",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 964
+      }
+    },
+    "STP-TLV-005": {
+      "timepoints": {
+        "value": {
+          "columns": [
+            "text"
+          ],
+          "rows": [
+            [
+              "Condition Timepoints"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-TLV-005",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-005@1.0#p1.c1",
+            "page": 1,
+            "charStart": 611,
+            "charEnd": 631,
+            "quote": "Condition Timepoints",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 701
+      }
+    },
+    "STP-ZPR-002": {
+      "timepoints": {
+        "value": {
+          "columns": [
+            "text"
+          ],
+          "rows": [
+            [
+              "Condition Timepoints"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-ZPR-002",
+            "docVersion": "1.0",
+            "chunkId": "STP-ZPR-002@1.0#p1.c2",
+            "page": 1,
+            "charStart": 714,
+            "charEnd": 734,
+            "quote": "Condition Timepoints",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 840
+      }
+    }
+  },
+  "jobs": [
+    {
+      "runId": "08ca3cf0-7ec4-4597-85ce-c9a7b78c4486",
+      "rowId": "STP-NXF-003",
+      "questionId": "timepoints",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "669cdf21b788c63aaec133eace9ff20b10ffe57502537510efea18fb7b37f3a2"
+    },
+    {
+      "runId": "08ca3cf0-7ec4-4597-85ce-c9a7b78c4486",
+      "rowId": "STP-RVS-004",
+      "questionId": "timepoints",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "634e758722d825e8a34d372e918f36b703358649edcac2aaf982e4dc3a1fe651"
+    },
+    {
+      "runId": "08ca3cf0-7ec4-4597-85ce-c9a7b78c4486",
+      "rowId": "STP-TLV-001",
+      "questionId": "timepoints",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "69cc26ffcf17cd68b6f9c86b145ae100dfb7bf3249cb74e6ff8426c67ec83325"
+    },
+    {
+      "runId": "08ca3cf0-7ec4-4597-85ce-c9a7b78c4486",
+      "rowId": "STP-TLV-005",
+      "questionId": "timepoints",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "db93bf4b6041b6cc02acc8ca3c7bb294c0e39ec60da4ccf793f3028e861d1e9f"
+    },
+    {
+      "runId": "08ca3cf0-7ec4-4597-85ce-c9a7b78c4486",
+      "rowId": "STP-ZPR-002",
+      "questionId": "timepoints",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "b091cdcdc2deb7fba96dfddb7676efb89808d147632b9e33069fcd63b69353dc"
+    }
+  ],
+  "attempts": {
+    "STP-NXF-003|timepoints": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 995,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "text"
+            ],
+            "rows": [
+              [
+                "Condition Timepoints"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-NXF-003@1.0#p1.c2",
+              "quote": "Condition Timepoints"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-RVS-004|timepoints": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 767,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "text"
+            ],
+            "rows": [
+              [
+                "Condition Timepoints"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-RVS-004@1.0#p1.c2",
+              "quote": "Condition Timepoints"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-001|timepoints": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 964,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "text"
+            ],
+            "rows": [
+              [
+                "Condition Timepoints"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-TLV-001@1.0#p1.c1",
+              "quote": "Condition Timepoints"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-005|timepoints": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 701,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "text"
+            ],
+            "rows": [
+              [
+                "Condition Timepoints"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-TLV-005@1.0#p1.c1",
+              "quote": "Condition Timepoints"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-ZPR-002|timepoints": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 840,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "text"
+            ],
+            "rows": [
+              [
+                "Condition Timepoints"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-ZPR-002@1.0#p1.c2",
+              "quote": "Condition Timepoints"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ]
+  }
+}

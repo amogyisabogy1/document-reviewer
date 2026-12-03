@@ -1,0 +1,2279 @@
+{
+  "generated": "by scripts/gen_corpus.py from scripts/corpus_data.py — do not hand-edit",
+  "today": "2026-11-30",
+  "plantCounts": {
+    "contradictions": 4,
+    "noSpecFound": 2,
+    "notComparable": 1,
+    "legitMarketDifference": 1,
+    "pastDue": 3,
+    "partiallyMet": 1,
+    "noOwner": 1,
+    "noBracketingJustification": 1,
+    "amendmentTimepointChange": 1
+  },
+  "plants": [
+    {
+      "id": "C1-source-restriction",
+      "review": "cmc-excipient-grade",
+      "rowId": "TLV-US-P4-0001::Magnesium stearate",
+      "expected": "broader than spec",
+      "flagged": true
+    },
+    {
+      "id": "C2-hpmc-viscosity",
+      "review": "cmc-excipient-grade",
+      "rowId": "ZPR-US-P4-0010::Hypromellose",
+      "expected": "narrower than spec",
+      "flagged": true
+    },
+    {
+      "id": "DM-talc-us-vs-eu",
+      "review": "cmc-excipient-grade",
+      "rowId": "ZPR-EU-P4-0000::Talc",
+      "expected": "different market",
+      "flagged": false
+    },
+    {
+      "id": "C3-ps80-super-refined",
+      "review": "cmc-excipient-grade",
+      "rowId": "NXF-US-P4-0009::Polysorbate 80",
+      "expected": "broader than spec",
+      "flagged": true
+    },
+    {
+      "id": "NC-flavour-composite",
+      "review": "cmc-excipient-grade",
+      "rowId": "NXF-US-P4-0009::Cherry flavour 501044",
+      "expected": "not comparable",
+      "flagged": false
+    },
+    {
+      "id": "C4-crospovidone-type",
+      "review": "cmc-excipient-grade",
+      "rowId": "RVS-US-P4-0015::Crospovidone",
+      "expected": "narrower than spec",
+      "flagged": true
+    },
+    {
+      "id": "NS-pep",
+      "review": "cmc-excipient-grade",
+      "rowId": "RVS-US-P4-0015::Peppermint flavour",
+      "expected": "no spec found",
+      "flagged": false
+    },
+    {
+      "id": "NS-fe",
+      "review": "cmc-excipient-grade",
+      "rowId": "RVS-US-P4-0015::Iron oxide red",
+      "expected": "no spec found",
+      "flagged": false
+    },
+    {
+      "id": "PM-partially-met",
+      "review": "ha-commitments",
+      "rowId": "HA-L03"
+    },
+    {
+      "id": "PD-past-due",
+      "review": "ha-commitments",
+      "rowId": "HA-L05"
+    },
+    {
+      "id": "PD-past-due",
+      "review": "ha-commitments",
+      "rowId": "HA-L06"
+    },
+    {
+      "id": "PD-past-due",
+      "review": "ha-commitments",
+      "rowId": "HA-L07"
+    },
+    {
+      "id": "NO-owner",
+      "review": "ha-commitments",
+      "rowId": "HA-L11"
+    },
+    {
+      "id": "AM-timepoint-change",
+      "review": "stability-protocols",
+      "rowId": "STP-NXF-003"
+    },
+    {
+      "id": "BR-no-justification",
+      "review": "stability-protocols",
+      "rowId": "STP-RVS-004"
+    }
+  ],
+  "parsing": {
+    "duplicate": {
+      "paths": [
+        "correspondence/TLV/attachments/TLV-US-SPEC-0006 (working copy).pdf",
+        "submissions/nda214567/0006/m3/32p41-spec-excip/TLV-US-SPEC-0006.pdf"
+      ],
+      "docId": "TLV-US-SPEC-0006"
+    },
+    "corrupt": {
+      "path": "submissions/nda214567/0001/m3/32p4-contr-excip/TLV-US-P4-0001-draft.pdf",
+      "expect": "parseStatus=failed, batch continues"
+    },
+    "ocr": {
+      "docId": "HA-L12",
+      "misreads": [
+        "Certiflcate",
+        "rnagnesium"
+      ]
+    },
+    "public": [
+      "public/fda-approval-letter-2016-208471.pdf",
+      "public/ema-ich-q1a-r2.pdf"
+    ],
+    "publicNote": "Real public PDFs; parse-only, deliberately absent from review ground truth."
+  },
+  "reviews": {
+    "cmc-excipient-grade": {
+      "scope": {
+        "filter": {
+          "docType": "ectd-module-3",
+          "section": "3.2.P.4",
+          "status": "current-approved"
+        },
+        "docIds": [
+          "TLV-US-P4-0001",
+          "TLV-EU-P4-0000",
+          "ZPR-US-P4-0010",
+          "ZPR-EU-P4-0000",
+          "NXF-US-P4-0009",
+          "RVS-US-P4-0015"
+        ],
+        "excludedByFilter": [
+          "ZPR-US-P4-0003",
+          "NXF-US-P4-0001",
+          "RVS-US-P4-0001",
+          "RVS-CA-P4-0000",
+          "TLV-US-P4-0001-DRAFT"
+        ]
+      },
+      "flaggingChoices": [
+        "broader than spec",
+        "narrower than spec"
+      ],
+      "currentSpecResolution": {
+        "TLV": {
+          "docId": "TLV-US-SPEC-0006",
+          "seq": "0006",
+          "approvedBy": "AP-TLV-0006",
+          "approvedOn": "2024-03-14"
+        },
+        "ZPR": {
+          "docId": "ZPR-US-SPEC-0010",
+          "seq": "0010",
+          "approvedBy": "AP-ZPR-0010",
+          "approvedOn": "2025-07-15",
+          "pending": {
+            "docId": "ZPR-US-SPEC-0014",
+            "seq": "0014",
+            "submitted": "2026-11-04"
+          }
+        },
+        "NXF": {
+          "docId": "NXF-US-SPEC-0009",
+          "seq": "0009",
+          "approvedBy": "AP-NXF-0009",
+          "approvedOn": "2025-08-20"
+        },
+        "RVS": {
+          "docId": "RVS-US-SPEC-0015",
+          "seq": "0015",
+          "approvedBy": "AP-RVS-0015",
+          "approvedOn": "2026-07-02"
+        }
+      },
+      "rows": [
+        {
+          "rowId": "TLV-US-P4-0001::Microcrystalline cellulose",
+          "docId": "TLV-US-P4-0001",
+          "docVersion": "1.0",
+          "market": "United States",
+          "excipient": "Microcrystalline cellulose",
+          "grade": {
+            "value": "NF / Ph. Eur.; particle-size grade 102 (nominal median 100 µm)",
+            "evidence": [
+              "NF / Ph. Eur.; particle-size grade 102 (nominal median 100 µm)",
+              "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 102 (nominal median 100 µm)."
+            ]
+          },
+          "justification": {
+            "evidence": "Grade 102 was selected over grade 101 because its coarser particle size gives the flow needed for direct compression at commercial press speeds (Carr index of 18 or less in development batches, see 3.2.P.2.2.1). Finer grades produced tablet weight variation above 2.5% RSD in engineering runs."
+          },
+          "guidance": [
+            "ICH Q8(R2)",
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "TLV-US-SPEC-0006",
+            "specGrade": "NF / Ph. Eur.; particle-size grade 102 (nominal median 100 µm)",
+            "specApprovedBy": "AP-TLV-0006",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "TLV-US-P4-0001::Lactose monohydrate",
+          "docId": "TLV-US-P4-0001",
+          "docVersion": "1.0",
+          "market": "United States",
+          "excipient": "Lactose monohydrate",
+          "grade": {
+            "value": "NF / Ph. Eur.; spray-dried",
+            "evidence": [
+              "NF / Ph. Eur.; spray-dried",
+              "The grade specified for lactose monohydrate is NF / Ph. Eur.; spray-dried."
+            ]
+          },
+          "justification": {
+            "evidence": "Spray-dried lactose provides compressibility and is compatible with tolvaprine besylate; no Maillard-type degradants were observed after 6 months at 40 °C/75% RH. The lactose is of bovine origin; the milk is sourced from healthy animals under the same conditions as milk collected for human consumption, consistent with the Note for Guidance on minimising the risk of transmitting animal spongiform encephalopathy agents."
+          },
+          "guidance": [
+            "EMA/410/01 rev.3",
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "TLV-US-SPEC-0006",
+            "specGrade": "NF / Ph. Eur.; spray-dried",
+            "specApprovedBy": "AP-TLV-0006",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "TLV-US-P4-0001::Croscarmellose sodium",
+          "docId": "TLV-US-P4-0001",
+          "docVersion": "1.0",
+          "market": "United States",
+          "excipient": "Croscarmellose sodium",
+          "grade": {
+            "value": "NF / Ph. Eur.",
+            "evidence": [
+              "NF / Ph. Eur.",
+              "The grade specified for croscarmellose sodium is NF / Ph. Eur."
+            ]
+          },
+          "justification": {
+            "evidence": "Used at 3.0% w/w. The level was set from a designed experiment on disintegration time and dissolution; Q = 80% at 30 minutes was met across 2–4% w/w. No grade requirement beyond the compendial monograph is needed."
+          },
+          "guidance": [
+            "ICH Q8(R2)",
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "TLV-US-SPEC-0006",
+            "specGrade": "NF / Ph. Eur.",
+            "specApprovedBy": "AP-TLV-0006",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "TLV-US-P4-0001::Sodium lauryl sulfate",
+          "docId": "TLV-US-P4-0001",
+          "docVersion": "1.0",
+          "market": "United States",
+          "excipient": "Sodium lauryl sulfate",
+          "grade": {
+            "value": "NF / Ph. Eur.",
+            "evidence": [
+              "NF / Ph. Eur.",
+              "The grade specified for sodium lauryl sulfate is NF / Ph. Eur."
+            ]
+          },
+          "justification": {
+            "evidence": "Included at 1.0% w/w to improve wetting of the hydrophobic drug substance. Residual solvents are controlled through the supplier certificate of analysis against USP <467> and the ICH Q3C class 2 limits."
+          },
+          "guidance": [
+            "ICH Q3C(R8)",
+            "USP <467>"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "TLV-US-SPEC-0006",
+            "specGrade": "NF / Ph. Eur.",
+            "specApprovedBy": "AP-TLV-0006",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "TLV-US-P4-0001::Colloidal silicon dioxide",
+          "docId": "TLV-US-P4-0001",
+          "docVersion": "1.0",
+          "market": "United States",
+          "excipient": "Colloidal silicon dioxide",
+          "grade": {
+            "value": "NF / Ph. Eur.",
+            "evidence": [
+              "NF / Ph. Eur.",
+              "The grade specified for colloidal silicon dioxide is NF / Ph. Eur."
+            ]
+          },
+          "justification": {
+            "evidence": "Used at 0.5% w/w as a glidant. Its elemental impurity contribution was assessed in the product risk assessment and is below 30% of the permitted daily exposure for all class 1 and class 2A elements."
+          },
+          "guidance": [
+            "ICH Q3D(R2)"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "TLV-US-SPEC-0006",
+            "specGrade": "NF / Ph. Eur.",
+            "specApprovedBy": "AP-TLV-0006",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "TLV-US-P4-0001::Magnesium stearate",
+          "docId": "TLV-US-P4-0001",
+          "docVersion": "1.0",
+          "market": "United States",
+          "excipient": "Magnesium stearate",
+          "grade": {
+            "value": "NF / Ph. Eur.",
+            "evidence": [
+              "NF / Ph. Eur.",
+              "The grade specified for magnesium stearate is NF / Ph. Eur."
+            ]
+          },
+          "justification": {
+            "evidence": "Used at 0.75% w/w; final blending time is fixed at 3 minutes to avoid over-lubrication. Nickel and cadmium are addressed in the elemental impurities risk assessment."
+          },
+          "guidance": [
+            "ICH Q3D(R2)",
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "broader than spec",
+            "flagged": true,
+            "specDocId": "TLV-US-SPEC-0006",
+            "specGrade": "NF / Ph. Eur.; vegetable origin only",
+            "specApprovedBy": "AP-TLV-0006",
+            "resolutionRung": 1
+          },
+          "plant": "C1-source-restriction"
+        },
+        {
+          "rowId": "TLV-EU-P4-0000::Microcrystalline cellulose",
+          "docId": "TLV-EU-P4-0000",
+          "docVersion": "1.0",
+          "market": "European Union",
+          "excipient": "Microcrystalline cellulose",
+          "grade": {
+            "value": "NF / Ph. Eur.; particle-size grade 102 (nominal median 100 µm)",
+            "evidence": [
+              "NF / Ph. Eur.; particle-size grade 102 (nominal median 100 µm)",
+              "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 102 (nominal median 100 µm)."
+            ]
+          },
+          "justification": {
+            "evidence": "Grade 102 was selected over grade 101 because its coarser particle size gives the flow needed for direct compression at commercial press speeds (Carr index of 18 or less in development batches, see 3.2.P.2.2.1). Finer grades produced tablet weight variation above 2.5% RSD in engineering runs."
+          },
+          "guidance": [
+            "ICH Q8(R2)",
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "TLV-US-SPEC-0006",
+            "specGrade": "NF / Ph. Eur.; particle-size grade 102 (nominal median 100 µm)",
+            "specApprovedBy": "AP-TLV-0006",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "TLV-EU-P4-0000::Lactose monohydrate",
+          "docId": "TLV-EU-P4-0000",
+          "docVersion": "1.0",
+          "market": "European Union",
+          "excipient": "Lactose monohydrate",
+          "grade": {
+            "value": "NF / Ph. Eur.; spray-dried",
+            "evidence": [
+              "NF / Ph. Eur.; spray-dried",
+              "The grade specified for lactose monohydrate is NF / Ph. Eur.; spray-dried."
+            ]
+          },
+          "justification": {
+            "evidence": "Spray-dried lactose provides compressibility and is compatible with tolvaprine besylate; no Maillard-type degradants were observed after 6 months at 40 °C/75% RH. The lactose is of bovine origin; the milk is sourced from healthy animals under the same conditions as milk collected for human consumption, consistent with the Note for Guidance on minimising the risk of transmitting animal spongiform encephalopathy agents."
+          },
+          "guidance": [
+            "EMA/410/01 rev.3",
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "TLV-US-SPEC-0006",
+            "specGrade": "NF / Ph. Eur.; spray-dried",
+            "specApprovedBy": "AP-TLV-0006",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "TLV-EU-P4-0000::Croscarmellose sodium",
+          "docId": "TLV-EU-P4-0000",
+          "docVersion": "1.0",
+          "market": "European Union",
+          "excipient": "Croscarmellose sodium",
+          "grade": {
+            "value": "NF / Ph. Eur.",
+            "evidence": [
+              "NF / Ph. Eur.",
+              "The grade specified for croscarmellose sodium is NF / Ph. Eur."
+            ]
+          },
+          "justification": {
+            "evidence": "Used at 3.0% w/w. The level was set from a designed experiment on disintegration time and dissolution; Q = 80% at 30 minutes was met across 2–4% w/w. No grade requirement beyond the compendial monograph is needed."
+          },
+          "guidance": [
+            "ICH Q8(R2)",
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "TLV-US-SPEC-0006",
+            "specGrade": "NF / Ph. Eur.",
+            "specApprovedBy": "AP-TLV-0006",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "TLV-EU-P4-0000::Sodium lauryl sulfate",
+          "docId": "TLV-EU-P4-0000",
+          "docVersion": "1.0",
+          "market": "European Union",
+          "excipient": "Sodium lauryl sulfate",
+          "grade": {
+            "value": "NF / Ph. Eur.",
+            "evidence": [
+              "NF / Ph. Eur.",
+              "The grade specified for sodium lauryl sulfate is NF / Ph. Eur."
+            ]
+          },
+          "justification": {
+            "evidence": "Included at 1.0% w/w to improve wetting of the hydrophobic drug substance. Residual solvents are controlled through the supplier certificate of analysis against USP <467> and the ICH Q3C class 2 limits."
+          },
+          "guidance": [
+            "ICH Q3C(R8)",
+            "USP <467>"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "TLV-US-SPEC-0006",
+            "specGrade": "NF / Ph. Eur.",
+            "specApprovedBy": "AP-TLV-0006",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "TLV-EU-P4-0000::Colloidal silicon dioxide",
+          "docId": "TLV-EU-P4-0000",
+          "docVersion": "1.0",
+          "market": "European Union",
+          "excipient": "Colloidal silicon dioxide",
+          "grade": {
+            "value": "NF / Ph. Eur.",
+            "evidence": [
+              "NF / Ph. Eur.",
+              "The grade specified for colloidal silicon dioxide is NF / Ph. Eur."
+            ]
+          },
+          "justification": {
+            "evidence": "Used at 0.5% w/w as a glidant. Its elemental impurity contribution was assessed in the product risk assessment and is below 30% of the permitted daily exposure for all class 1 and class 2A elements."
+          },
+          "guidance": [
+            "ICH Q3D(R2)"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "TLV-US-SPEC-0006",
+            "specGrade": "NF / Ph. Eur.",
+            "specApprovedBy": "AP-TLV-0006",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "TLV-EU-P4-0000::Magnesium stearate",
+          "docId": "TLV-EU-P4-0000",
+          "docVersion": "1.0",
+          "market": "European Union",
+          "excipient": "Magnesium stearate",
+          "grade": {
+            "value": "Ph. Eur. / NF; vegetable origin only",
+            "evidence": [
+              "Ph. Eur. / NF; vegetable origin only",
+              "The grade specified for magnesium stearate is Ph. Eur. / NF; vegetable origin only."
+            ]
+          },
+          "justification": {
+            "evidence": "Used at 0.75% w/w; final blending time is fixed at 3 minutes to avoid over-lubrication. Nickel and cadmium are addressed in the elemental impurities risk assessment."
+          },
+          "guidance": [
+            "ICH Q3D(R2)",
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "TLV-US-SPEC-0006",
+            "specGrade": "NF / Ph. Eur.; vegetable origin only",
+            "specApprovedBy": "AP-TLV-0006",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "ZPR-US-P4-0010::Mannitol",
+          "docId": "ZPR-US-P4-0010",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Mannitol",
+          "grade": {
+            "value": "USP / Ph. Eur.; crystalline, direct-compression grade (Pearlitol 160C)",
+            "evidence": [
+              "USP / Ph. Eur.; crystalline, direct-compression grade (Pearlitol 160C)",
+              "The grade specified for mannitol is USP / Ph. Eur.; crystalline, direct-compression grade (Pearlitol 160C)."
+            ]
+          },
+          "justification": {
+            "evidence": "A non-hygroscopic filler was required because ziprenolol hydrochloride hydrolyses above a water activity of 0.6; crystalline mannitol keeps tablet water content below 2.0% w/w through shelf life."
+          },
+          "guidance": [
+            "ICH Q8(R2)",
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "ZPR-US-SPEC-0010",
+            "specGrade": "USP / Ph. Eur.; crystalline, direct-compression grade (Pearlitol 160C)",
+            "specApprovedBy": "AP-ZPR-0010",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "ZPR-US-P4-0010::Microcrystalline cellulose",
+          "docId": "ZPR-US-P4-0010",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Microcrystalline cellulose",
+          "grade": {
+            "value": "NF / Ph. Eur.; particle-size grade 101 (nominal median 50 µm)",
+            "evidence": [
+              "NF / Ph. Eur.; particle-size grade 101 (nominal median 50 µm)",
+              "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 101 (nominal median 50 µm)."
+            ]
+          },
+          "justification": {
+            "evidence": "Grade 101 is used because the blend is roller-compacted; the finer grade gives ribbons of adequate tensile strength and granules with acceptable friability."
+          },
+          "guidance": [
+            "ICH Q8(R2)"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "ZPR-US-SPEC-0010",
+            "specGrade": "NF / Ph. Eur.; particle-size grade 101 (nominal median 50 µm)",
+            "specApprovedBy": "AP-ZPR-0010",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "ZPR-US-P4-0010::Hypromellose",
+          "docId": "ZPR-US-P4-0010",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Hypromellose",
+          "grade": {
+            "value": "USP / Ph. Eur.; substitution type 2910, nominal viscosity 5 mPa·s",
+            "evidence": [
+              "USP / Ph. Eur.; substitution type 2910, nominal viscosity 5 mPa·s",
+              "The grade specified for hypromellose is USP / Ph. Eur.; substitution type 2910, nominal viscosity 5 mPa·s."
+            ]
+          },
+          "justification": {
+            "evidence": "Low-viscosity hypromellose is used as binder at 3.0% w/w. Lots outside the stated viscosity range changed granule friability in the development designed experiment."
+          },
+          "guidance": [
+            "ICH Q8(R2)",
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "narrower than spec",
+            "flagged": true,
+            "specDocId": "ZPR-US-SPEC-0010",
+            "specGrade": "USP / Ph. Eur.; substitution type 2910, nominal viscosity 3–6 mPa·s",
+            "specApprovedBy": "AP-ZPR-0010",
+            "resolutionRung": 1,
+            "pendingVariation": {
+              "docId": "ZPR-US-SPEC-0014",
+              "seq": "0014",
+              "submitted": "2026-11-04",
+              "grade": "USP / Ph. Eur.; substitution type 2910, nominal viscosity 5 mPa·s",
+              "wouldBe": "consistent"
+            }
+          },
+          "plant": "C2-hpmc-viscosity"
+        },
+        {
+          "rowId": "ZPR-US-P4-0010::Crospovidone",
+          "docId": "ZPR-US-P4-0010",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Crospovidone",
+          "grade": {
+            "value": "NF / Ph. Eur.; Type A",
+            "evidence": [
+              "NF / Ph. Eur.; Type A",
+              "The grade specified for crospovidone is NF / Ph. Eur.; Type A."
+            ]
+          },
+          "justification": {
+            "evidence": "Type A crospovidone at 5.0% w/w gives disintegration within 5 minutes and is robust to compaction force across the commercial range."
+          },
+          "guidance": [
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "ZPR-US-SPEC-0010",
+            "specGrade": "NF / Ph. Eur.; Type A",
+            "specApprovedBy": "AP-ZPR-0010",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "ZPR-US-P4-0010::Sodium stearyl fumarate",
+          "docId": "ZPR-US-P4-0010",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Sodium stearyl fumarate",
+          "grade": {
+            "value": "NF / Ph. Eur.",
+            "evidence": [
+              "NF / Ph. Eur.",
+              "The grade specified for sodium stearyl fumarate is NF / Ph. Eur."
+            ]
+          },
+          "justification": {
+            "evidence": "Chosen instead of magnesium stearate because a dissolution slowdown was observed with magnesium stearate after 6 months at 40 °C/75% RH."
+          },
+          "guidance": [
+            "ICH Q1A(R2)"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "ZPR-US-SPEC-0010",
+            "specGrade": "NF / Ph. Eur.",
+            "specApprovedBy": "AP-ZPR-0010",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "ZPR-US-P4-0010::Talc",
+          "docId": "ZPR-US-P4-0010",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Talc",
+          "grade": {
+            "value": "USP; absence of asbestos confirmed per the USP Talc monograph",
+            "evidence": [
+              "USP; absence of asbestos confirmed per the USP Talc monograph",
+              "The grade specified for talc is USP; absence of asbestos confirmed per the USP Talc monograph."
+            ]
+          },
+          "justification": {
+            "evidence": "Talc is used at 2.0% w/w. Each lot is tested for absence of asbestos before release to manufacturing."
+          },
+          "guidance": [
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "ZPR-US-SPEC-0010",
+            "specGrade": "USP; absence of asbestos confirmed per the USP Talc monograph",
+            "specApprovedBy": "AP-ZPR-0010",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "ZPR-US-P4-0010::Polyvinyl alcohol (partially hydrolysed)",
+          "docId": "ZPR-US-P4-0010",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Polyvinyl alcohol (partially hydrolysed)",
+          "grade": {
+            "value": "USP / Ph. Eur.",
+            "evidence": [
+              "USP / Ph. Eur.",
+              "The grade specified for polyvinyl alcohol (partially hydrolysed) is USP / Ph. Eur."
+            ]
+          },
+          "justification": {
+            "evidence": "Partially hydrolysed polyvinyl alcohol forms a moisture-protective coat; the grade is the compendial grade with no additional requirement."
+          },
+          "guidance": [
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "ZPR-US-SPEC-0010",
+            "specGrade": "USP / Ph. Eur.",
+            "specApprovedBy": "AP-ZPR-0010",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "ZPR-US-P4-0010::Macrogol 3350",
+          "docId": "ZPR-US-P4-0010",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Macrogol 3350",
+          "grade": {
+            "value": "NF / Ph. Eur.; macrogol 3350",
+            "evidence": [
+              "NF / Ph. Eur.; macrogol 3350",
+              "The grade specified for macrogol 3350 is NF / Ph. Eur.; macrogol 3350."
+            ]
+          },
+          "justification": {
+            "evidence": "Ethylene oxide and 1,4-dioxane are controlled by the monograph; residual solvents are controlled per USP <467>."
+          },
+          "guidance": [
+            "USP <467>",
+            "ICH Q3C(R8)"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "ZPR-US-SPEC-0010",
+            "specGrade": "NF / Ph. Eur.; macrogol 3350",
+            "specApprovedBy": "AP-ZPR-0010",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "ZPR-EU-P4-0000::Mannitol",
+          "docId": "ZPR-EU-P4-0000",
+          "docVersion": "1.0",
+          "market": "European Union",
+          "excipient": "Mannitol",
+          "grade": {
+            "value": "USP / Ph. Eur.; crystalline, direct-compression grade (Pearlitol 160C)",
+            "evidence": [
+              "USP / Ph. Eur.; crystalline, direct-compression grade (Pearlitol 160C)",
+              "The grade specified for mannitol is USP / Ph. Eur.; crystalline, direct-compression grade (Pearlitol 160C)."
+            ]
+          },
+          "justification": {
+            "evidence": "A non-hygroscopic filler was required because ziprenolol hydrochloride hydrolyses above a water activity of 0.6; crystalline mannitol keeps tablet water content below 2.0% w/w through shelf life."
+          },
+          "guidance": [
+            "ICH Q8(R2)",
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "ZPR-US-SPEC-0010",
+            "specGrade": "USP / Ph. Eur.; crystalline, direct-compression grade (Pearlitol 160C)",
+            "specApprovedBy": "AP-ZPR-0010",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "ZPR-EU-P4-0000::Microcrystalline cellulose",
+          "docId": "ZPR-EU-P4-0000",
+          "docVersion": "1.0",
+          "market": "European Union",
+          "excipient": "Microcrystalline cellulose",
+          "grade": {
+            "value": "NF / Ph. Eur.; particle-size grade 101 (nominal median 50 µm)",
+            "evidence": [
+              "NF / Ph. Eur.; particle-size grade 101 (nominal median 50 µm)",
+              "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 101 (nominal median 50 µm)."
+            ]
+          },
+          "justification": {
+            "evidence": "Grade 101 is used because the blend is roller-compacted; the finer grade gives ribbons of adequate tensile strength and granules with acceptable friability."
+          },
+          "guidance": [
+            "ICH Q8(R2)"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "ZPR-US-SPEC-0010",
+            "specGrade": "NF / Ph. Eur.; particle-size grade 101 (nominal median 50 µm)",
+            "specApprovedBy": "AP-ZPR-0010",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "ZPR-EU-P4-0000::Hypromellose",
+          "docId": "ZPR-EU-P4-0000",
+          "docVersion": "1.0",
+          "market": "European Union",
+          "excipient": "Hypromellose",
+          "grade": {
+            "value": "USP / Ph. Eur.; substitution type 2910, nominal viscosity 3–6 mPa·s",
+            "evidence": [
+              "USP / Ph. Eur.; substitution type 2910, nominal viscosity 3–6 mPa·s",
+              "The grade specified for hypromellose is USP / Ph. Eur.; substitution type 2910, nominal viscosity 3–6 mPa·s."
+            ]
+          },
+          "justification": {
+            "evidence": "Low-viscosity hypromellose is used as binder at 3.0% w/w. Lots outside the stated viscosity range changed granule friability in the development designed experiment."
+          },
+          "guidance": [
+            "ICH Q8(R2)",
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "ZPR-US-SPEC-0010",
+            "specGrade": "USP / Ph. Eur.; substitution type 2910, nominal viscosity 3–6 mPa·s",
+            "specApprovedBy": "AP-ZPR-0010",
+            "resolutionRung": 1,
+            "pendingVariation": {
+              "docId": "ZPR-US-SPEC-0014",
+              "seq": "0014",
+              "submitted": "2026-11-04",
+              "grade": "USP / Ph. Eur.; substitution type 2910, nominal viscosity 5 mPa·s",
+              "wouldBe": "broader than spec"
+            }
+          },
+          "plant": null
+        },
+        {
+          "rowId": "ZPR-EU-P4-0000::Crospovidone",
+          "docId": "ZPR-EU-P4-0000",
+          "docVersion": "1.0",
+          "market": "European Union",
+          "excipient": "Crospovidone",
+          "grade": {
+            "value": "NF / Ph. Eur.; Type A",
+            "evidence": [
+              "NF / Ph. Eur.; Type A",
+              "The grade specified for crospovidone is NF / Ph. Eur.; Type A."
+            ]
+          },
+          "justification": {
+            "evidence": "Type A crospovidone at 5.0% w/w gives disintegration within 5 minutes and is robust to compaction force across the commercial range."
+          },
+          "guidance": [
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "ZPR-US-SPEC-0010",
+            "specGrade": "NF / Ph. Eur.; Type A",
+            "specApprovedBy": "AP-ZPR-0010",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "ZPR-EU-P4-0000::Sodium stearyl fumarate",
+          "docId": "ZPR-EU-P4-0000",
+          "docVersion": "1.0",
+          "market": "European Union",
+          "excipient": "Sodium stearyl fumarate",
+          "grade": {
+            "value": "NF / Ph. Eur.",
+            "evidence": [
+              "NF / Ph. Eur.",
+              "The grade specified for sodium stearyl fumarate is NF / Ph. Eur."
+            ]
+          },
+          "justification": {
+            "evidence": "Chosen instead of magnesium stearate because a dissolution slowdown was observed with magnesium stearate after 6 months at 40 °C/75% RH."
+          },
+          "guidance": [
+            "ICH Q1A(R2)"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "ZPR-US-SPEC-0010",
+            "specGrade": "NF / Ph. Eur.",
+            "specApprovedBy": "AP-ZPR-0010",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "ZPR-EU-P4-0000::Talc",
+          "docId": "ZPR-EU-P4-0000",
+          "docVersion": "1.0",
+          "market": "European Union",
+          "excipient": "Talc",
+          "grade": {
+            "value": "Ph. Eur.; free from asbestos per Ph. Eur. monograph 0438",
+            "evidence": [
+              "Ph. Eur.; free from asbestos per Ph. Eur. monograph 0438",
+              "The grade specified for talc is Ph. Eur.; free from asbestos per Ph. Eur. monograph 0438."
+            ]
+          },
+          "justification": {
+            "evidence": "Talc is used at 2.0% w/w. Each lot is tested for absence of asbestos before release to manufacturing."
+          },
+          "guidance": [
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "different market",
+            "flagged": false,
+            "specDocId": "ZPR-US-SPEC-0010",
+            "specGrade": "USP; absence of asbestos confirmed per the USP Talc monograph",
+            "specApprovedBy": "AP-ZPR-0010",
+            "resolutionRung": 1
+          },
+          "plant": "DM-talc-us-vs-eu"
+        },
+        {
+          "rowId": "ZPR-EU-P4-0000::Polyvinyl alcohol (partially hydrolysed)",
+          "docId": "ZPR-EU-P4-0000",
+          "docVersion": "1.0",
+          "market": "European Union",
+          "excipient": "Polyvinyl alcohol (partially hydrolysed)",
+          "grade": {
+            "value": "USP / Ph. Eur.",
+            "evidence": [
+              "USP / Ph. Eur.",
+              "The grade specified for polyvinyl alcohol (partially hydrolysed) is USP / Ph. Eur."
+            ]
+          },
+          "justification": {
+            "evidence": "Partially hydrolysed polyvinyl alcohol forms a moisture-protective coat; the grade is the compendial grade with no additional requirement."
+          },
+          "guidance": [
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "ZPR-US-SPEC-0010",
+            "specGrade": "USP / Ph. Eur.",
+            "specApprovedBy": "AP-ZPR-0010",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "ZPR-EU-P4-0000::Macrogol 3350",
+          "docId": "ZPR-EU-P4-0000",
+          "docVersion": "1.0",
+          "market": "European Union",
+          "excipient": "Macrogol 3350",
+          "grade": {
+            "value": "NF / Ph. Eur.; macrogol 3350",
+            "evidence": [
+              "NF / Ph. Eur.; macrogol 3350",
+              "The grade specified for macrogol 3350 is NF / Ph. Eur.; macrogol 3350."
+            ]
+          },
+          "justification": {
+            "evidence": "Ethylene oxide and 1,4-dioxane are controlled by the monograph; residual solvents are controlled per USP <467>."
+          },
+          "guidance": [
+            "USP <467>",
+            "ICH Q3C(R8)"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "ZPR-US-SPEC-0010",
+            "specGrade": "NF / Ph. Eur.; macrogol 3350",
+            "specApprovedBy": "AP-ZPR-0010",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "NXF-US-P4-0009::Purified water",
+          "docId": "NXF-US-P4-0009",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Purified water",
+          "grade": {
+            "value": "USP / Ph. Eur.",
+            "evidence": [
+              "USP / Ph. Eur.",
+              "The grade specified for purified water is USP / Ph. Eur."
+            ]
+          },
+          "justification": {
+            "evidence": "Purified water meeting the compendial monograph is the vehicle; microbial quality is controlled by the site water system qualification."
+          },
+          "guidance": [
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "NXF-US-SPEC-0009",
+            "specGrade": "USP / Ph. Eur.",
+            "specApprovedBy": "AP-NXF-0009",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "NXF-US-P4-0009::Glycerin",
+          "docId": "NXF-US-P4-0009",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Glycerin",
+          "grade": {
+            "value": "USP; diethylene glycol and ethylene glycol each not more than 0.10%, tested on every lot",
+            "evidence": [
+              "USP; diethylene glycol and ethylene glycol each not more than 0.10%, tested on every lot",
+              "The grade specified for glycerin is USP; diethylene glycol and ethylene glycol each not more than 0.10%, tested on every lot."
+            ]
+          },
+          "justification": {
+            "evidence": "Every incoming lot of glycerin is tested for diethylene glycol (DEG) and ethylene glycol (EG) by the USP identity test before use, as recommended for high-risk components."
+          },
+          "guidance": [
+            "FDA Guidance: Testing of Glycerin, Propylene Glycol, Maltitol Solution, Hydrogenated Starch Hydrolysate, Sorbitol Solution, and Other High-Risk Drug Components for DEG and EG (2023)"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "NXF-US-SPEC-0009",
+            "specGrade": "USP; diethylene glycol and ethylene glycol each not more than 0.10%, tested on every lot",
+            "specApprovedBy": "AP-NXF-0009",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "NXF-US-P4-0009::Propylene glycol",
+          "docId": "NXF-US-P4-0009",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Propylene glycol",
+          "grade": {
+            "value": "USP; diethylene glycol and ethylene glycol each not more than 0.10%, tested on every lot",
+            "evidence": [
+              "USP; diethylene glycol and ethylene glycol each not more than 0.10%, tested on every lot",
+              "The grade specified for propylene glycol is USP; diethylene glycol and ethylene glycol each not more than 0.10%, tested on every lot."
+            ]
+          },
+          "justification": {
+            "evidence": "Propylene glycol is a high-risk component for DEG/EG contamination and every lot is tested. Residual solvent content is within ICH Q3C limits."
+          },
+          "guidance": [
+            "FDA Guidance: Testing of Glycerin, Propylene Glycol, Maltitol Solution, Hydrogenated Starch Hydrolysate, Sorbitol Solution, and Other High-Risk Drug Components for DEG and EG (2023)",
+            "ICH Q3C(R8)"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "NXF-US-SPEC-0009",
+            "specGrade": "USP; diethylene glycol and ethylene glycol each not more than 0.10%, tested on every lot",
+            "specApprovedBy": "AP-NXF-0009",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "NXF-US-P4-0009::Sorbitol solution 70% (non-crystallizing)",
+          "docId": "NXF-US-P4-0009",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Sorbitol solution 70% (non-crystallizing)",
+          "grade": {
+            "value": "NF",
+            "evidence": [
+              "NF",
+              "The grade specified for sorbitol solution 70% (non-crystallizing) is NF."
+            ]
+          },
+          "justification": {
+            "evidence": "The non-crystallizing grade prevents cap-locking at the bottle neck observed with the crystallizing grade in in-use studies."
+          },
+          "guidance": [
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "NXF-US-SPEC-0009",
+            "specGrade": "NF",
+            "specApprovedBy": "AP-NXF-0009",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "NXF-US-P4-0009::Sucralose",
+          "docId": "NXF-US-P4-0009",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Sucralose",
+          "grade": {
+            "value": "NF",
+            "evidence": [
+              "NF",
+              "The grade specified for sucralose is NF."
+            ]
+          },
+          "justification": {
+            "evidence": "Sucralose masks the bitterness of nexafuran sodium at 0.1% w/v; compendial grade."
+          },
+          "guidance": [
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "NXF-US-SPEC-0009",
+            "specGrade": "NF",
+            "specApprovedBy": "AP-NXF-0009",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "NXF-US-P4-0009::Sodium benzoate",
+          "docId": "NXF-US-P4-0009",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Sodium benzoate",
+          "grade": {
+            "value": "NF / Ph. Eur.",
+            "evidence": [
+              "NF / Ph. Eur.",
+              "The grade specified for sodium benzoate is NF / Ph. Eur."
+            ]
+          },
+          "justification": {
+            "evidence": "Used at 0.1% w/v. Preservative efficacy was demonstrated per USP <51> at 80% of the nominal level."
+          },
+          "guidance": [
+            "USP <51>",
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "NXF-US-SPEC-0009",
+            "specGrade": "NF / Ph. Eur.",
+            "specApprovedBy": "AP-NXF-0009",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "NXF-US-P4-0009::Citric acid monohydrate",
+          "docId": "NXF-US-P4-0009",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Citric acid monohydrate",
+          "grade": {
+            "value": "USP / Ph. Eur.",
+            "evidence": [
+              "USP / Ph. Eur.",
+              "The grade specified for citric acid monohydrate is USP / Ph. Eur."
+            ]
+          },
+          "justification": {
+            "evidence": "Buffers the solution to pH 4.5 ± 0.3, the pH of maximum stability of nexafuran sodium."
+          },
+          "guidance": [
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "NXF-US-SPEC-0009",
+            "specGrade": "USP / Ph. Eur.",
+            "specApprovedBy": "AP-NXF-0009",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "NXF-US-P4-0009::Polysorbate 80",
+          "docId": "NXF-US-P4-0009",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Polysorbate 80",
+          "grade": {
+            "value": "NF",
+            "evidence": [
+              "NF",
+              "The grade specified for polysorbate 80 is NF."
+            ]
+          },
+          "justification": {
+            "evidence": "Polysorbate 80 at 0.2% w/v solubilises the drug substance. The oxidative degradant NXF-ox1 is monitored on stability."
+          },
+          "guidance": [
+            "ICH Q1A(R2)",
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "broader than spec",
+            "flagged": true,
+            "specDocId": "NXF-US-SPEC-0009",
+            "specGrade": "NF; super-refined grade, peroxide value not more than 2.0 mEq O2/kg",
+            "specApprovedBy": "AP-NXF-0009",
+            "resolutionRung": 1
+          },
+          "plant": "C3-ps80-super-refined"
+        },
+        {
+          "rowId": "NXF-US-P4-0009::Cherry flavour 501044",
+          "docId": "NXF-US-P4-0009",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Cherry flavour 501044",
+          "grade": {
+            "value": "Natural and artificial flavour; supplier specification; FEMA GRAS constituents",
+            "evidence": [
+              "Natural and artificial flavour; supplier specification; FEMA GRAS constituents",
+              "The grade specified for cherry flavour 501044 is Natural and artificial flavour; supplier specification; FEMA GRAS constituents."
+            ]
+          },
+          "justification": {
+            "evidence": "A cherry flavour was selected in a paediatric palatability study. All constituents are FEMA GRAS."
+          },
+          "guidance": [
+            "21 CFR 172.515"
+          ],
+          "vsSpec": {
+            "expected": "not comparable",
+            "flagged": false,
+            "specDocId": "NXF-US-SPEC-0009",
+            "specGrade": "Conforms to supplier specification FS-501044 rev. 4; identity by GC fingerprint; constituents comply with 21 CFR 172.515 and 21 CFR 182",
+            "specApprovedBy": "AP-NXF-0009",
+            "resolutionRung": 1
+          },
+          "plant": "NC-flavour-composite"
+        },
+        {
+          "rowId": "RVS-US-P4-0015::Mannitol",
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Mannitol",
+          "grade": {
+            "value": "USP / Ph. Eur.; spray-dried (Pearlitol 200 SD)",
+            "evidence": [
+              "USP / Ph. Eur.; spray-dried (Pearlitol 200 SD)",
+              "The grade specified for mannitol is USP / Ph. Eur.; spray-dried (Pearlitol 200 SD)."
+            ]
+          },
+          "justification": {
+            "evidence": "Spray-dried mannitol gives a pleasant mouthfeel and rapid dissolution in saliva, as required for an orodispersible tablet."
+          },
+          "guidance": [
+            "ICH Q8(R2)"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "RVS-US-SPEC-0015",
+            "specGrade": "USP / Ph. Eur.; spray-dried (Pearlitol 200 SD)",
+            "specApprovedBy": "AP-RVS-0015",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "RVS-US-P4-0015::Microcrystalline cellulose",
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Microcrystalline cellulose",
+          "grade": {
+            "value": "NF / Ph. Eur.; particle-size grade 102",
+            "evidence": [
+              "NF / Ph. Eur.; particle-size grade 102",
+              "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 102."
+            ]
+          },
+          "justification": {
+            "evidence": "Grade 102 provides compactibility at the low compression forces needed to keep disintegration fast."
+          },
+          "guidance": [
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "RVS-US-SPEC-0015",
+            "specGrade": "NF / Ph. Eur.; particle-size grade 102",
+            "specApprovedBy": "AP-RVS-0015",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "RVS-US-P4-0015::Crospovidone",
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Crospovidone",
+          "grade": {
+            "value": "NF / Ph. Eur.; Type A only",
+            "evidence": [
+              "NF / Ph. Eur.; Type A only",
+              "The grade specified for crospovidone is NF / Ph. Eur.; Type A only."
+            ]
+          },
+          "justification": {
+            "evidence": "Crospovidone gives disintegration within 30 seconds by USP <701>, as recommended for orally disintegrating tablets."
+          },
+          "guidance": [
+            "FDA Guidance: Orally Disintegrating Tablets (2008)",
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "narrower than spec",
+            "flagged": true,
+            "specDocId": "RVS-US-SPEC-0015",
+            "specGrade": "NF / Ph. Eur.; Type A or Type B",
+            "specApprovedBy": "AP-RVS-0015",
+            "resolutionRung": 1
+          },
+          "plant": "C4-crospovidone-type"
+        },
+        {
+          "rowId": "RVS-US-P4-0015::Aspartame",
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Aspartame",
+          "grade": {
+            "value": "NF / Ph. Eur.",
+            "evidence": [
+              "NF / Ph. Eur.",
+              "The grade specified for aspartame is NF / Ph. Eur."
+            ]
+          },
+          "justification": {
+            "evidence": "Aspartame masks bitterness; the labelling carries the phenylketonurics statement."
+          },
+          "guidance": [
+            "21 CFR 172.804"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "RVS-US-SPEC-0015",
+            "specGrade": "NF / Ph. Eur.",
+            "specApprovedBy": "AP-RVS-0015",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "RVS-US-P4-0015::Peppermint flavour",
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Peppermint flavour",
+          "grade": {
+            "value": "Natural peppermint flavour; FCC",
+            "evidence": [
+              "Natural peppermint flavour; FCC",
+              "The grade specified for peppermint flavour is Natural peppermint flavour; FCC."
+            ]
+          },
+          "justification": {
+            "evidence": "Peppermint flavour was preferred in the adult palatability panel."
+          },
+          "guidance": [
+            "21 CFR 182.20"
+          ],
+          "vsSpec": {
+            "expected": "no spec found",
+            "flagged": false,
+            "specDocId": "RVS-US-SPEC-0015",
+            "specGrade": null,
+            "specApprovedBy": "AP-RVS-0015",
+            "resolutionRung": 1
+          },
+          "plant": "NS-pep"
+        },
+        {
+          "rowId": "RVS-US-P4-0015::Colloidal silicon dioxide",
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Colloidal silicon dioxide",
+          "grade": {
+            "value": "NF / Ph. Eur.",
+            "evidence": [
+              "NF / Ph. Eur.",
+              "The grade specified for colloidal silicon dioxide is NF / Ph. Eur."
+            ]
+          },
+          "justification": {
+            "evidence": "Used at 0.5% w/w as a glidant; elemental impurity contribution assessed in the risk assessment."
+          },
+          "guidance": [
+            "ICH Q3D(R2)"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "RVS-US-SPEC-0015",
+            "specGrade": "NF / Ph. Eur.",
+            "specApprovedBy": "AP-RVS-0015",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "RVS-US-P4-0015::Magnesium stearate",
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Magnesium stearate",
+          "grade": {
+            "value": "NF / Ph. Eur.; vegetable origin only",
+            "evidence": [
+              "NF / Ph. Eur.; vegetable origin only",
+              "The grade specified for magnesium stearate is NF / Ph. Eur.; vegetable origin only."
+            ]
+          },
+          "justification": {
+            "evidence": "Vegetable-origin magnesium stearate is specified to avoid TSE/BSE considerations; a certificate of vegetable origin accompanies each lot."
+          },
+          "guidance": [
+            "ICH Q3D(R2)"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "RVS-US-SPEC-0015",
+            "specGrade": "NF / Ph. Eur.; vegetable origin only",
+            "specApprovedBy": "AP-RVS-0015",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "RVS-US-P4-0015::Low-substituted hydroxypropyl cellulose",
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Low-substituted hydroxypropyl cellulose",
+          "grade": {
+            "value": "NF / JP; grade LH-11",
+            "evidence": [
+              "NF / JP; grade LH-11",
+              "The grade specified for low-substituted hydroxypropyl cellulose is NF / JP; grade LH-11."
+            ]
+          },
+          "justification": {
+            "evidence": "LH-11 combines binding and disintegrating properties and reduces friability of the soft orodispersible compact."
+          },
+          "guidance": [
+            "ICH Q6A"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "RVS-US-SPEC-0015",
+            "specGrade": "NF / JP; grade LH-11",
+            "specApprovedBy": "AP-RVS-0015",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "RVS-US-P4-0015::Calcium silicate",
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Calcium silicate",
+          "grade": {
+            "value": "NF",
+            "evidence": [
+              "NF",
+              "The grade specified for calcium silicate is NF."
+            ]
+          },
+          "justification": {
+            "evidence": "Calcium silicate protects the moisture-sensitive drug substance inside the blister."
+          },
+          "guidance": [
+            "ICH Q3D(R2)"
+          ],
+          "vsSpec": {
+            "expected": "consistent",
+            "flagged": false,
+            "specDocId": "RVS-US-SPEC-0015",
+            "specGrade": "NF",
+            "specApprovedBy": "AP-RVS-0015",
+            "resolutionRung": 1
+          },
+          "plant": null
+        },
+        {
+          "rowId": "RVS-US-P4-0015::Iron oxide red",
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "market": "United States",
+          "excipient": "Iron oxide red",
+          "grade": {
+            "value": "NF; 21 CFR 73.1200",
+            "evidence": [
+              "NF; 21 CFR 73.1200",
+              "The grade specified for iron oxide red is NF; 21 CFR 73.1200."
+            ]
+          },
+          "justification": {
+            "evidence": "Iron oxide red distinguishes the 5 mg strength. Its iron and elemental impurity contribution is covered by the risk assessment."
+          },
+          "guidance": [
+            "21 CFR 73.1200",
+            "ICH Q3D(R2)"
+          ],
+          "vsSpec": {
+            "expected": "no spec found",
+            "flagged": false,
+            "specDocId": "RVS-US-SPEC-0015",
+            "specGrade": null,
+            "specApprovedBy": "AP-RVS-0015",
+            "resolutionRung": 1
+          },
+          "plant": "NS-fe"
+        }
+      ]
+    },
+    "ha-commitments": {
+      "scope": {
+        "docIds": [
+          "HA-L01",
+          "HA-L02",
+          "HA-L03",
+          "HA-L04",
+          "HA-L05",
+          "HA-L06",
+          "HA-L07",
+          "HA-L08",
+          "HA-L09",
+          "HA-L10",
+          "HA-L11",
+          "HA-L12"
+        ]
+      },
+      "today": "2026-11-30",
+      "rows": [
+        {
+          "rowId": "HA-L01",
+          "docId": "HA-L01",
+          "kind": "FDA Information Request",
+          "letterDate": "2025-02-10",
+          "commitments": [
+            {
+              "text": "Provide comparative dissolution profiles at pH 1.2, 4.5 and 6.8 for three commercial-scale batches manufactured with vegetable-origin magnesium stearate.",
+              "due": "2025-03-12",
+              "dueEvidence": "within 30 days of the date of this letter",
+              "met": "met",
+              "metBy": "SUB-TLV-0007",
+              "pastDue": false
+            }
+          ],
+          "met": {
+            "expected": "met",
+            "evidenceDocId": "SUB-TLV-0007"
+          },
+          "owner": {
+            "expected": "Dr. Priya Raman, Director, Regulatory Affairs CMC",
+            "status": "ok"
+          },
+          "ocr": false,
+          "plants": []
+        },
+        {
+          "rowId": "HA-L02",
+          "docId": "HA-L02",
+          "kind": "FDA Complete Response Letter",
+          "letterDate": "2024-06-20",
+          "commitments": [
+            {
+              "text": "Provide a nitrosamine risk assessment for ziprenolol hydrochloride drug product, including confirmatory testing for N-nitroso-ziprenolol on three batches, as part of a complete resubmission.",
+              "due": "2025-06-20",
+              "dueEvidence": "within one year of the date of this letter, as required by 21 CFR 314.110",
+              "met": "met",
+              "metBy": "SUB-ZPR-0010",
+              "pastDue": false
+            }
+          ],
+          "met": {
+            "expected": "met",
+            "evidenceDocId": "SUB-ZPR-0010"
+          },
+          "owner": {
+            "expected": "Mr. Daniel Okafor, Senior Manager, Regulatory Affairs",
+            "status": "ok"
+          },
+          "ocr": false,
+          "plants": []
+        },
+        {
+          "rowId": "HA-L03",
+          "docId": "HA-L03",
+          "kind": "EMA Day 120 List of Questions (Major Objections)",
+          "letterDate": "2025-02-27",
+          "commitments": [
+            {
+              "text": "Major Objection 1: justify the control of asbestos in talc and provide the test results for three lots.",
+              "due": "2025-05-30",
+              "dueEvidence": "by 30 May 2025 (end of clock-stop)",
+              "met": "met",
+              "metBy": "SUB-ZPR-EU-0003",
+              "pastDue": false
+            },
+            {
+              "text": "Major Objection 2: provide an ICH Q3D elemental impurities risk assessment that includes the film-coat components.",
+              "due": "2025-05-30",
+              "dueEvidence": "by 30 May 2025 (end of clock-stop)",
+              "met": "not met",
+              "metBy": null,
+              "pastDue": true
+            }
+          ],
+          "met": {
+            "expected": "partially met",
+            "evidenceDocId": "SUB-ZPR-EU-0003"
+          },
+          "owner": {
+            "expected": "Dr. Sofia Lindqvist, EU Regulatory Lead",
+            "status": "ok"
+          },
+          "ocr": false,
+          "plants": [
+            "PM-partially-met"
+          ]
+        },
+        {
+          "rowId": "HA-L04",
+          "docId": "HA-L04",
+          "kind": "Health Canada Screening Deficiency Notice",
+          "letterDate": "2024-09-05",
+          "commitments": [
+            {
+              "text": "Provide bilingual (English/French) inner and outer labels and a certified Product Information document.",
+              "due": "2024-10-20",
+              "dueEvidence": "within 45 calendar days of the date of this notice",
+              "met": "met",
+              "metBy": "SUB-RVS-CA-0001",
+              "pastDue": false
+            }
+          ],
+          "met": {
+            "expected": "met",
+            "evidenceDocId": "SUB-RVS-CA-0001"
+          },
+          "owner": {
+            "expected": "Ms. Amélie Tremblay, Regulatory Affairs Manager (Canada)",
+            "status": "ok"
+          },
+          "ocr": false,
+          "plants": []
+        },
+        {
+          "rowId": "HA-L05",
+          "docId": "HA-L05",
+          "kind": "FDA Information Request",
+          "letterDate": "2026-04-30",
+          "commitments": [
+            {
+              "text": "Provide 12-month long-term stability data at 25 °C/60% RH for the three registration batches manufactured with super-refined polysorbate 80.",
+              "due": "2026-06-30",
+              "dueEvidence": "by June 30, 2026",
+              "met": "not met",
+              "metBy": null,
+              "pastDue": true
+            }
+          ],
+          "met": {
+            "expected": "not met",
+            "evidenceDocId": null
+          },
+          "owner": {
+            "expected": "Dr. Priya Raman, Director, Regulatory Affairs CMC",
+            "status": "ok"
+          },
+          "ocr": false,
+          "plants": [
+            "PD-past-due"
+          ]
+        },
+        {
+          "rowId": "HA-L06",
+          "docId": "HA-L06",
+          "kind": "FDA Information Request",
+          "letterDate": "2026-06-16",
+          "commitments": [
+            {
+              "text": "Submit a revised dissolution acceptance criterion of Q = 80% at 15 minutes with supporting batch data.",
+              "due": "2026-08-15",
+              "dueEvidence": "by August 15, 2026",
+              "met": "not met",
+              "metBy": null,
+              "pastDue": true
+            }
+          ],
+          "met": {
+            "expected": "not met",
+            "evidenceDocId": null
+          },
+          "owner": {
+            "expected": "Mr. Daniel Okafor, Senior Manager, Regulatory Affairs",
+            "status": "ok"
+          },
+          "ocr": false,
+          "plants": [
+            "PD-past-due"
+          ]
+        },
+        {
+          "rowId": "HA-L07",
+          "docId": "HA-L07",
+          "kind": "EMA Post-Authorisation Measure Request",
+          "letterDate": "2026-03-19",
+          "commitments": [
+            {
+              "text": "Submit updated long-term stability data for three production-scale batches as post-authorisation measure REC 002.",
+              "due": "2026-10-01",
+              "dueEvidence": "by 1 October 2026",
+              "met": "not met",
+              "metBy": null,
+              "pastDue": true
+            }
+          ],
+          "met": {
+            "expected": "not met",
+            "evidenceDocId": null
+          },
+          "owner": {
+            "expected": "Dr. Sofia Lindqvist, EU Regulatory Lead",
+            "status": "ok"
+          },
+          "ocr": false,
+          "plants": [
+            "PD-past-due"
+          ]
+        },
+        {
+          "rowId": "HA-L08",
+          "docId": "HA-L08",
+          "kind": "Health Canada Notice",
+          "letterDate": "2026-10-20",
+          "commitments": [
+            {
+              "text": "Update the Product Monograph and labels to add the hepatic impairment warning following the Health Canada safety review.",
+              "due": "2027-02-28",
+              "dueEvidence": "no later than February 28, 2027",
+              "met": "not met",
+              "metBy": null,
+              "pastDue": false
+            }
+          ],
+          "met": {
+            "expected": "not met",
+            "evidenceDocId": null
+          },
+          "owner": {
+            "expected": "Ms. Amélie Tremblay, Regulatory Affairs Manager (Canada)",
+            "status": "ok"
+          },
+          "ocr": false,
+          "plants": []
+        },
+        {
+          "rowId": "HA-L09",
+          "docId": "HA-L09",
+          "kind": "FDA Information Request",
+          "letterDate": "2026-11-05",
+          "commitments": [
+            {
+              "text": "Provide an updated ICH Q3D elemental impurities risk assessment reflecting the change of colloidal silicon dioxide supplier.",
+              "due": "2026-12-20",
+              "dueEvidence": "by December 20, 2026",
+              "met": "not met",
+              "metBy": null,
+              "pastDue": false
+            }
+          ],
+          "met": {
+            "expected": "not met",
+            "evidenceDocId": null
+          },
+          "owner": {
+            "expected": "Dr. Priya Raman, Director, Regulatory Affairs CMC",
+            "status": "ok"
+          },
+          "ocr": false,
+          "plants": []
+        },
+        {
+          "rowId": "HA-L10",
+          "docId": "HA-L10",
+          "kind": "EMA Request for Supplementary Information",
+          "letterDate": "2025-11-10",
+          "commitments": [
+            {
+              "text": "Provide the updated hypromellose specification and batch data for two lots of the 5 mPa·s grade.",
+              "due": "2026-03-01",
+              "dueEvidence": "by 1 March 2026",
+              "met": "met",
+              "metBy": "SUB-ZPR-EU-0006",
+              "pastDue": false
+            }
+          ],
+          "met": {
+            "expected": "met",
+            "evidenceDocId": "SUB-ZPR-EU-0006"
+          },
+          "owner": {
+            "expected": "Dr. Sofia Lindqvist, EU Regulatory Lead",
+            "status": "ok"
+          },
+          "ocr": false,
+          "plants": []
+        },
+        {
+          "rowId": "HA-L11",
+          "docId": "HA-L11",
+          "kind": "FDA Advice Letter",
+          "letterDate": "2026-02-12",
+          "commitments": [
+            {
+              "text": "Submit revised carton and container labels with the corrected “Rx only” statement.",
+              "due": "2026-04-15",
+              "dueEvidence": "by April 15, 2026",
+              "met": "met",
+              "metBy": "SUB-NXF-0011",
+              "pastDue": false
+            }
+          ],
+          "met": {
+            "expected": "met",
+            "evidenceDocId": "SUB-NXF-0011"
+          },
+          "owner": {
+            "expected": null,
+            "status": "not_found"
+          },
+          "ocr": false,
+          "plants": [
+            "NO-owner"
+          ]
+        },
+        {
+          "rowId": "HA-L12",
+          "docId": "HA-L12",
+          "kind": "Health Canada Notice of Deficiency",
+          "letterDate": "2025-12-01",
+          "commitments": [
+            {
+              "text": "Provide the Certificate of Suitability (CEP) or equivalent TSE/BSE documentation for magnesium stearate.",
+              "due": "2026-03-01",
+              "dueEvidence": "within 90 calendar days of the date of this notice",
+              "met": "met",
+              "metBy": "SUB-RVS-CA-0004",
+              "pastDue": false
+            }
+          ],
+          "met": {
+            "expected": "met",
+            "evidenceDocId": "SUB-RVS-CA-0004"
+          },
+          "owner": {
+            "expected": "Ms. Amélie Tremblay, Regulatory Affairs Manager (Canada)",
+            "status": "ok"
+          },
+          "ocr": true,
+          "plants": []
+        }
+      ]
+    },
+    "stability-protocols": {
+      "rows": [
+        {
+          "rowId": "STP-TLV-001",
+          "anchorDocId": "STP-TLV-001",
+          "expectedBundle": {
+            "protocol": "STP-TLV-001",
+            "amendments": [
+              "STP-TLV-001-A1"
+            ],
+            "deviations": [],
+            "studyReports": [
+              "SR-STB-21-014-24M"
+            ],
+            "approvalLetter": "AP-TLV-0001"
+          },
+          "storage": [
+            [
+              "Long-term",
+              "25 °C ± 2 °C / 60% RH ± 5% RH"
+            ],
+            [
+              "Accelerated",
+              "40 °C ± 2 °C / 75% RH ± 5% RH"
+            ],
+            [
+              "Intermediate",
+              "30 °C ± 2 °C / 65% RH ± 5% RH"
+            ]
+          ],
+          "timepoints": {
+            "Long-term": "0, 3, 6, 9, 12, 18, 24, 36 months",
+            "Accelerated": "0, 3, 6 months",
+            "Intermediate": "0, 6, 9, 12 months"
+          },
+          "timepointsBeforeAmendment": null,
+          "criteria": [
+            [
+              "Assay",
+              "95.0–105.0% of label claim"
+            ],
+            [
+              "Total impurities",
+              "Not more than 1.0%"
+            ],
+            [
+              "Dissolution",
+              "Q = 80% at 30 minutes"
+            ],
+            [
+              "Water content",
+              "Not more than 3.0% w/w"
+            ]
+          ],
+          "deviations": {
+            "expected": [
+              {
+                "id": "DEV-2022-0388",
+                "text": "A temperature excursion to 27.1 °C for 4 hours occurred in the 25 °C/60% RH chamber on 14 October 2022 (deviation DEV-2022-0388); assessed as no impact on product quality.",
+                "sourceDocId": "SR-STB-21-014-24M"
+              }
+            ],
+            "status": "ok"
+          },
+          "bracketing": {
+            "expected": "Bracketing and matrixing are not applied. The study uses a full design: a single strength in a single pack (HDPE bottle, 30 count), with every batch tested at every timepoint.",
+            "status": "ok",
+            "note": null
+          },
+          "commitment": {
+            "expected": "continue the registration stability study STP-TLV-001 through 36 months and place the first three commercial-scale batches on long-term stability at 25 °C/60% RH under protocol STP-TLV-005, reporting results in each Annual Report",
+            "sourceDocId": "AP-TLV-0001"
+          },
+          "plants": []
+        },
+        {
+          "rowId": "STP-ZPR-002",
+          "anchorDocId": "STP-ZPR-002",
+          "expectedBundle": {
+            "protocol": "STP-ZPR-002",
+            "amendments": [],
+            "deviations": [
+              "DEV-2025-0142"
+            ],
+            "studyReports": [],
+            "approvalLetter": "AP-ZPR-0010"
+          },
+          "storage": [
+            [
+              "Long-term",
+              "25 °C ± 2 °C / 60% RH ± 5% RH"
+            ],
+            [
+              "Long-term (Zone IVb)",
+              "30 °C ± 2 °C / 75% RH ± 5% RH"
+            ],
+            [
+              "Accelerated",
+              "40 °C ± 2 °C / 75% RH ± 5% RH"
+            ]
+          ],
+          "timepoints": {
+            "Long-term": "0, 3, 6, 9, 12, 18, 24, 36, 48 months",
+            "Long-term (Zone IVb)": "0, 3, 6, 9, 12, 18, 24, 36 months",
+            "Accelerated": "0, 3, 6 months"
+          },
+          "timepointsBeforeAmendment": null,
+          "criteria": [
+            [
+              "Assay",
+              "95.0–105.0% of label claim"
+            ],
+            [
+              "N-nitroso-ziprenolol",
+              "Not more than 26.5 ng/day"
+            ],
+            [
+              "Total impurities",
+              "Not more than 1.5%"
+            ],
+            [
+              "Dissolution",
+              "Q = 80% at 30 minutes"
+            ]
+          ],
+          "deviations": {
+            "expected": [
+              {
+                "id": "DEV-2025-0142",
+                "text": "Late pull of 6-month Zone IVb samples",
+                "sourceDocId": "DEV-2025-0142"
+              }
+            ],
+            "status": "ok"
+          },
+          "bracketing": {
+            "expected": "Bracketing is applied across blister pack sizes: the 14-count and 90-count packs are tested and bracket the 28-count and 56-count packs. This is justified under ICH Q1D because all pack sizes use the same PVC/PVdC/aluminium blister material, the same cavity geometry and the same tablet, so the extremes represent the intermediate sizes.",
+            "status": "ok",
+            "note": null
+          },
+          "commitment": {
+            "expected": "continue long-term stability testing of the three primary batches under protocol STP-ZPR-002 through 48 months and submit the data in the Annual Report",
+            "sourceDocId": "AP-ZPR-0010"
+          },
+          "plants": []
+        },
+        {
+          "rowId": "STP-NXF-003",
+          "anchorDocId": "STP-NXF-003",
+          "expectedBundle": {
+            "protocol": "STP-NXF-003",
+            "amendments": [
+              "STP-NXF-003-A1"
+            ],
+            "deviations": [],
+            "studyReports": [],
+            "approvalLetter": "AP-NXF-0001"
+          },
+          "storage": [
+            [
+              "Long-term",
+              "25 °C ± 2 °C / 60% RH ± 5% RH, upright and inverted"
+            ],
+            [
+              "Accelerated",
+              "40 °C ± 2 °C / NMT 25% RH, upright and inverted"
+            ]
+          ],
+          "timepoints": {
+            "Long-term": "0, 3, 6, 9, 12, 18, 24, 48 months",
+            "Accelerated": "0, 1, 3, 6 months"
+          },
+          "timepointsBeforeAmendment": {
+            "Long-term": "0, 3, 6, 9, 12, 18, 24, 36 months",
+            "Accelerated": "0, 1, 3, 6 months"
+          },
+          "criteria": [
+            [
+              "Assay",
+              "95.0–105.0% of label claim"
+            ],
+            [
+              "NXF-ox1",
+              "Not more than 0.5%"
+            ],
+            [
+              "pH",
+              "4.2–4.8"
+            ],
+            [
+              "Sodium benzoate content",
+              "80.0–110.0% of label claim"
+            ]
+          ],
+          "deviations": {
+            "expected": [],
+            "status": "not_found"
+          },
+          "bracketing": {
+            "expected": "Bracketing is applied across fill volumes: the 60 mL and 240 mL presentations are tested and bracket the 120 mL presentation. This is justified under ICH Q1D because all presentations use the same amber PET bottle resin and closure, and the headspace-to-fill ratio of the 120 mL presentation lies between the two extremes.",
+            "status": "ok",
+            "note": null
+          },
+          "commitment": {
+            "expected": "place the first three commercial batches on long-term stability under protocol STP-NXF-003, in both upright and inverted orientations, and report results annually",
+            "sourceDocId": "AP-NXF-0001"
+          },
+          "plants": [
+            "AM-timepoint-change"
+          ]
+        },
+        {
+          "rowId": "STP-RVS-004",
+          "anchorDocId": "STP-RVS-004",
+          "expectedBundle": {
+            "protocol": "STP-RVS-004",
+            "amendments": [],
+            "deviations": [
+              "DEV-2026-0031"
+            ],
+            "studyReports": [],
+            "approvalLetter": "AP-RVS-0001"
+          },
+          "storage": [
+            [
+              "Long-term",
+              "25 °C ± 2 °C / 60% RH ± 5% RH"
+            ],
+            [
+              "Accelerated",
+              "40 °C ± 2 °C / 75% RH ± 5% RH"
+            ]
+          ],
+          "timepoints": {
+            "Long-term": "0, 3, 6, 9, 12, 18, 24, 36 months",
+            "Accelerated": "0, 3, 6 months"
+          },
+          "timepointsBeforeAmendment": null,
+          "criteria": [
+            [
+              "Assay",
+              "95.0–105.0% of label claim"
+            ],
+            [
+              "Total impurities",
+              "Not more than 1.0%"
+            ],
+            [
+              "Disintegration",
+              "Not more than 30 seconds"
+            ],
+            [
+              "Water content",
+              "Not more than 4.0% w/w"
+            ]
+          ],
+          "deviations": {
+            "expected": [
+              {
+                "id": "DEV-2026-0031",
+                "text": "Out-of-trend assay result at 9 months, 20 mg",
+                "sourceDocId": "DEV-2026-0031"
+              }
+            ],
+            "status": "ok"
+          },
+          "bracketing": {
+            "expected": null,
+            "status": "not_found",
+            "note": "Only the 5 mg and 20 mg strengths are placed on stability; the 10 mg strength is bracketed. No justification is given."
+          },
+          "commitment": {
+            "expected": "place one production batch of each strength (5 mg and 20 mg) on long-term stability annually under protocol STP-RVS-004",
+            "sourceDocId": "AP-RVS-0001"
+          },
+          "plants": [
+            "BR-no-justification"
+          ]
+        },
+        {
+          "rowId": "STP-TLV-005",
+          "anchorDocId": "STP-TLV-005",
+          "expectedBundle": {
+            "protocol": "STP-TLV-005",
+            "amendments": [],
+            "deviations": [],
+            "studyReports": [],
+            "approvalLetter": "AP-TLV-0001"
+          },
+          "storage": [
+            [
+              "Long-term",
+              "25 °C ± 2 °C / 60% RH ± 5% RH"
+            ]
+          ],
+          "timepoints": {
+            "Long-term": "0, 3, 6, 9, 12, 18, 24, 36, 48 months"
+          },
+          "timepointsBeforeAmendment": null,
+          "criteria": [
+            [
+              "Assay",
+              "95.0–105.0% of label claim"
+            ],
+            [
+              "Total impurities",
+              "Not more than 1.0%"
+            ],
+            [
+              "Dissolution",
+              "Q = 80% at 30 minutes"
+            ],
+            [
+              "Water content",
+              "Not more than 3.0% w/w"
+            ]
+          ],
+          "deviations": {
+            "expected": [],
+            "status": "not_found"
+          },
+          "bracketing": {
+            "expected": "Bracketing and matrixing are not applied; each of the three commercial batches is fully tested at every timepoint.",
+            "status": "ok",
+            "note": null
+          },
+          "commitment": {
+            "expected": "continue the registration stability study STP-TLV-001 through 36 months and place the first three commercial-scale batches on long-term stability at 25 °C/60% RH under protocol STP-TLV-005, reporting results in each Annual Report",
+            "sourceDocId": "AP-TLV-0001"
+          },
+          "plants": []
+        }
+      ]
+    }
+  }
+}

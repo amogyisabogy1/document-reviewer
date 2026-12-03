@@ -1,0 +1,30 @@
+{
+  "application": "NDA 215902",
+  "sequence": "0010",
+  "leaves": [
+    {
+      "leafId": "L-ZPR-US-P4-002",
+      "operation": "replace",
+      "modifiedLeafId": "L-ZPR-US-P4-001",
+      "section": "3.2.P.4",
+      "title": "Control of Excipients",
+      "href": "ZPR-US-P4-0010.pdf"
+    },
+    {
+      "leafId": "L-ZPR-US-P41-002",
+      "operation": "replace",
+      "modifiedLeafId": "L-ZPR-US-P41-001",
+      "section": "3.2.P.4.1",
+      "title": "Specifications (Excipients)",
+      "href": "ZPR-US-SPEC-0010.pdf"
+    },
+    {
+      "leafId": "L-SUB-ZPR-0010",
+      "operation": "new",
+      "modifiedLeafId": null,
+      "section": "1.0",
+      "title": "Cover letter / response",
+      "href": "SUB-ZPR-0010.pdf"
+    }
+  ]
+}

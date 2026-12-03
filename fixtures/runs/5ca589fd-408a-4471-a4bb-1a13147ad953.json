@@ -1,0 +1,2942 @@
+{
+  "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+  "reviewId": "ha-commitments",
+  "model": "anthropic",
+  "startedAt": "2026-12-01T01:16:33.447Z",
+  "scope": {
+    "confirmed": true,
+    "note": "12 uploaded documents",
+    "units": [
+      "HA-L01",
+      "HA-L02",
+      "HA-L03",
+      "HA-L04",
+      "HA-L05",
+      "HA-L06",
+      "HA-L07",
+      "HA-L08",
+      "HA-L09",
+      "HA-L10",
+      "HA-L11",
+      "HA-L12"
+    ]
+  },
+  "rows": [
+    {
+      "rowId": "HA-L01",
+      "unitId": "HA-L01"
+    },
+    {
+      "rowId": "HA-L02",
+      "unitId": "HA-L02"
+    },
+    {
+      "rowId": "HA-L03",
+      "unitId": "HA-L03"
+    },
+    {
+      "rowId": "HA-L04",
+      "unitId": "HA-L04"
+    },
+    {
+      "rowId": "HA-L05",
+      "unitId": "HA-L05"
+    },
+    {
+      "rowId": "HA-L06",
+      "unitId": "HA-L06"
+    },
+    {
+      "rowId": "HA-L07",
+      "unitId": "HA-L07"
+    },
+    {
+      "rowId": "HA-L08",
+      "unitId": "HA-L08"
+    },
+    {
+      "rowId": "HA-L09",
+      "unitId": "HA-L09"
+    },
+    {
+      "rowId": "HA-L10",
+      "unitId": "HA-L10"
+    },
+    {
+      "rowId": "HA-L11",
+      "unitId": "HA-L11"
+    },
+    {
+      "rowId": "HA-L12",
+      "unitId": "HA-L12"
+    }
+  ],
+  "splitCells": {},
+  "cells": {
+    "HA-L01": {
+      "due": {
+        "value": {
+          "date": "2025-03-12"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L01",
+            "docVersion": "1.0",
+            "chunkId": "HA-L01@1.0#p1.c1",
+            "page": 1,
+            "charStart": 173,
+            "charEnd": 190,
+            "quote": "February 10, 2025",
+            "verified": true
+          },
+          {
+            "docId": "HA-L01",
+            "docVersion": "1.0",
+            "chunkId": "HA-L01@1.0#p1.c2",
+            "page": 1,
+            "charStart": 797,
+            "charEnd": 879,
+            "quote": "Your response to the above is requested within 30 days of the date of this letter.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1644
+      },
+      "owner": {
+        "value": {
+          "text": "Halvorsen Therapeutics, Inc. (Attention: Dr. Priya Raman, Director, Regulatory Affairs CMC)"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L01",
+            "docVersion": "1.0",
+            "chunkId": "HA-L01@1.0#p1.c1",
+            "page": 1,
+            "charStart": 192,
+            "charEnd": 281,
+            "quote": "Halvorsen Therapeutics, Inc.\nAttention: Dr. Priya Raman, Director, Regulatory Affairs CMC",
+            "verified": true
+          },
+          {
+            "docId": "HA-L01",
+            "docVersion": "1.0",
+            "chunkId": "HA-L01@1.0#p1.c2",
+            "page": 1,
+            "charStart": 797,
+            "charEnd": 879,
+            "quote": "Your response to the above is requested within 30 days of the date of this letter.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 2037
+      },
+      "commitment": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L01 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 2951
+      },
+      "met": {
+        "value": {
+          "choice": "met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L01",
+            "docVersion": "1.0",
+            "chunkId": "HA-L01@1.0#p1.c2",
+            "page": 1,
+            "charStart": 639,
+            "charEnd": 795,
+            "quote": "1. Provide comparative dissolution profiles at pH 1.2, 4.5 and 6.8 for three commercial-scale batches\nmanufactured with vegetable-origin magnesium stearate.",
+            "verified": true
+          },
+          {
+            "docId": "HA-L01",
+            "docVersion": "1.0",
+            "chunkId": "HA-L01@1.0#p1.c2",
+            "page": 1,
+            "charStart": 797,
+            "charEnd": 879,
+            "quote": "Your response to the above is requested within 30 days of the date of this letter.",
+            "verified": true
+          },
+          {
+            "docId": "SUB-TLV-0007",
+            "docVersion": "1.0",
+            "chunkId": "SUB-TLV-0007@1.0#p1.c2",
+            "page": 1,
+            "charStart": 639,
+            "charEnd": 844,
+            "quote": "Response: Comparative dissolution profiles at pH 1.2, 4.5 and 6.8 are provided for commercial-scale batches\nTLV-24-031, TLV-24-032 and TLV-24-035, all manufactured with vegetable-origin magnesium stearate.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 2933,
+        "resolution": "Compared with SUB-TLV-0007 v1.0 (submitted 7 Mar 2025), the submission filed for this product under NDA 214567.",
+        "note": "The FDA IR of 10 Feb 2025 requests dissolution profiles at pH 1.2, 4.5 and 6.8 for three commercial-scale batches made with vegetable-origin magnesium stearate, with a response due within 30 days. Sequence 0007, submitted 7 Mar 2025 and within that window, provides those profiles for three such batches (TLV-24-031, -032, -035)."
+      }
+    },
+    "HA-L02": {
+      "due": {
+        "value": {
+          "date": "2025-06-20"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L02",
+            "docVersion": "1.0",
+            "chunkId": "HA-L02@1.0#p1.c2",
+            "page": 1,
+            "charStart": 914,
+            "charEnd": 1054,
+            "quote": "Within one year after the date of this letter, you are required to resubmit or take one of the other actions available under 21 CFR 314.110.",
+            "verified": true
+          },
+          {
+            "docId": "HA-L02",
+            "docVersion": "1.0",
+            "chunkId": "HA-L02@1.0#p1.c1",
+            "page": 1,
+            "charStart": 178,
+            "charEnd": 191,
+            "quote": "June 20, 2024",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1597
+      },
+      "commitment": {
+        "value": {
+          "text": "Provide a nitrosamine risk assessment for ziprenolol hydrochloride drug product, including confirmatory testing for N-nitroso-ziprenolol on three batches, as part of a complete resubmission"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L02",
+            "docVersion": "1.0",
+            "chunkId": "HA-L02@1.0#p1.c2",
+            "page": 1,
+            "charStart": 722,
+            "charEnd": 912,
+            "quote": "Provide a nitrosamine risk assessment for ziprenolol hydrochloride drug product, including confirmatory testing for N-nitroso-ziprenolol on three batches, as part of a complete resubmission.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 2162
+      },
+      "owner": {
+        "value": {
+          "text": "Halvorsen Therapeutics, Inc. (addressed to Mr. Daniel Okafor, Senior Manager, Regulatory Affairs)"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L02",
+            "docVersion": "1.0",
+            "chunkId": "HA-L02@1.0#p1.c1",
+            "page": 1,
+            "charStart": 193,
+            "charEnd": 221,
+            "quote": "Halvorsen Therapeutics, Inc.",
+            "verified": true
+          },
+          {
+            "docId": "HA-L02",
+            "docVersion": "1.0",
+            "chunkId": "HA-L02@1.0#p1.c2",
+            "page": 1,
+            "charStart": 961,
+            "charEnd": 1022,
+            "quote": "you are required to resubmit or take one of the other actions",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1929
+      },
+      "met": {
+        "value": {
+          "choice": "met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L02",
+            "docVersion": "1.0",
+            "chunkId": "HA-L02@1.0#p1.c2",
+            "page": 1,
+            "charStart": 719,
+            "charEnd": 912,
+            "quote": "1. Provide a nitrosamine risk assessment for ziprenolol hydrochloride drug product, including confirmatory\ntesting for N-nitroso-ziprenolol on three batches, as part of a complete resubmission.",
+            "verified": true
+          },
+          {
+            "docId": "SUB-ZPR-0010",
+            "docVersion": "1.0",
+            "chunkId": "SUB-ZPR-0010@1.0#p1.c2",
+            "page": 1,
+            "charStart": 703,
+            "charEnd": 790,
+            "quote": "This Class 2 resubmission responds to all deficiencies in the Complete Response Letter.",
+            "verified": true
+          },
+          {
+            "docId": "SUB-ZPR-0010",
+            "docVersion": "1.0",
+            "chunkId": "SUB-ZPR-0010@1.0#p1.c2",
+            "page": 1,
+            "charStart": 791,
+            "charEnd": 1017,
+            "quote": "A\nnitrosamine risk assessment is provided in 3.2.P.5.6, together with confirmatory testing for N-nitroso-ziprenolol\non batches ZPR-23-004, ZPR-23-005 and ZPR-23-007; all results were below the limit of quantitation (0.03\nppm).",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 3112,
+        "resolution": "Compared with SUB-ZPR-0010 v1.0 (submitted 15 Jan 2025), the submission filed for this product under NDA 215902.",
+        "note": "The CRL asks for a nitrosamine risk assessment with confirmatory N-nitroso-ziprenolol testing on three batches, submitted as a complete resubmission due within one year. Sequence 0010 (15 Jan 2025, within the year) is a Class 2 resubmission that provides the assessment and testing on three named batches."
+      }
+    },
+    "HA-L03": {
+      "due": {
+        "value": {
+          "date": "2025-05-30"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L03",
+            "docVersion": "1.0",
+            "chunkId": "HA-L03@1.0#p1.c2",
+            "page": 1,
+            "charStart": 765,
+            "charEnd": 840,
+            "quote": "Your response to the above is requested by 30 May 2025 (end of clock-stop).",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1404
+      },
+      "commitment": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L03 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 2979
+      },
+      "owner": {
+        "value": {
+          "text": "The applicant, Halvorsen Therapeutics, Inc. (attention Dr. Sofia Lindqvist, EU Regulatory Lead)"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L03",
+            "docVersion": "1.0",
+            "chunkId": "HA-L03@1.0#p1.c1",
+            "page": 1,
+            "charStart": 480,
+            "charEnd": 536,
+            "quote": "The following points must be addressed by the applicant.",
+            "verified": true
+          },
+          {
+            "docId": "HA-L03",
+            "docVersion": "1.0",
+            "chunkId": "HA-L03@1.0#p1.c1",
+            "page": 1,
+            "charStart": 173,
+            "charEnd": 201,
+            "quote": "Halvorsen Therapeutics, Inc.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1857
+      },
+      "met": {
+        "value": {
+          "choice": "partially met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L03",
+            "docVersion": "1.0",
+            "chunkId": "HA-L03@1.0#p1.c1",
+            "page": 1,
+            "charStart": 538,
+            "charEnd": 644,
+            "quote": "1. Major Objection 1: justify the control of asbestos in talc and provide the test results for three lots.",
+            "verified": true
+          },
+          {
+            "docId": "HA-L03",
+            "docVersion": "1.0",
+            "chunkId": "HA-L03@1.0#p1.c2",
+            "page": 1,
+            "charStart": 646,
+            "charEnd": 763,
+            "quote": "2. Major Objection 2: provide an ICH Q3D elemental impurities risk assessment that includes the film-coat\ncomponents.",
+            "verified": true
+          },
+          {
+            "docId": "SUB-ZPR-EU-0003",
+            "docVersion": "1.0",
+            "chunkId": "SUB-ZPR-EU-0003@1.0#p1.c2",
+            "page": 1,
+            "charStart": 748,
+            "charEnd": 884,
+            "quote": "Major Objection 1: asbestos test results for talc lots T-2209, T-2214 and T-2301 by the Ph. Eur.\n0438 method are provided; all complied.",
+            "verified": true
+          },
+          {
+            "docId": "SUB-ZPR-EU-0003",
+            "docVersion": "1.0",
+            "chunkId": "SUB-ZPR-EU-0003@1.0#p1.c2",
+            "page": 1,
+            "charStart": 885,
+            "charEnd": 1061,
+            "quote": "Major Objection 2: the elemental impurities risk assessment for\nthe film-coat components is in progress at the coating supplier and will be provided with the Day 180\nresponses.",
+            "verified": true
+          },
+          {
+            "docId": "SUB-ZPR-EU-0006",
+            "docVersion": "1.0",
+            "chunkId": "SUB-ZPR-EU-0006@1.0#p1.c1",
+            "page": 1,
+            "charStart": 486,
+            "charEnd": 593,
+            "quote": "Request 1: Provide the updated hypromellose specification and batch data for two lots of the 5 mPa·s grade.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 3778,
+        "resolution": "Compared with SUB-ZPR-EU-0003 v1.0 (submitted 28 May 2025) and SUB-ZPR-EU-0006 v1.0 (submitted 20 Feb 2026), the submissions filed for this product under EMEA/H/C/006104.",
+        "note": "The Day 120 letter raises two major objections: asbestos-in-talc control with three-lot results, and an ICH Q3D risk assessment covering the film-coat. Sequence 0003 provides the three-lot asbestos results but defers the Q3D assessment to Day 180, and sequence 0006 addresses only a hypromellose request, so the commitment is partially met."
+      }
+    },
+    "HA-L04": {
+      "due": {
+        "value": {
+          "date": "2024-10-20"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L04",
+            "docVersion": "1.0",
+            "chunkId": "HA-L04@1.0#p1.c1",
+            "page": 1,
+            "charStart": 183,
+            "charEnd": 200,
+            "quote": "September 5, 2024",
+            "verified": true
+          },
+          {
+            "docId": "HA-L04",
+            "docVersion": "1.0",
+            "chunkId": "HA-L04@1.0#p1.c2",
+            "page": 1,
+            "charStart": 645,
+            "charEnd": 736,
+            "quote": "Your response to the above is requested within 45 calendar days of the date of this notice.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1688
+      },
+      "commitment": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L04 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 2961
+      },
+      "met": {
+        "value": {
+          "choice": "met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L04",
+            "docVersion": "1.0",
+            "chunkId": "HA-L04@1.0#p1.c1",
+            "page": 1,
+            "charStart": 537,
+            "charEnd": 643,
+            "quote": "1. Provide bilingual (English/French) inner and outer labels and a certified Product Information document.",
+            "verified": true
+          },
+          {
+            "docId": "SUB-RVS-CA-0001",
+            "docVersion": "1.0",
+            "chunkId": "SUB-RVS-CA-0001@1.0#p1.c2",
+            "page": 1,
+            "charStart": 633,
+            "charEnd": 750,
+            "quote": "Response: Bilingual inner and outer labels and the certified Product Information document are enclosed in\nModule 1.3.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 3256,
+        "resolution": "Compared with SUB-RVS-CA-0001 v1.0 (submitted 15 Oct 2024) and SUB-RVS-CA-0004 v1.0 (submitted 25 Feb 2026), the submissions filed for this product under HC Submission 254871.",
+        "note": "The Health Canada notice requests bilingual inner and outer labels and a certified Product Information document. Sequence 0001 (15 Oct 2024) responds that both are enclosed in Module 1.3, which addresses the request in full. Sequence 0004 covers an unrelated CEP request."
+      },
+      "owner": {
+        "value": {
+          "text": "Halvorsen Therapeutics, Inc., attention Ms. Amélie Tremblay, Regulatory Affairs Manager (Canada)"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L04",
+            "docVersion": "1.0",
+            "chunkId": "HA-L04@1.0#p1.c1",
+            "page": 1,
+            "charStart": 202,
+            "charEnd": 230,
+            "quote": "Halvorsen Therapeutics, Inc.",
+            "verified": true
+          },
+          {
+            "docId": "HA-L04",
+            "docVersion": "1.0",
+            "chunkId": "HA-L04@1.0#p1.c1",
+            "page": 1,
+            "charStart": 231,
+            "charEnd": 298,
+            "quote": "Attention: Ms. Amélie Tremblay, Regulatory Affairs Manager (Canada)",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1933
+      }
+    },
+    "HA-L05": {
+      "due": {
+        "value": {
+          "date": "2026-06-30"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L05",
+            "docVersion": "1.0",
+            "chunkId": "HA-L05@1.0#p1.c2",
+            "page": 1,
+            "charStart": 791,
+            "charEnd": 848,
+            "quote": "Your response to the above is requested by June 30, 2026.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1399
+      },
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L05",
+            "docVersion": "1.0",
+            "chunkId": "HA-L05@1.0#p1.c2",
+            "page": 1,
+            "charStart": 646,
+            "charEnd": 789,
+            "quote": "1. Provide 12-month long-term stability data at 25 °C/60% RH for the three registration batches manufactured\nwith super-refined polysorbate 80.",
+            "verified": true
+          },
+          {
+            "docId": "SUB-NXF-0011",
+            "docVersion": "1.0",
+            "chunkId": "SUB-NXF-0011@1.0#p1.c1",
+            "page": 1,
+            "charStart": 471,
+            "charEnd": 564,
+            "quote": "Request 1: Submit revised carton and container labels with the corrected “Rx only” statement.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 2629,
+        "resolution": "Compared with SUB-NXF-0011 v1.0 (submitted 8 Apr 2026), the submission filed for this product under NDA 216330.",
+        "note": "The row's FDA information request (April 30, 2026) asks for 12-month 25 °C/60% RH stability data on three registration batches. Sequence 0011 (April 8, 2026, before the request) responds only to a February 12, 2026 advice letter about the \"Rx only\" carton and container labels and does not mention stability data.",
+        "searchedScope": "Read in full: SUB-NXF-0011 v1.0 (1 page)."
+      },
+      "commitment": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L05 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 2892
+      },
+      "owner": {
+        "value": {
+          "text": "Halvorsen Therapeutics, Inc., the applicant addressed by the letter (Attention: Dr. Priya Raman, Director, Regulatory Affairs CMC). The letter does not name a commitment owner explicitly."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L05",
+            "docVersion": "1.0",
+            "chunkId": "HA-L05@1.0#p1.c1",
+            "page": 1,
+            "charStart": 189,
+            "charEnd": 217,
+            "quote": "Halvorsen Therapeutics, Inc.",
+            "verified": true
+          },
+          {
+            "docId": "HA-L05",
+            "docVersion": "1.0",
+            "chunkId": "HA-L05@1.0#p1.c1",
+            "page": 1,
+            "charStart": 218,
+            "charEnd": 278,
+            "quote": "Attention: Dr. Priya Raman, Director, Regulatory Affairs CMC",
+            "verified": true
+          },
+          {
+            "docId": "HA-L05",
+            "docVersion": "1.0",
+            "chunkId": "HA-L05@1.0#p1.c2",
+            "page": 1,
+            "charStart": 791,
+            "charEnd": 848,
+            "quote": "Your response to the above is requested by June 30, 2026.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 3078
+      }
+    },
+    "HA-L06": {
+      "due": {
+        "value": {
+          "date": "2026-08-15"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L06",
+            "docVersion": "1.0",
+            "chunkId": "HA-L06@1.0#p1.c2",
+            "page": 1,
+            "charStart": 761,
+            "charEnd": 820,
+            "quote": "Your response to the above is requested by August 15, 2026.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1392
+      },
+      "commitment": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L06 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 2790
+      },
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L06",
+            "docVersion": "1.0",
+            "chunkId": "HA-L06@1.0#p1.c2",
+            "page": 1,
+            "charStart": 654,
+            "charEnd": 759,
+            "quote": "1. Submit a revised dissolution acceptance criterion of Q = 80% at 15 minutes with supporting batch data.",
+            "verified": true
+          },
+          {
+            "docId": "HA-L06",
+            "docVersion": "1.0",
+            "chunkId": "HA-L06@1.0#p1.c2",
+            "page": 1,
+            "charStart": 761,
+            "charEnd": 885,
+            "quote": "Your response to the above is requested by August 15, 2026. Please submit your response as an amendment to this application.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 2045,
+        "resolution": "No submission for this product in the United States is in the library.",
+        "note": "The FDA information request asks for a revised dissolution acceptance criterion of Q = 80% at 15 minutes, with supporting batch data, as an amendment due by August 15, 2026. No submission was found on the compared side for Rivastel 5 mg orodispersible tablets in the United States, so the commitment is not met.",
+        "searchedScope": "There was nothing to compare against. No submission for this product in the United States is in the library."
+      },
+      "owner": {
+        "value": {
+          "text": "Halvorsen Therapeutics, Inc. (attention Mr. Daniel Okafor, Senior Manager, Regulatory Affairs)"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L06",
+            "docVersion": "1.0",
+            "chunkId": "HA-L06@1.0#p1.c1",
+            "page": 1,
+            "charStart": 188,
+            "charEnd": 216,
+            "quote": "Halvorsen Therapeutics, Inc.",
+            "verified": true
+          },
+          {
+            "docId": "HA-L06",
+            "docVersion": "1.0",
+            "chunkId": "HA-L06@1.0#p1.c1",
+            "page": 1,
+            "charStart": 217,
+            "charEnd": 281,
+            "quote": "Attention: Mr. Daniel Okafor, Senior Manager, Regulatory Affairs",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 2075
+      }
+    },
+    "HA-L07": {
+      "due": {
+        "value": {
+          "date": "2026-10-01"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L07",
+            "docVersion": "1.0",
+            "chunkId": "HA-L07@1.0#p1.c2",
+            "page": 1,
+            "charStart": 626,
+            "charEnd": 684,
+            "quote": "Your response to the above is requested by 1 October 2026.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1321
+      },
+      "commitment": {
+        "value": {
+          "text": "Submit updated long-term stability data for three production-scale batches as post-authorisation measure REC 002."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L07",
+            "docVersion": "1.0",
+            "chunkId": "HA-L07@1.0#p1.c1",
+            "page": 1,
+            "charStart": 511,
+            "charEnd": 615,
+            "quote": "Submit updated long-term stability data for three production-scale batches as post-authorisation measure",
+            "verified": true
+          },
+          {
+            "docId": "HA-L07",
+            "docVersion": "1.0",
+            "chunkId": "HA-L07@1.0#p1.c1",
+            "page": 1,
+            "charStart": 616,
+            "charEnd": 624,
+            "quote": "REC 002.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1373
+      },
+      "owner": {
+        "value": {
+          "text": "the applicant (Halvorsen Therapeutics, Inc.)"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L07",
+            "docVersion": "1.0",
+            "chunkId": "HA-L07@1.0#p1.c1",
+            "page": 1,
+            "charStart": 450,
+            "charEnd": 506,
+            "quote": "The following points must be addressed by the applicant.",
+            "verified": true
+          },
+          {
+            "docId": "HA-L07",
+            "docVersion": "1.0",
+            "chunkId": "HA-L07@1.0#p1.c1",
+            "page": 1,
+            "charStart": 160,
+            "charEnd": 188,
+            "quote": "Halvorsen Therapeutics, Inc.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1730
+      },
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L07",
+            "docVersion": "1.0",
+            "chunkId": "HA-L07@1.0#p1.c1",
+            "page": 1,
+            "charStart": 511,
+            "charEnd": 624,
+            "quote": "Submit updated long-term stability data for three production-scale batches as post-authorisation measure\nREC 002.",
+            "verified": true
+          },
+          {
+            "docId": "HA-L07",
+            "docVersion": "1.0",
+            "chunkId": "HA-L07@1.0#p1.c2",
+            "page": 1,
+            "charStart": 626,
+            "charEnd": 684,
+            "quote": "Your response to the above is requested by 1 October 2026.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 1926,
+        "resolution": "No submission for this product in the European Union is in the library.",
+        "note": "The EMA letter asks for updated long-term stability data for three production-scale batches (PAM REC 002), with a response due by 1 October 2026. No submission for Tolvarin 10 mg tablets in the EU was found to compare against, so the commitment is not met.",
+        "searchedScope": "There was nothing to compare against. No submission for this product in the European Union is in the library."
+      }
+    },
+    "HA-L08": {
+      "due": {
+        "value": {
+          "date": "2027-02-28"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L08",
+            "docVersion": "1.0",
+            "chunkId": "HA-L08@1.0#p1.c2",
+            "page": 1,
+            "charStart": 640,
+            "charEnd": 712,
+            "quote": "Your response to the above is requested no later than February 28, 2027.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1336
+      },
+      "commitment": {
+        "value": {
+          "text": "Update the Product Monograph and labels to add the hepatic impairment warning following the Health Canada safety review"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L08",
+            "docVersion": "1.0",
+            "chunkId": "HA-L08@1.0#p1.c1",
+            "page": 1,
+            "charStart": 518,
+            "charEnd": 638,
+            "quote": "Update the Product Monograph and labels to add the hepatic impairment warning following the Health Canada safety review.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1679
+      },
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L08",
+            "docVersion": "1.0",
+            "chunkId": "HA-L08@1.0#p1.c1",
+            "page": 1,
+            "charStart": 515,
+            "charEnd": 638,
+            "quote": "1. Update the Product Monograph and labels to add the hepatic impairment warning following the Health\nCanada safety review.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 3201,
+        "resolution": "Compared with SUB-RVS-CA-0001 v1.0 (submitted 15 Oct 2024) and SUB-RVS-CA-0004 v1.0 (submitted 25 Feb 2026), the submissions filed for this product under HC Submission 254871.",
+        "note": "The Health Canada notice of October 20, 2026 asks for the Product Monograph and labels to be updated with a hepatic impairment warning. Neither compared sequence mentions this: seq 0001 (Oct 2024) answered a bilingual labels/Product Information request and seq 0004 (Feb 2026) supplied the magnesium stearate CEP, and both predate the notice.",
+        "searchedScope": "Read in full: SUB-RVS-CA-0001 v1.0 (1 page); SUB-RVS-CA-0004 v1.0 (1 page)."
+      },
+      "owner": {
+        "value": {
+          "text": "Halvorsen Therapeutics, Inc. (Attention: Ms. Amélie Tremblay, Regulatory Affairs Manager (Canada))"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L08",
+            "docVersion": "1.0",
+            "chunkId": "HA-L08@1.0#p1.c1",
+            "page": 1,
+            "charStart": 180,
+            "charEnd": 208,
+            "quote": "Halvorsen Therapeutics, Inc.",
+            "verified": true
+          },
+          {
+            "docId": "HA-L08",
+            "docVersion": "1.0",
+            "chunkId": "HA-L08@1.0#p1.c1",
+            "page": 1,
+            "charStart": 209,
+            "charEnd": 276,
+            "quote": "Attention: Ms. Amélie Tremblay, Regulatory Affairs Manager (Canada)",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1984
+      }
+    },
+    "HA-L09": {
+      "due": {
+        "value": {
+          "date": "2026-12-20"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L09",
+            "docVersion": "1.0",
+            "chunkId": "HA-L09@1.0#p1.c2",
+            "page": 1,
+            "charStart": 767,
+            "charEnd": 828,
+            "quote": "Your response to the above is requested by December 20, 2026.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1392
+      },
+      "owner": {
+        "value": {
+          "text": "Halvorsen Therapeutics, Inc. (Attention: Dr. Priya Raman, Director, Regulatory Affairs CMC)"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L09",
+            "docVersion": "1.0",
+            "chunkId": "HA-L09@1.0#p1.c1",
+            "page": 1,
+            "charStart": 191,
+            "charEnd": 219,
+            "quote": "Halvorsen Therapeutics, Inc.",
+            "verified": true
+          },
+          {
+            "docId": "HA-L09",
+            "docVersion": "1.0",
+            "chunkId": "HA-L09@1.0#p1.c2",
+            "page": 1,
+            "charStart": 767,
+            "charEnd": 828,
+            "quote": "Your response to the above is requested by December 20, 2026.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1885
+      },
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L09",
+            "docVersion": "1.0",
+            "chunkId": "HA-L09@1.0#p1.c2",
+            "page": 1,
+            "charStart": 638,
+            "charEnd": 765,
+            "quote": "1. Provide an updated ICH Q3D elemental impurities risk assessment reflecting the change of colloidal silicon\ndioxide supplier.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 2885,
+        "resolution": "Compared with SUB-TLV-0007 v1.0 (submitted 7 Mar 2025), the submission filed for this product under NDA 214567.",
+        "note": "The FDA information request of November 5, 2026 asks for an updated ICH Q3D elemental impurities risk assessment for the colloidal silicon dioxide supplier change. Sequence 0007 (March 7, 2025) predates that request and answers a different February 10, 2025 request on dissolution profiles; it never mentions Q3D or colloidal silicon dioxide, so the commitment is not met.",
+        "searchedScope": "Read in full: SUB-TLV-0007 v1.0 (1 page)."
+      },
+      "commitment": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L09 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 2935
+      }
+    },
+    "HA-L10": {
+      "due": {
+        "value": {
+          "date": "2026-03-01"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L10",
+            "docVersion": "1.0",
+            "chunkId": "HA-L10@1.0#p1.c2",
+            "page": 1,
+            "charStart": 632,
+            "charEnd": 688,
+            "quote": "Your response to the above is requested by 1 March 2026.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1330
+      },
+      "commitment": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L10 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 3228
+      },
+      "owner": {
+        "value": {
+          "text": "The applicant, Halvorsen Therapeutics, Inc. (Attention: Dr. Sofia Lindqvist, EU Regulatory Lead)"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L10",
+            "docVersion": "1.0",
+            "chunkId": "HA-L10@1.0#p1.c1",
+            "page": 1,
+            "charStart": 473,
+            "charEnd": 529,
+            "quote": "The following points must be addressed by the applicant.",
+            "verified": true
+          },
+          {
+            "docId": "HA-L10",
+            "docVersion": "1.0",
+            "chunkId": "HA-L10@1.0#p1.c1",
+            "page": 1,
+            "charStart": 166,
+            "charEnd": 194,
+            "quote": "Halvorsen Therapeutics, Inc.",
+            "verified": true
+          },
+          {
+            "docId": "HA-L10",
+            "docVersion": "1.0",
+            "chunkId": "HA-L10@1.0#p1.c1",
+            "page": 1,
+            "charStart": 195,
+            "charEnd": 245,
+            "quote": "Attention: Dr. Sofia Lindqvist, EU Regulatory Lead",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1986
+      },
+      "met": {
+        "value": {
+          "choice": "met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L10",
+            "docVersion": "1.0",
+            "chunkId": "HA-L10@1.0#p1.c1",
+            "page": 1,
+            "charStart": 531,
+            "charEnd": 630,
+            "quote": "1. Provide the updated hypromellose specification and batch data for two lots of the 5 mPa·s grade.",
+            "verified": true
+          },
+          {
+            "docId": "SUB-ZPR-EU-0006",
+            "docVersion": "1.0",
+            "chunkId": "SUB-ZPR-EU-0006@1.0#p1.c2",
+            "page": 1,
+            "charStart": 595,
+            "charEnd": 766,
+            "quote": "Response: The updated hypromellose specification (substitution type 2910, nominal viscosity 5 mPa·s) and\nbatch data for lots H5-2511 and H5-2602 are provided in 3.2.P.4.1.",
+            "verified": true
+          },
+          {
+            "docId": "SUB-ZPR-EU-0006",
+            "docVersion": "1.0",
+            "chunkId": "SUB-ZPR-EU-0006@1.0#p1.c1",
+            "page": 1,
+            "charStart": 125,
+            "charEnd": 281,
+            "quote": "Re: EMEA/H/C/006104 — Ziprenol 25 mg film-coated tablets — eCTD sequence 0006 — Response to\nEMA Request for Supplementary Information dated 10 November 2025",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 3594,
+        "resolution": "Compared with SUB-ZPR-EU-0003 v1.0 (submitted 28 May 2025) and SUB-ZPR-EU-0006 v1.0 (submitted 20 Feb 2026), the submissions filed for this product under EMEA/H/C/006104.",
+        "note": "The EMA letter of 10 November 2025 requests the updated hypromellose specification and batch data for two lots of the 5 mPa·s grade, due by 1 March 2026. Sequence 0006, submitted 20 February 2026 (before the deadline), provides that specification and batch data for two lots, H5-2511 and H5-2602, so the request is fully met."
+      }
+    },
+    "HA-L11": {
+      "due": {
+        "value": {
+          "date": "2026-04-15"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L11",
+            "docVersion": "1.0",
+            "chunkId": "HA-L11@1.0#p1.c2",
+            "page": 1,
+            "charStart": 672,
+            "charEnd": 730,
+            "quote": "Your response to the above is requested by April 15, 2026.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1344
+      },
+      "commitment": {
+        "value": {
+          "text": "Submit revised carton and container labels with the corrected “Rx only” statement, with a response requested by April 15, 2026, as an amendment to the application."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L11",
+            "docVersion": "1.0",
+            "chunkId": "HA-L11@1.0#p1.c1",
+            "page": 1,
+            "charStart": 588,
+            "charEnd": 670,
+            "quote": "Submit revised carton and container labels with the corrected “Rx only” statement.",
+            "verified": true
+          },
+          {
+            "docId": "HA-L11",
+            "docVersion": "1.0",
+            "chunkId": "HA-L11@1.0#p1.c2",
+            "page": 1,
+            "charStart": 672,
+            "charEnd": 730,
+            "quote": "Your response to the above is requested by April 15, 2026.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1955
+      },
+      "owner": {
+        "value": {
+          "text": "Halvorsen Therapeutics, Inc."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L11",
+            "docVersion": "1.0",
+            "chunkId": "HA-L11@1.0#p1.c1",
+            "page": 1,
+            "charStart": 186,
+            "charEnd": 214,
+            "quote": "Halvorsen Therapeutics, Inc.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1336
+      },
+      "met": {
+        "value": {
+          "choice": "met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L11",
+            "docVersion": "1.0",
+            "chunkId": "HA-L11@1.0#p1.c1",
+            "page": 1,
+            "charStart": 585,
+            "charEnd": 670,
+            "quote": "1. Submit revised carton and container labels with the corrected “Rx only” statement.",
+            "verified": true
+          },
+          {
+            "docId": "HA-L11",
+            "docVersion": "1.0",
+            "chunkId": "HA-L11@1.0#p1.c2",
+            "page": 1,
+            "charStart": 672,
+            "charEnd": 730,
+            "quote": "Your response to the above is requested by April 15, 2026.",
+            "verified": true
+          },
+          {
+            "docId": "SUB-NXF-0011",
+            "docVersion": "1.0",
+            "chunkId": "SUB-NXF-0011@1.0#p1.c1",
+            "page": 1,
+            "charStart": 566,
+            "charEnd": 681,
+            "quote": "Response: Revised carton and container labels with the corrected “Rx only” statement are provided in Module\n1.14.1.",
+            "verified": true
+          },
+          {
+            "docId": "SUB-NXF-0011",
+            "docVersion": "1.0",
+            "chunkId": "SUB-NXF-0011@1.0#p1.c1",
+            "page": 1,
+            "charStart": 80,
+            "charEnd": 93,
+            "quote": "April 8, 2026",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 2643,
+        "resolution": "Compared with SUB-NXF-0011 v1.0 (submitted 8 Apr 2026), the submission filed for this product under NDA 216330.",
+        "note": "The FDA advice letter asks for revised carton and container labels with the corrected “Rx only” statement, with a response due by April 15, 2026. Sequence 0011, dated April 8, 2026, states that these revised labels are provided in Module 1.14.1, so the commitment is met before the due date."
+      }
+    },
+    "HA-L12": {
+      "due": {
+        "value": {
+          "date": "2026-03-01"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L12",
+            "docVersion": "1.0",
+            "chunkId": "HA-L12@1.0#p1.c2",
+            "page": 1,
+            "charStart": 643,
+            "charEnd": 734,
+            "quote": "Your response to the above is requested within 90 calendar days of the date of this notice.",
+            "verified": true
+          },
+          {
+            "docId": "HA-L12",
+            "docVersion": "1.0",
+            "chunkId": "HA-L12@1.0#p1.c1",
+            "page": 1,
+            "charStart": 177,
+            "charEnd": 193,
+            "quote": "December 1, 2025",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1702
+      },
+      "commitment": {
+        "value": {
+          "text": "Respond to the Notice of Deficiency (provide CEP or equivalent TSE/BSE documentation for magnesium stearate) within 90 calendar days of the notice date, by submitting the response as an amendment to the application."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L12",
+            "docVersion": "1.0",
+            "chunkId": "HA-L12@1.0#p1.c2",
+            "page": 1,
+            "charStart": 643,
+            "charEnd": 734,
+            "quote": "Your response to the above is requested within 90 calendar days of the date of this notice.",
+            "verified": true
+          },
+          {
+            "docId": "HA-L12",
+            "docVersion": "1.0",
+            "chunkId": "HA-L12@1.0#p1.c2",
+            "page": 1,
+            "charStart": 755,
+            "charEnd": 800,
+            "quote": "response as an amendment to this application.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 2057
+      },
+      "owner": {
+        "value": {
+          "text": "Dr. Marc-André Gagnon, Director, Bureau of Pharmaceutical Sciences, Health Canada"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L12",
+            "docVersion": "1.0",
+            "chunkId": "HA-L12@1.0#p1.c2",
+            "page": 1,
+            "charStart": 925,
+            "charEnd": 991,
+            "quote": "Dr. Marc-André\nGagnon\n\nDirector, Bureau of Pharmaceutical Sciences",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1422
+      },
+      "met": {
+        "value": {
+          "choice": "met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L12",
+            "docVersion": "1.0",
+            "chunkId": "HA-L12@1.0#p1.c1",
+            "page": 1,
+            "charStart": 533,
+            "charEnd": 641,
+            "quote": "1. Provide the Certiflcate of Suitability\n(CEP) or equivalent TSE/BSE documentation for rnagnesium stearate.",
+            "verified": true
+          },
+          {
+            "docId": "SUB-RVS-CA-0004",
+            "docVersion": "1.0",
+            "chunkId": "SUB-RVS-CA-0004@1.0#p1.c1",
+            "page": 1,
+            "charStart": 148,
+            "charEnd": 304,
+            "quote": "Re: HC Submission 254871 — Rivastel 5 mg orodispersible tablets — eCTD sequence 0004 — Response to\nHealth Canada Notice of Deficiency dated December 1, 2025",
+            "verified": true
+          },
+          {
+            "docId": "SUB-RVS-CA-0004",
+            "docVersion": "1.0",
+            "chunkId": "SUB-RVS-CA-0004@1.0#p1.c2",
+            "page": 1,
+            "charStart": 619,
+            "charEnd": 756,
+            "quote": "Response: The EDQM Certificate of Suitability R1-CEP 2019-114-Rev 02 for vegetable-origin magnesium\nstearate is enclosed in Module 3.2.R.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 3485,
+        "resolution": "Compared with SUB-RVS-CA-0001 v1.0 (submitted 15 Oct 2024) and SUB-RVS-CA-0004 v1.0 (submitted 25 Feb 2026), the submissions filed for this product under HC Submission 254871.",
+        "note": "The 1 Dec 2025 Notice of Deficiency asks for the CEP or equivalent TSE/BSE documentation for magnesium stearate. Sequence 0004 (25 Feb 2026, within the 90-day window) responds to that notice and encloses EDQM CEP R1-CEP 2019-114-Rev 02 for magnesium stearate in Module 3.2.R."
+      }
+    }
+  },
+  "jobs": [
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L01",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "d4a253935c1f9cc3dce47ab0e25817a2495b289370c37ffd2737d883bfbed364"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L01",
+      "questionId": "owner",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "835a8c78620adf765af0ed15d10e6e6b4924e88ad088fd116dd263c107e0a4bc"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L01",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "65560d53850370526ebda9b39a5ec45db8fe4733a0dacb0096c263bee9e25bc2",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L01",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "bf675fd14b961a79f3d39e4f05ee7bc56aa3b3efac3226db9da01b738c5d59da"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L02",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "f3a2c80993af33d3296d7118ac2415b8ff3902c7fdbf8603e83857cdf4039c14"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L02",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "bfcabb7135db72400966e8cb21e864233b9aacca61285087f0ac299c4eeb2848"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L03",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "c3083436f6deff067c6ae78183f8294a6d806eac4067f76f318f298cec149ca1"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L02",
+      "questionId": "owner",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "85808ed793d51a64b02d5adbede085b0ea826370e32d6b7307c24a3484b3ed37"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L02",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "8d38c9df67666127d039fb1d542c8108707f800768c4c0e2126123bc803575e1"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L03",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "084747a965c33d219b448c8b8005fc4eb8615cc2e0be88bbd6ad0c674cbaa0c1",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L03",
+      "questionId": "owner",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "6e7392ba174ec8d06d3c446aacf288ee32119e2df876470ff26917eb86839b51"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L04",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "46dfffde92537dd7979031354d700c7b7850c1297e16befe64c64ef8a478ecdb"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L03",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "c1f2d8d710a21c5a0f5c659c1388f9b8014291717c7c26bbfd6d99bae3726e19"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L04",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "0b199841d0eced52a66551da72004affae7dccbfe649be2f40d1b0e074511a46",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L04",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "5ec37dd7c0ba18a917d25812806a9c02255d4214247211e4cb8af5299a8a00ef"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L05",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "9e4412d436e3b83b55b330239b1d3634cf2146e7592a71c30e2a0624ee8ed2e9"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L04",
+      "questionId": "owner",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "20e896c8ff667194d79a0c7b99e1fdde5110120edfd558ae1cd4fcb3d765fb6b"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L05",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "0268f3ea8fcf4a0d17f34995e104f8ac111f196571aad8e409683d7dd1e3337e"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L05",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "18a37e607e810543830ecede9655e6da36a1727e6e33b8c7259a9465e81c83ea",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L06",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "2f10a9b70ce39103b1882c8c3de18087f1498130f28e97ca8ca7fec776eb84b5"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L05",
+      "questionId": "owner",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "f2d1b61c1ba588d7bd26ebc84a89090cc64150840ef220081e094fd576ea8863"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L06",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "77c2f6e735ec68929080f068366ada81429ed324951600cd096de3e0535063ce",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L06",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "607fe656eaddd4dd53335f8bad12a368148eaffd2d6c911ef4f242d247ec033b"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L07",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "05a35c6d981fb0ea05a7dc4da5dedafa731904a3a3c48819f1cffc9c55f3f8a4"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L06",
+      "questionId": "owner",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "4fc53927874da4a8237bdcc82ed00b607805ffc793f025bf8be23c52b78c08dd"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L07",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "2fa49524e8519d03d5388a98048f472d08d655d72b2f335dfebf2ae0d55a7667"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L08",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "c20a81780cd91845d1dffd8127df9472e4680405d1cbf0ad43170426c9156b24"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L08",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "5db7e924bcf3792703c4ec4ed6a27b99b5d48834e69ccf8fd47fca6e02237228"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L07",
+      "questionId": "owner",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "563640fb12ec46acb353900484c1ac1081e7f71972578dd4e95fda5af9677033"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L08",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "15bf46a798310a8e16597eec2eea89b563fcf1d0de2e496d7b848cb94a80579c"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L09",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "e39ef7b492eb961f7d3312f02db019063394b4236840f2fe7c36ec13163e1413"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L07",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "ba6b0d6cddd643fdb1fa043ca41940139d13b01f770edc57220fab239a2939b2"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L08",
+      "questionId": "owner",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "fefaf182babddb32723bc7362222e3e466d8d98767304008ec80cb39811a54f5"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L09",
+      "questionId": "owner",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "a309a7383d8ecc324ddb188bb840cee8c2fe79cefe653d0e6ac89052388702a4"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L10",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "4d3b76c540dfffff201ed549e8f9ad07ae5314588f343cdef2f2ed85c11ba9ff"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L09",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "402f7f6ee413afabbe913dceef36030240916711a59feb8358e54be3dcd02cab"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L09",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "a45623e864a6e47f7097ba85e39a704c8bdbac2c3c408eed38f11cc8585f921f",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L10",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "c1b9a35ed5c8fa883b0b29fd4ebf43e345091818cca31caeac33204b6268f86b",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L11",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "96b316ebb7daeadacdd92f53a8ff11901ebd38b7ee6896e565333764e2ebb55d"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L10",
+      "questionId": "owner",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "dd482e584079ceeeacbfedf54aa16b726d62b87e90a203ec90da95cdb5beb32f"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L11",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "9cf0d9d6c9fea60463735c758737cd79f5bcaa8ec429758d94820ec32005408f"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L10",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "59b9f7edcdda5953d26eb5bd70aabb457614f7aef310ed704ea43f1a4557b710"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L11",
+      "questionId": "owner",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "1d300f1754930734260b0d46f145a16577e3dcf2602f3010d548b72693f157b4"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L11",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "d062ad5f639c987d1d3501a051ada234c50e9fb2412cb0366d3907cba6ba819f"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L12",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "46f92f4d71a723734411ebbd53fe817e935a7e4fe142a3c00d38b688bc1bd608"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L12",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "c99ab16c4c6ef5d938f34d67ceca728e66b0f5a8f401e9b29ff1741f80492a6a"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L12",
+      "questionId": "owner",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "47b5009b473abcf01cb5d43f7846094ac14b68ffb1f65b5ccaf4625618d8d181"
+    },
+    {
+      "runId": "5ca589fd-408a-4471-a4bb-1a13147ad953",
+      "rowId": "HA-L12",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "1849ca441703a2ad39888ecb01df0d6c44021a517595806d27ee2281457727b9"
+    }
+  ],
+  "attempts": {
+    "HA-L01|due": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1644,
+        "claimed": {
+          "found": true,
+          "value": "2025-03-12",
+          "citations": [
+            {
+              "chunkId": "HA-L01@1.0#p1.c1",
+              "quote": "February 10, 2025"
+            },
+            {
+              "chunkId": "HA-L01@1.0#p1.c2",
+              "quote": "Your response to the above is requested within 30 days of the date of this letter."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L01|owner": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 2037,
+        "claimed": {
+          "found": true,
+          "value": "Halvorsen Therapeutics, Inc. (Attention: Dr. Priya Raman, Director, Regulatory Affairs CMC)",
+          "citations": [
+            {
+              "chunkId": "HA-L01@1.0#p1.c1",
+              "quote": "Halvorsen Therapeutics, Inc.\nAttention: Dr. Priya Raman, Director, Regulatory Affairs CMC"
+            },
+            {
+              "chunkId": "HA-L01@1.0#p1.c2",
+              "quote": "Your response to the above is requested within 30 days of the date of this letter."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L01|commitment": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1527,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 1424,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L01|met": [
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 2933,
+        "claimed": {
+          "found": true,
+          "value": "met",
+          "citations": [
+            {
+              "chunkId": "HA-L01@1.0#p1.c2",
+              "quote": "1. Provide comparative dissolution profiles at pH 1.2, 4.5 and 6.8 for three commercial-scale batches\nmanufactured with vegetable-origin magnesium stearate."
+            },
+            {
+              "chunkId": "HA-L01@1.0#p1.c2",
+              "quote": "Your response to the above is requested within 30 days of the date of this letter."
+            },
+            {
+              "chunkId": "SUB-TLV-0007@1.0#p1.c2",
+              "quote": "Response: Comparative dissolution profiles at pH 1.2, 4.5 and 6.8 are provided for commercial-scale batches\nTLV-24-031, TLV-24-032 and TLV-24-035, all manufactured with vegetable-origin magnesium stearate."
+            }
+          ],
+          "compareSideAbsent": false,
+          "note": "The FDA IR of 10 Feb 2025 requests dissolution profiles at pH 1.2, 4.5 and 6.8 for three commercial-scale batches made with vegetable-origin magnesium stearate, with a response due within 30 days. Sequence 0007, submitted 7 Mar 2025 and within that window, provides those profiles for three such batches (TLV-24-031, -032, -035).",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L02|due": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1597,
+        "claimed": {
+          "found": true,
+          "value": "2025-06-20",
+          "citations": [
+            {
+              "chunkId": "HA-L02@1.0#p1.c2",
+              "quote": "Within one year after the date of this letter, you are required to resubmit or take one of the other actions available under 21 CFR 314.110."
+            },
+            {
+              "chunkId": "HA-L02@1.0#p1.c1",
+              "quote": "June 20, 2024"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L02|commitment": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 2162,
+        "claimed": {
+          "found": true,
+          "value": "Provide a nitrosamine risk assessment for ziprenolol hydrochloride drug product, including confirmatory testing for N-nitroso-ziprenolol on three batches, as part of a complete resubmission",
+          "citations": [
+            {
+              "chunkId": "HA-L02@1.0#p1.c2",
+              "quote": "Provide a nitrosamine risk assessment for ziprenolol hydrochloride drug product, including confirmatory testing for N-nitroso-ziprenolol on three batches, as part of a complete resubmission."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L03|due": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1404,
+        "claimed": {
+          "found": true,
+          "value": "2025-05-30",
+          "citations": [
+            {
+              "chunkId": "HA-L03@1.0#p1.c2",
+              "quote": "Your response to the above is requested by 30 May 2025 (end of clock-stop)."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L02|owner": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1929,
+        "claimed": {
+          "found": true,
+          "value": "Halvorsen Therapeutics, Inc. (addressed to Mr. Daniel Okafor, Senior Manager, Regulatory Affairs)",
+          "citations": [
+            {
+              "chunkId": "HA-L02@1.0#p1.c1",
+              "quote": "Halvorsen Therapeutics, Inc."
+            },
+            {
+              "chunkId": "HA-L02@1.0#p1.c2",
+              "quote": "you are required to resubmit or take one of the other actions"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L02|met": [
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 3112,
+        "claimed": {
+          "found": true,
+          "value": "met",
+          "citations": [
+            {
+              "chunkId": "HA-L02@1.0#p1.c2",
+              "quote": "1. Provide a nitrosamine risk assessment for ziprenolol hydrochloride drug product, including confirmatory\ntesting for N-nitroso-ziprenolol on three batches, as part of a complete resubmission."
+            },
+            {
+              "chunkId": "SUB-ZPR-0010@1.0#p1.c2",
+              "quote": "This Class 2 resubmission responds to all deficiencies in the Complete Response Letter."
+            },
+            {
+              "chunkId": "SUB-ZPR-0010@1.0#p1.c2",
+              "quote": "A\nnitrosamine risk assessment is provided in 3.2.P.5.6, together with confirmatory testing for N-nitroso-ziprenolol\non batches ZPR-23-004, ZPR-23-005 and ZPR-23-007; all results were below the limit of quantitation (0.03\nppm)."
+            }
+          ],
+          "compareSideAbsent": false,
+          "note": "The CRL asks for a nitrosamine risk assessment with confirmatory N-nitroso-ziprenolol testing on three batches, submitted as a complete resubmission due within one year. Sequence 0010 (15 Jan 2025, within the year) is a Class 2 resubmission that provides the assessment and testing on three named batches.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L03|commitment": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1570,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 1409,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L03|owner": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1857,
+        "claimed": {
+          "found": true,
+          "value": "The applicant, Halvorsen Therapeutics, Inc. (attention Dr. Sofia Lindqvist, EU Regulatory Lead)",
+          "citations": [
+            {
+              "chunkId": "HA-L03@1.0#p1.c1",
+              "quote": "The following points must be addressed by the applicant."
+            },
+            {
+              "chunkId": "HA-L03@1.0#p1.c1",
+              "quote": "Halvorsen Therapeutics, Inc."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L04|due": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1688,
+        "claimed": {
+          "found": true,
+          "value": "2024-10-20",
+          "citations": [
+            {
+              "chunkId": "HA-L04@1.0#p1.c1",
+              "quote": "September 5, 2024"
+            },
+            {
+              "chunkId": "HA-L04@1.0#p1.c2",
+              "quote": "Your response to the above is requested within 45 calendar days of the date of this notice."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L03|met": [
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 3778,
+        "claimed": {
+          "found": true,
+          "value": "partially met",
+          "citations": [
+            {
+              "chunkId": "HA-L03@1.0#p1.c1",
+              "quote": "1. Major Objection 1: justify the control of asbestos in talc and provide the test results for three lots."
+            },
+            {
+              "chunkId": "HA-L03@1.0#p1.c2",
+              "quote": "2. Major Objection 2: provide an ICH Q3D elemental impurities risk assessment that includes the film-coat\ncomponents."
+            },
+            {
+              "chunkId": "SUB-ZPR-EU-0003@1.0#p1.c2",
+              "quote": "Major Objection 1: asbestos test results for talc lots T-2209, T-2214 and T-2301 by the Ph. Eur.\n0438 method are provided; all complied."
+            },
+            {
+              "chunkId": "SUB-ZPR-EU-0003@1.0#p1.c2",
+              "quote": "Major Objection 2: the elemental impurities risk assessment for\nthe film-coat components is in progress at the coating supplier and will be provided with the Day 180\nresponses."
+            },
+            {
+              "chunkId": "SUB-ZPR-EU-0006@1.0#p1.c1",
+              "quote": "Request 1: Provide the updated hypromellose specification and batch data for two lots of the 5 mPa·s grade."
+            }
+          ],
+          "compareSideAbsent": false,
+          "note": "The Day 120 letter raises two major objections: asbestos-in-talc control with three-lot results, and an ICH Q3D risk assessment covering the film-coat. Sequence 0003 provides the three-lot asbestos results but defers the Q3D assessment to Day 180, and sequence 0006 addresses only a hypromellose request, so the commitment is partially met.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L04|commitment": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1562,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 1399,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L04|met": [
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 3256,
+        "claimed": {
+          "found": true,
+          "value": "met",
+          "citations": [
+            {
+              "chunkId": "HA-L04@1.0#p1.c1",
+              "quote": "1. Provide bilingual (English/French) inner and outer labels and a certified Product Information document."
+            },
+            {
+              "chunkId": "SUB-RVS-CA-0001@1.0#p1.c2",
+              "quote": "Response: Bilingual inner and outer labels and the certified Product Information document are enclosed in\nModule 1.3."
+            }
+          ],
+          "compareSideAbsent": false,
+          "note": "The Health Canada notice requests bilingual inner and outer labels and a certified Product Information document. Sequence 0001 (15 Oct 2024) responds that both are enclosed in Module 1.3, which addresses the request in full. Sequence 0004 covers an unrelated CEP request.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L05|due": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1399,
+        "claimed": {
+          "found": true,
+          "value": "2026-06-30",
+          "citations": [
+            {
+              "chunkId": "HA-L05@1.0#p1.c2",
+              "quote": "Your response to the above is requested by June 30, 2026."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L04|owner": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1933,
+        "claimed": {
+          "found": true,
+          "value": "Halvorsen Therapeutics, Inc., attention Ms. Amélie Tremblay, Regulatory Affairs Manager (Canada)",
+          "citations": [
+            {
+              "chunkId": "HA-L04@1.0#p1.c1",
+              "quote": "Halvorsen Therapeutics, Inc."
+            },
+            {
+              "chunkId": "HA-L04@1.0#p1.c1",
+              "quote": "Attention: Ms. Amélie Tremblay, Regulatory Affairs Manager (Canada)"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L05|met": [
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 2629,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L05@1.0#p1.c2",
+              "quote": "1. Provide 12-month long-term stability data at 25 °C/60% RH for the three registration batches manufactured\nwith super-refined polysorbate 80."
+            },
+            {
+              "chunkId": "SUB-NXF-0011@1.0#p1.c1",
+              "quote": "Request 1: Submit revised carton and container labels with the corrected “Rx only” statement."
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's FDA information request (April 30, 2026) asks for 12-month 25 °C/60% RH stability data on three registration batches. Sequence 0011 (April 8, 2026, before the request) responds only to a February 12, 2026 advice letter about the \"Rx only\" carton and container labels and does not mention stability data.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L05|commitment": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1466,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 1426,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L06|due": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1392,
+        "claimed": {
+          "found": true,
+          "value": "2026-08-15",
+          "citations": [
+            {
+              "chunkId": "HA-L06@1.0#p1.c2",
+              "quote": "Your response to the above is requested by August 15, 2026."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L05|owner": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1327,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 1751,
+        "claimed": {
+          "found": true,
+          "value": "Halvorsen Therapeutics, Inc., the applicant addressed by the letter (Attention: Dr. Priya Raman, Director, Regulatory Affairs CMC). The letter does not name a commitment owner explicitly.",
+          "citations": [
+            {
+              "chunkId": "HA-L05@1.0#p1.c1",
+              "quote": "Halvorsen Therapeutics, Inc."
+            },
+            {
+              "chunkId": "HA-L05@1.0#p1.c1",
+              "quote": "Attention: Dr. Priya Raman, Director, Regulatory Affairs CMC"
+            },
+            {
+              "chunkId": "HA-L05@1.0#p1.c2",
+              "quote": "Your response to the above is requested by June 30, 2026."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L06|commitment": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1319,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 1471,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L06|met": [
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 2045,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L06@1.0#p1.c2",
+              "quote": "1. Submit a revised dissolution acceptance criterion of Q = 80% at 15 minutes with supporting batch data."
+            },
+            {
+              "chunkId": "HA-L06@1.0#p1.c2",
+              "quote": "Your response to the above is requested by August 15, 2026. Please submit your response as an amendment to this application."
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The FDA information request asks for a revised dissolution acceptance criterion of Q = 80% at 15 minutes, with supporting batch data, as an amendment due by August 15, 2026. No submission was found on the compared side for Rivastel 5 mg orodispersible tablets in the United States, so the commitment is not met.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L07|due": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1321,
+        "claimed": {
+          "found": true,
+          "value": "2026-10-01",
+          "citations": [
+            {
+              "chunkId": "HA-L07@1.0#p1.c2",
+              "quote": "Your response to the above is requested by 1 October 2026."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L06|owner": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 2075,
+        "claimed": {
+          "found": true,
+          "value": "Halvorsen Therapeutics, Inc. (attention Mr. Daniel Okafor, Senior Manager, Regulatory Affairs)",
+          "citations": [
+            {
+              "chunkId": "HA-L06@1.0#p1.c1",
+              "quote": "Halvorsen Therapeutics, Inc."
+            },
+            {
+              "chunkId": "HA-L06@1.0#p1.c1",
+              "quote": "Attention: Mr. Daniel Okafor, Senior Manager, Regulatory Affairs"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L07|commitment": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1373,
+        "claimed": {
+          "found": true,
+          "value": "Submit updated long-term stability data for three production-scale batches as post-authorisation measure REC 002.",
+          "citations": [
+            {
+              "chunkId": "HA-L07@1.0#p1.c1",
+              "quote": "Submit updated long-term stability data for three production-scale batches as post-authorisation measure"
+            },
+            {
+              "chunkId": "HA-L07@1.0#p1.c1",
+              "quote": "REC 002."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L08|due": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1336,
+        "claimed": {
+          "found": true,
+          "value": "2027-02-28",
+          "citations": [
+            {
+              "chunkId": "HA-L08@1.0#p1.c2",
+              "quote": "Your response to the above is requested no later than February 28, 2027."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L08|commitment": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1679,
+        "claimed": {
+          "found": true,
+          "value": "Update the Product Monograph and labels to add the hepatic impairment warning following the Health Canada safety review",
+          "citations": [
+            {
+              "chunkId": "HA-L08@1.0#p1.c1",
+              "quote": "Update the Product Monograph and labels to add the hepatic impairment warning following the Health Canada safety review."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L07|owner": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1730,
+        "claimed": {
+          "found": true,
+          "value": "the applicant (Halvorsen Therapeutics, Inc.)",
+          "citations": [
+            {
+              "chunkId": "HA-L07@1.0#p1.c1",
+              "quote": "The following points must be addressed by the applicant."
+            },
+            {
+              "chunkId": "HA-L07@1.0#p1.c1",
+              "quote": "Halvorsen Therapeutics, Inc."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L08|met": [
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 3201,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L08@1.0#p1.c1",
+              "quote": "1. Update the Product Monograph and labels to add the hepatic impairment warning following the Health\nCanada safety review."
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The Health Canada notice of October 20, 2026 asks for the Product Monograph and labels to be updated with a hepatic impairment warning. Neither compared sequence mentions this: seq 0001 (Oct 2024) answered a bilingual labels/Product Information request and seq 0004 (Feb 2026) supplied the magnesium stearate CEP, and both predate the notice.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L09|due": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1392,
+        "claimed": {
+          "found": true,
+          "value": "2026-12-20",
+          "citations": [
+            {
+              "chunkId": "HA-L09@1.0#p1.c2",
+              "quote": "Your response to the above is requested by December 20, 2026."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L07|met": [
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 1926,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L07@1.0#p1.c1",
+              "quote": "Submit updated long-term stability data for three production-scale batches as post-authorisation measure\nREC 002."
+            },
+            {
+              "chunkId": "HA-L07@1.0#p1.c2",
+              "quote": "Your response to the above is requested by 1 October 2026."
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The EMA letter asks for updated long-term stability data for three production-scale batches (PAM REC 002), with a response due by 1 October 2026. No submission for Tolvarin 10 mg tablets in the EU was found to compare against, so the commitment is not met.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L08|owner": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1984,
+        "claimed": {
+          "found": true,
+          "value": "Halvorsen Therapeutics, Inc. (Attention: Ms. Amélie Tremblay, Regulatory Affairs Manager (Canada))",
+          "citations": [
+            {
+              "chunkId": "HA-L08@1.0#p1.c1",
+              "quote": "Halvorsen Therapeutics, Inc."
+            },
+            {
+              "chunkId": "HA-L08@1.0#p1.c1",
+              "quote": "Attention: Ms. Amélie Tremblay, Regulatory Affairs Manager (Canada)"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L09|owner": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1885,
+        "claimed": {
+          "found": true,
+          "value": "Halvorsen Therapeutics, Inc. (Attention: Dr. Priya Raman, Director, Regulatory Affairs CMC)",
+          "citations": [
+            {
+              "chunkId": "HA-L09@1.0#p1.c1",
+              "quote": "Halvorsen Therapeutics, Inc."
+            },
+            {
+              "chunkId": "HA-L09@1.0#p1.c2",
+              "quote": "Your response to the above is requested by December 20, 2026."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L10|due": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1330,
+        "claimed": {
+          "found": true,
+          "value": "2026-03-01",
+          "citations": [
+            {
+              "chunkId": "HA-L10@1.0#p1.c2",
+              "quote": "Your response to the above is requested by 1 March 2026."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L09|met": [
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 2885,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L09@1.0#p1.c2",
+              "quote": "1. Provide an updated ICH Q3D elemental impurities risk assessment reflecting the change of colloidal silicon\ndioxide supplier."
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The FDA information request of November 5, 2026 asks for an updated ICH Q3D elemental impurities risk assessment for the colloidal silicon dioxide supplier change. Sequence 0007 (March 7, 2025) predates that request and answers a different February 10, 2025 request on dissolution profiles; it never mentions Q3D or colloidal silicon dioxide, so the commitment is not met.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L09|commitment": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1511,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 1424,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L10|commitment": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1754,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 1474,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L11|due": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1344,
+        "claimed": {
+          "found": true,
+          "value": "2026-04-15",
+          "citations": [
+            {
+              "chunkId": "HA-L11@1.0#p1.c2",
+              "quote": "Your response to the above is requested by April 15, 2026."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L10|owner": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1986,
+        "claimed": {
+          "found": true,
+          "value": "The applicant, Halvorsen Therapeutics, Inc. (Attention: Dr. Sofia Lindqvist, EU Regulatory Lead)",
+          "citations": [
+            {
+              "chunkId": "HA-L10@1.0#p1.c1",
+              "quote": "The following points must be addressed by the applicant."
+            },
+            {
+              "chunkId": "HA-L10@1.0#p1.c1",
+              "quote": "Halvorsen Therapeutics, Inc."
+            },
+            {
+              "chunkId": "HA-L10@1.0#p1.c1",
+              "quote": "Attention: Dr. Sofia Lindqvist, EU Regulatory Lead"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L11|commitment": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1955,
+        "claimed": {
+          "found": true,
+          "value": "Submit revised carton and container labels with the corrected “Rx only” statement, with a response requested by April 15, 2026, as an amendment to the application.",
+          "citations": [
+            {
+              "chunkId": "HA-L11@1.0#p1.c1",
+              "quote": "Submit revised carton and container labels with the corrected “Rx only” statement."
+            },
+            {
+              "chunkId": "HA-L11@1.0#p1.c2",
+              "quote": "Your response to the above is requested by April 15, 2026."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L10|met": [
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 3594,
+        "claimed": {
+          "found": true,
+          "value": "met",
+          "citations": [
+            {
+              "chunkId": "HA-L10@1.0#p1.c1",
+              "quote": "1. Provide the updated hypromellose specification and batch data for two lots of the 5 mPa·s grade."
+            },
+            {
+              "chunkId": "SUB-ZPR-EU-0006@1.0#p1.c2",
+              "quote": "Response: The updated hypromellose specification (substitution type 2910, nominal viscosity 5 mPa·s) and\nbatch data for lots H5-2511 and H5-2602 are provided in 3.2.P.4.1."
+            },
+            {
+              "chunkId": "SUB-ZPR-EU-0006@1.0#p1.c1",
+              "quote": "Re: EMEA/H/C/006104 — Ziprenol 25 mg film-coated tablets — eCTD sequence 0006 — Response to\nEMA Request for Supplementary Information dated 10 November 2025"
+            }
+          ],
+          "compareSideAbsent": false,
+          "note": "The EMA letter of 10 November 2025 requests the updated hypromellose specification and batch data for two lots of the 5 mPa·s grade, due by 1 March 2026. Sequence 0006, submitted 20 February 2026 (before the deadline), provides that specification and batch data for two lots, H5-2511 and H5-2602, so the request is fully met.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L11|owner": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1336,
+        "claimed": {
+          "found": true,
+          "value": "Halvorsen Therapeutics, Inc.",
+          "citations": [
+            {
+              "chunkId": "HA-L11@1.0#p1.c1",
+              "quote": "Halvorsen Therapeutics, Inc."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L11|met": [
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 2643,
+        "claimed": {
+          "found": true,
+          "value": "met",
+          "citations": [
+            {
+              "chunkId": "HA-L11@1.0#p1.c1",
+              "quote": "1. Submit revised carton and container labels with the corrected “Rx only” statement."
+            },
+            {
+              "chunkId": "HA-L11@1.0#p1.c2",
+              "quote": "Your response to the above is requested by April 15, 2026."
+            },
+            {
+              "chunkId": "SUB-NXF-0011@1.0#p1.c1",
+              "quote": "Response: Revised carton and container labels with the corrected “Rx only” statement are provided in Module\n1.14.1."
+            },
+            {
+              "chunkId": "SUB-NXF-0011@1.0#p1.c1",
+              "quote": "April 8, 2026"
+            }
+          ],
+          "compareSideAbsent": false,
+          "note": "The FDA advice letter asks for revised carton and container labels with the corrected “Rx only” statement, with a response due by April 15, 2026. Sequence 0011, dated April 8, 2026, states that these revised labels are provided in Module 1.14.1, so the commitment is met before the due date.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L12|due": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1702,
+        "claimed": {
+          "found": true,
+          "value": "2026-03-01",
+          "citations": [
+            {
+              "chunkId": "HA-L12@1.0#p1.c2",
+              "quote": "Your response to the above is requested within 90 calendar days of the date of this notice."
+            },
+            {
+              "chunkId": "HA-L12@1.0#p1.c1",
+              "quote": "December 1, 2025"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L12|commitment": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 2057,
+        "claimed": {
+          "found": true,
+          "value": "Respond to the Notice of Deficiency (provide CEP or equivalent TSE/BSE documentation for magnesium stearate) within 90 calendar days of the notice date, by submitting the response as an amendment to the application.",
+          "citations": [
+            {
+              "chunkId": "HA-L12@1.0#p1.c2",
+              "quote": "Your response to the above is requested within 90 calendar days of the date of this notice."
+            },
+            {
+              "chunkId": "HA-L12@1.0#p1.c2",
+              "quote": "response as an amendment to this application."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L12|owner": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1422,
+        "claimed": {
+          "found": true,
+          "value": "Dr. Marc-André Gagnon, Director, Bureau of Pharmaceutical Sciences, Health Canada",
+          "citations": [
+            {
+              "chunkId": "HA-L12@1.0#p1.c2",
+              "quote": "Dr. Marc-André\nGagnon\n\nDirector, Bureau of Pharmaceutical Sciences"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L12|met": [
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 3485,
+        "claimed": {
+          "found": true,
+          "value": "met",
+          "citations": [
+            {
+              "chunkId": "HA-L12@1.0#p1.c1",
+              "quote": "1. Provide the Certiflcate of Suitability\n(CEP) or equivalent TSE/BSE documentation for rnagnesium stearate."
+            },
+            {
+              "chunkId": "SUB-RVS-CA-0004@1.0#p1.c1",
+              "quote": "Re: HC Submission 254871 — Rivastel 5 mg orodispersible tablets — eCTD sequence 0004 — Response to\nHealth Canada Notice of Deficiency dated December 1, 2025"
+            },
+            {
+              "chunkId": "SUB-RVS-CA-0004@1.0#p1.c2",
+              "quote": "Response: The EDQM Certificate of Suitability R1-CEP 2019-114-Rev 02 for vegetable-origin magnesium\nstearate is enclosed in Module 3.2.R."
+            }
+          ],
+          "compareSideAbsent": false,
+          "note": "The 1 Dec 2025 Notice of Deficiency asks for the CEP or equivalent TSE/BSE documentation for magnesium stearate. Sequence 0004 (25 Feb 2026, within the 90-day window) responds to that notice and encloses EDQM CEP R1-CEP 2019-114-Rev 02 for magnesium stearate in Module 3.2.R.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ]
+  }
+}

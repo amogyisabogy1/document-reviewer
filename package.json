@@ -1,0 +1,40 @@
+{
+  "name": "ra-review",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "RA_INDEX=data/fixtures-index.sqlite RA_REVIEWS=fixtures/reviews RA_TEMPLATES=templates:fixtures/templates node --test --disable-warning=ExperimentalWarning test/*.test.ts",
+    "run-question": "node --env-file-if-exists=.env --disable-warning=ExperimentalWarning src/cli/run-question.ts",
+    "build": "vite build",
+    "start": "node --env-file-if-exists=.env --disable-warning=ExperimentalWarning src/server.ts",
+    "dev": "vite",
+    "eval": "node --env-file-if-exists=.env --disable-warning=ExperimentalWarning src/cli/eval.ts",
+    "smoke": "node test/ui/smoke.mjs \"#/\" \"#/reviews\" \"#/reviews/cmc-excipient-grade-justification-guidan-3231b3\" \"#/reviews/stability-6-questions-across-15-protocol-a3770e\" \"#/reviews/ha-letter-commitments-120-fda-complete-r-fb313b\" \"#/templates\" \"#/launch/cmc-excipients-eu-epar-test\"",
+    "screens": "node test/ui/screens.mjs",
+    "ui-test": "npm run -s smoke && node test/ui/home.mjs && node test/ui/picker.mjs && node test/ui/builder.mjs && node test/ui/delete.mjs && npm run -s screens",
+    "agree": "node --disable-warning=ExperimentalWarning src/cli/agree.ts",
+    "label": "node --disable-warning=ExperimentalWarning src/cli/label.ts",
+    "fixtures": "RA_CORPUS=fixtures/corpus RA_INDEX=data/fixtures-index.sqlite .venv/bin/python -I scripts/parse_corpus.py"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.8.0",
+    "@blueprintjs/core": "5.19.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.5",
+    "@types/react": "18.3.31",
+    "@types/react-dom": "18.3.7",
+    "@vitejs/plugin-react": "6.3.0",
+    "jsdom": "31.0.1",
+    "playwright": "1.65.1",
+    "typescript": "6.0.3",
+    "vite": "8.3.8"
+  }
+}

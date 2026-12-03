@@ -1,0 +1,22 @@
+{
+  "application": "NDA 217118",
+  "sequence": "0015",
+  "leaves": [
+    {
+      "leafId": "L-RVS-US-P4-002",
+      "operation": "replace",
+      "modifiedLeafId": "L-RVS-US-P4-001",
+      "section": "3.2.P.4",
+      "title": "Control of Excipients",
+      "href": "RVS-US-P4-0015.pdf"
+    },
+    {
+      "leafId": "L-RVS-US-P41-101",
+      "operation": "new",
+      "modifiedLeafId": null,
+      "section": "3.2.P.4.1",
+      "title": "Specifications (Excipients)",
+      "href": "RVS-US-SPEC-0015.pdf"
+    }
+  ]
+}

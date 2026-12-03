@@ -1,0 +1,92 @@
+{
+  "id": "ha-commitments",
+  "name": "Health authority commitments (sample data)",
+  "templateId": "ha-commitments",
+  "templateVersion": 2,
+  "template": {
+    "id": "ha-commitments",
+    "name": "Health authority letters: commitment, due date, met, owner",
+    "description": "For each health authority letter: what we committed to, the due date, whether a filing satisfies it, and who owns it.",
+    "version": 2,
+    "builtIn": true,
+    "defaultDocuments": {
+      "from": "search",
+      "filters": {
+        "docType": "ha-letter"
+      },
+      "confirmed": []
+    },
+    "inputs": {
+      "accepts": [
+        "ha-letter"
+      ],
+      "requires": [
+        "productCode",
+        "market"
+      ]
+    },
+    "questions": [
+      {
+        "id": "commitment",
+        "name": "Commitment",
+        "ask": "What did we commit to do? In a health authority letter this is what the letter requires us to provide or do.",
+        "answer": "text"
+      },
+      {
+        "id": "due",
+        "name": "Due date",
+        "ask": "By when?",
+        "answer": "date"
+      },
+      {
+        "id": "met",
+        "name": "Met?",
+        "ask": "Did we file something that satisfies this commitment?",
+        "answer": "choice",
+        "choices": [
+          "met",
+          "not met",
+          "partially met",
+          "cannot determine"
+        ],
+        "compareTo": {
+          "from": "related",
+          "docType": "submission",
+          "sameProduct": true
+        },
+        "onMissing": "not met",
+        "onAmbiguous": "cannot determine",
+        "intents": {
+          "not met": "danger",
+          "partially met": "danger",
+          "cannot determine": "warning"
+        }
+      },
+      {
+        "id": "owner",
+        "name": "Owner",
+        "ask": "Who owns this commitment? Give the person at our company named as the addressee or contact. Health authority staff are not owners; if no person at our company is named, the owner is not found.",
+        "answer": "text"
+      }
+    ]
+  },
+  "documents": {
+    "from": "upload",
+    "docIds": [
+      "HA-L01",
+      "HA-L02",
+      "HA-L03",
+      "HA-L04",
+      "HA-L05",
+      "HA-L06",
+      "HA-L07",
+      "HA-L08",
+      "HA-L09",
+      "HA-L10",
+      "HA-L11",
+      "HA-L12"
+    ]
+  },
+  "uploaded": [],
+  "createdAt": "2026-12-01T01:16:18.123Z"
+}

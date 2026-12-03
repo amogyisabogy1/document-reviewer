@@ -1,0 +1,22 @@
+{
+  "application": "EMEA/H/C/005812",
+  "sequence": "0000",
+  "leaves": [
+    {
+      "leafId": "L-TLV-EU-P4-001",
+      "operation": "new",
+      "modifiedLeafId": null,
+      "section": "3.2.P.4",
+      "title": "Control of Excipients",
+      "href": "TLV-EU-P4-0000.pdf"
+    },
+    {
+      "leafId": "L-TLV-EU-P41-001",
+      "operation": "new",
+      "modifiedLeafId": null,
+      "section": "3.2.P.4.1",
+      "title": "Specifications (Excipients)",
+      "href": "TLV-EU-SPEC-0000.pdf"
+    }
+  ]
+}

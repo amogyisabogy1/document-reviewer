@@ -1,0 +1,2406 @@
+{
+  "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+  "reviewId": "stability-protocols",
+  "model": "anthropic",
+  "startedAt": "2026-12-01T01:24:51.072Z",
+  "routing": "tiered",
+  "cachedCells": [],
+  "scope": {
+    "confirmed": true,
+    "note": "5 bundles, 19 documents",
+    "units": [
+      "STP-TLV-001",
+      "STP-ZPR-002",
+      "STP-NXF-003",
+      "STP-RVS-004",
+      "STP-TLV-005"
+    ]
+  },
+  "rows": [
+    {
+      "rowId": "STP-NXF-003",
+      "unitId": "STP-NXF-003"
+    },
+    {
+      "rowId": "STP-RVS-004",
+      "unitId": "STP-RVS-004"
+    },
+    {
+      "rowId": "STP-TLV-001",
+      "unitId": "STP-TLV-001"
+    },
+    {
+      "rowId": "STP-TLV-005",
+      "unitId": "STP-TLV-005"
+    },
+    {
+      "rowId": "STP-ZPR-002",
+      "unitId": "STP-ZPR-002"
+    }
+  ],
+  "splitCells": {},
+  "cells": {
+    "STP-NXF-003": {
+      "deviations": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "This row has no deviation or study report documents to read, so nothing was searched.",
+        "tier": "small",
+        "tokensUsed": 0
+      },
+      "storage": {
+        "value": {
+          "columns": [
+            "Condition",
+            "Setpoint"
+          ],
+          "rows": [
+            [
+              "Long-term",
+              "25 °C ± 2 °C / 60% RH ± 5% RH, upright and inverted"
+            ],
+            [
+              "Accelerated",
+              "40 °C ± 2 °C / NMT 25% RH, upright and inverted"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-NXF-003",
+            "docVersion": "1.0",
+            "chunkId": "STP-NXF-003@1.0#p1.c1",
+            "page": 1,
+            "charStart": 551,
+            "charEnd": 612,
+            "quote": "Long-term\n25 °C ± 2 °C / 60% RH ± 5% RH, upright and inverted",
+            "verified": true
+          },
+          {
+            "docId": "STP-NXF-003",
+            "docVersion": "1.0",
+            "chunkId": "STP-NXF-003@1.0#p1.c1",
+            "page": 1,
+            "charStart": 614,
+            "charEnd": 673,
+            "quote": "Accelerated\n40 °C ± 2 °C / NMT 25% RH, upright and inverted",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 2562
+      },
+      "criteria": {
+        "value": {
+          "columns": [
+            "Test",
+            "Acceptance criterion"
+          ],
+          "rows": [
+            [
+              "Assay",
+              "95.0–105.0% of label claim"
+            ],
+            [
+              "NXF-ox1",
+              "Not more than 0.5%"
+            ],
+            [
+              "pH",
+              "4.2–4.8"
+            ],
+            [
+              "Sodium benzoate content",
+              "80.0–110.0% of label claim"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-NXF-003",
+            "docVersion": "1.0",
+            "chunkId": "STP-NXF-003@1.0#p1.c2",
+            "page": 1,
+            "charStart": 957,
+            "charEnd": 989,
+            "quote": "Assay\n95.0–105.0% of label claim",
+            "verified": true
+          },
+          {
+            "docId": "STP-NXF-003",
+            "docVersion": "1.0",
+            "chunkId": "STP-NXF-003@1.0#p1.c2",
+            "page": 1,
+            "charStart": 991,
+            "charEnd": 1017,
+            "quote": "NXF-ox1\nNot more than 0.5%",
+            "verified": true
+          },
+          {
+            "docId": "STP-NXF-003",
+            "docVersion": "1.0",
+            "chunkId": "STP-NXF-003@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1019,
+            "charEnd": 1029,
+            "quote": "pH\n4.2–4.8",
+            "verified": true
+          },
+          {
+            "docId": "STP-NXF-003",
+            "docVersion": "1.0",
+            "chunkId": "STP-NXF-003@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1031,
+            "charEnd": 1081,
+            "quote": "Sodium benzoate content\n80.0–110.0% of label claim",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 2624
+      },
+      "bracketing": {
+        "value": {
+          "text": "Bracketing across fill volumes is justified under ICH Q1D because all presentations use the same amber PET bottle resin and closure, and the headspace-to-fill ratio of the 120 mL presentation lies between the two extremes (60 mL and 240 mL)."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-NXF-003",
+            "docVersion": "1.0",
+            "chunkId": "STP-NXF-003@1.0#p1.c3",
+            "page": 1,
+            "charStart": 1238,
+            "charEnd": 1434,
+            "quote": "This is justified under ICH Q1D because all presentations use the same amber PET bottle resin and closure, and the headspace-to-fill ratio of the 120 mL presentation lies between the two extremes.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 2706
+      },
+      "commitment": {
+        "value": {
+          "text": "Place the first three commercial batches on long-term stability under protocol STP-NXF-003, in both upright and inverted orientations, and report results annually."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "AP-NXF-0001",
+            "docVersion": "1.0",
+            "chunkId": "AP-NXF-0001@1.0#p1.c2",
+            "page": 1,
+            "charStart": 725,
+            "charEnd": 922,
+            "quote": "We acknowledge your commitment to place the first three commercial batches on long-term stability under protocol STP-NXF-003, in both upright and inverted orientations, and report results annually.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 2123
+      },
+      "timepoints": {
+        "value": {
+          "columns": [
+            "Condition",
+            "Timepoints"
+          ],
+          "rows": [
+            [
+              "Long-term",
+              "0, 3, 6, 9, 12, 18, 24, 48 months"
+            ],
+            [
+              "Accelerated",
+              "0, 1, 3, 6 months"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-NXF-003-A1",
+            "docVersion": "1.0",
+            "chunkId": "STP-NXF-003-A1@1.0#p1.c1",
+            "page": 1,
+            "charStart": 469,
+            "charEnd": 502,
+            "quote": "0, 3, 6, 9, 12, 18, 24, 48 months",
+            "verified": true
+          },
+          {
+            "docId": "STP-NXF-003",
+            "docVersion": "1.0",
+            "chunkId": "STP-NXF-003@1.0#p1.c2",
+            "page": 1,
+            "charStart": 775,
+            "charEnd": 792,
+            "quote": "0, 1, 3, 6 months",
+            "verified": true
+          },
+          {
+            "docId": "STP-NXF-003-A1",
+            "docVersion": "1.0",
+            "chunkId": "STP-NXF-003-A1@1.0#p1.c1",
+            "page": 1,
+            "charStart": 243,
+            "charEnd": 312,
+            "quote": "The 36-month long-term timepoint is replaced by a 48-month timepoint.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 3116
+      }
+    },
+    "STP-RVS-004": {
+      "storage": {
+        "value": {
+          "columns": [
+            "Condition",
+            "Setpoint"
+          ],
+          "rows": [
+            [
+              "Long-term",
+              "25 °C ± 2 °C / 60% RH ± 5% RH"
+            ],
+            [
+              "Accelerated",
+              "40 °C ± 2 °C / 75% RH ± 5% RH"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-RVS-004",
+            "docVersion": "1.0",
+            "chunkId": "STP-RVS-004@1.0#p1.c1",
+            "page": 1,
+            "charStart": 628,
+            "charEnd": 667,
+            "quote": "Long-term\n25 °C ± 2 °C / 60% RH ± 5% RH",
+            "verified": true
+          },
+          {
+            "docId": "STP-RVS-004",
+            "docVersion": "1.0",
+            "chunkId": "STP-RVS-004@1.0#p1.c2",
+            "page": 1,
+            "charStart": 669,
+            "charEnd": 710,
+            "quote": "Accelerated\n40 °C ± 2 °C / 75% RH ± 5% RH",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 2126
+      },
+      "criteria": {
+        "value": {
+          "columns": [
+            "Test",
+            "Acceptance criterion"
+          ],
+          "rows": [
+            [
+              "Assay",
+              "95.0–105.0% of label claim"
+            ],
+            [
+              "Total impurities",
+              "Not more than 1.0%"
+            ],
+            [
+              "Disintegration",
+              "Not more than 30 seconds"
+            ],
+            [
+              "Water content",
+              "Not more than 4.0% w/w"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-RVS-004",
+            "docVersion": "1.0",
+            "chunkId": "STP-RVS-004@1.0#p1.c2",
+            "page": 1,
+            "charStart": 991,
+            "charEnd": 1023,
+            "quote": "Assay\n95.0–105.0% of label claim",
+            "verified": true
+          },
+          {
+            "docId": "STP-RVS-004",
+            "docVersion": "1.0",
+            "chunkId": "STP-RVS-004@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1025,
+            "charEnd": 1060,
+            "quote": "Total impurities\nNot more than 1.0%",
+            "verified": true
+          },
+          {
+            "docId": "STP-RVS-004",
+            "docVersion": "1.0",
+            "chunkId": "STP-RVS-004@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1062,
+            "charEnd": 1101,
+            "quote": "Disintegration\nNot more than 30 seconds",
+            "verified": true
+          },
+          {
+            "docId": "STP-RVS-004",
+            "docVersion": "1.0",
+            "chunkId": "STP-RVS-004@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1103,
+            "charEnd": 1139,
+            "quote": "Water content\nNot more than 4.0% w/w",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 2230
+      },
+      "timepoints": {
+        "value": {
+          "columns": [
+            "Condition",
+            "Timepoints"
+          ],
+          "rows": [
+            [
+              "Long-term",
+              "0, 3, 6, 9, 12, 18, 24, 36 months"
+            ],
+            [
+              "Accelerated",
+              "0, 3, 6 months"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-RVS-004",
+            "docVersion": "1.0",
+            "chunkId": "STP-RVS-004@1.0#p1.c2",
+            "page": 1,
+            "charStart": 765,
+            "charEnd": 798,
+            "quote": "0, 3, 6, 9, 12, 18, 24, 36 months",
+            "verified": true
+          },
+          {
+            "docId": "STP-RVS-004",
+            "docVersion": "1.0",
+            "chunkId": "STP-RVS-004@1.0#p1.c2",
+            "page": 1,
+            "charStart": 812,
+            "charEnd": 826,
+            "quote": "0, 3, 6 months",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 2305
+      },
+      "commitment": {
+        "value": {
+          "text": "Place one production batch of each strength (5 mg and 20 mg) on long-term stability annually under protocol STP-RVS-004"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "AP-RVS-0001",
+            "docVersion": "1.0",
+            "chunkId": "AP-RVS-0001@1.0#p1.c2",
+            "page": 1,
+            "charStart": 734,
+            "charEnd": 888,
+            "quote": "We acknowledge your commitment to place one production batch of each strength (5 mg and 20 mg) on long-term stability annually under protocol STP-RVS-004.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 2173
+      },
+      "deviations": {
+        "value": {
+          "items": [
+            "Out-of-trend assay result at 9 months, 20 mg"
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "DEV-2026-0031",
+            "docVersion": "1.0",
+            "chunkId": "DEV-2026-0031@1.0#p1.c1",
+            "page": 1,
+            "charStart": 196,
+            "charEnd": 226,
+            "quote": "Out-of-trend assay result at 9",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1674
+      },
+      "bracketing": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: STP-RVS-004 v1.0 (all 2 pages).",
+        "tier": "frontier",
+        "tokensUsed": 3765
+      }
+    },
+    "STP-TLV-001": {
+      "criteria": {
+        "value": {
+          "columns": [
+            "Test",
+            "Acceptance criterion"
+          ],
+          "rows": [
+            [
+              "Assay",
+              "95.0–105.0% of label claim"
+            ],
+            [
+              "Total impurities",
+              "Not more than 1.0%"
+            ],
+            [
+              "Dissolution",
+              "Q = 80% at 30 minutes"
+            ],
+            [
+              "Water content",
+              "Not more than 3.0% w/w"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-TLV-001",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-001@1.0#p1.c2",
+            "page": 1,
+            "charStart": 884,
+            "charEnd": 889,
+            "quote": "Assay",
+            "verified": true
+          },
+          {
+            "docId": "STP-TLV-001",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-001@1.0#p1.c2",
+            "page": 1,
+            "charStart": 890,
+            "charEnd": 916,
+            "quote": "95.0–105.0% of label claim",
+            "verified": true
+          },
+          {
+            "docId": "STP-TLV-001",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-001@1.0#p1.c2",
+            "page": 1,
+            "charStart": 918,
+            "charEnd": 934,
+            "quote": "Total impurities",
+            "verified": true
+          },
+          {
+            "docId": "STP-TLV-001",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-001@1.0#p1.c2",
+            "page": 1,
+            "charStart": 935,
+            "charEnd": 953,
+            "quote": "Not more than 1.0%",
+            "verified": true
+          },
+          {
+            "docId": "STP-TLV-001",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-001@1.0#p1.c2",
+            "page": 1,
+            "charStart": 955,
+            "charEnd": 966,
+            "quote": "Dissolution",
+            "verified": true
+          },
+          {
+            "docId": "STP-TLV-001",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-001@1.0#p1.c2",
+            "page": 1,
+            "charStart": 967,
+            "charEnd": 988,
+            "quote": "Q = 80% at 30 minutes",
+            "verified": true
+          },
+          {
+            "docId": "STP-TLV-001",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-001@1.0#p1.c2",
+            "page": 1,
+            "charStart": 990,
+            "charEnd": 1003,
+            "quote": "Water content",
+            "verified": true
+          },
+          {
+            "docId": "STP-TLV-001",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-001@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1004,
+            "charEnd": 1026,
+            "quote": "Not more than 3.0% w/w",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 2778
+      },
+      "storage": {
+        "value": {
+          "columns": [
+            "Condition",
+            "Setpoint"
+          ],
+          "rows": [
+            [
+              "Long-term",
+              "25 °C ± 2 °C / 60% RH ± 5% RH"
+            ],
+            [
+              "Accelerated",
+              "40 °C ± 2 °C / 75% RH ± 5% RH"
+            ],
+            [
+              "Intermediate",
+              "30 °C ± 2 °C / 65% RH ± 5% RH"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-TLV-001",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-001@1.0#p1.c1",
+            "page": 1,
+            "charStart": 531,
+            "charEnd": 560,
+            "quote": "25 °C ± 2 °C / 60% RH ± 5% RH",
+            "verified": true
+          },
+          {
+            "docId": "STP-TLV-001",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-001@1.0#p1.c1",
+            "page": 1,
+            "charStart": 574,
+            "charEnd": 603,
+            "quote": "40 °C ± 2 °C / 75% RH ± 5% RH",
+            "verified": true
+          },
+          {
+            "docId": "STP-TLV-001-A1",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-001-A1@1.0#p1.c1",
+            "page": 1,
+            "charStart": 309,
+            "charEnd": 338,
+            "quote": "30 °C ± 2 °C / 65% RH ± 5% RH",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 3222
+      },
+      "timepoints": {
+        "value": {
+          "columns": [
+            "Condition",
+            "Timepoints"
+          ],
+          "rows": [
+            [
+              "Long-term",
+              "0, 3, 6, 9, 12, 18, 24, 36 months"
+            ],
+            [
+              "Accelerated",
+              "0, 3, 6 months"
+            ],
+            [
+              "Intermediate",
+              "0, 6, 9, 12 months"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-TLV-001",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-001@1.0#p1.c1",
+            "page": 1,
+            "charStart": 658,
+            "charEnd": 691,
+            "quote": "0, 3, 6, 9, 12, 18, 24, 36 months",
+            "verified": true
+          },
+          {
+            "docId": "STP-TLV-001",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-001@1.0#p1.c2",
+            "page": 1,
+            "charStart": 705,
+            "charEnd": 719,
+            "quote": "0, 3, 6 months",
+            "verified": true
+          },
+          {
+            "docId": "STP-TLV-001-A1",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-001-A1@1.0#p1.c1",
+            "page": 1,
+            "charStart": 509,
+            "charEnd": 527,
+            "quote": "0, 6, 9, 12 months",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 3023
+      },
+      "bracketing": {
+        "value": {
+          "text": "Bracketing and matrixing are not applied; the study uses a full design with a single strength in a single pack (HDPE bottle, 30 count), with every batch tested at every timepoint."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-TLV-001",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-001@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1057,
+            "charEnd": 1169,
+            "quote": "Bracketing and matrixing are not applied. The study uses a full design: a single strength in a single pack (HDPE",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 2322
+      },
+      "commitment": {
+        "value": {
+          "text": "Continue the registration stability study STP-TLV-001 through 36 months and place the first three commercial-scale batches on long-term stability at 25 °C/60% RH under protocol STP-TLV-005, reporting results in each Annual Report."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "AP-TLV-0001",
+            "docVersion": "1.0",
+            "chunkId": "AP-TLV-0001@1.0#p1.c2",
+            "page": 1,
+            "charStart": 711,
+            "charEnd": 975,
+            "quote": "We acknowledge your commitment to continue the registration stability study STP-TLV-001 through 36\nmonths and place the first three commercial-scale batches on long-term stability at 25 °C/60% RH under\nprotocol STP-TLV-005, reporting results in each Annual Report.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 2211
+      },
+      "deviations": {
+        "value": {
+          "items": [
+            "DEV-2022-0388"
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "SR-STB-21-014-24M",
+            "docVersion": "1.0",
+            "chunkId": "SR-STB-21-014-24M@1.0#p1.c2",
+            "page": 1,
+            "charStart": 776,
+            "charEnd": 799,
+            "quote": "deviation DEV-2022-0388",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 2038
+      }
+    },
+    "STP-TLV-005": {
+      "deviations": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "This row has no deviation or study report documents to read, so nothing was searched.",
+        "tier": "small",
+        "tokensUsed": 0
+      },
+      "storage": {
+        "value": {
+          "columns": [
+            "Condition",
+            "Setpoint"
+          ],
+          "rows": [
+            [
+              "Long-term",
+              "25 °C ± 2 °C / 60% RH ± 5% RH"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-TLV-005",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-005@1.0#p1.c1",
+            "page": 1,
+            "charStart": 549,
+            "charEnd": 588,
+            "quote": "Long-term\n25 °C ± 2 °C / 60% RH ± 5% RH",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1832
+      },
+      "timepoints": {
+        "value": {
+          "columns": [
+            "Condition",
+            "Timepoints"
+          ],
+          "rows": [
+            [
+              "Long-term",
+              "0, 3, 6, 9, 12, 18, 24, 36, 48 months"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-TLV-005",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-005@1.0#p1.c2",
+            "page": 1,
+            "charStart": 643,
+            "charEnd": 680,
+            "quote": "0, 3, 6, 9, 12, 18, 24, 36, 48 months",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1828
+      },
+      "criteria": {
+        "value": {
+          "columns": [
+            "Test",
+            "Acceptance criterion"
+          ],
+          "rows": [
+            [
+              "Assay",
+              "95.0–105.0% of label claim"
+            ],
+            [
+              "Total impurities",
+              "Not more than 1.0%"
+            ],
+            [
+              "Dissolution",
+              "Q = 80% at 30 minutes"
+            ],
+            [
+              "Water content",
+              "Not more than 3.0% w/w"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-TLV-005",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-005@1.0#p1.c2",
+            "page": 1,
+            "charStart": 845,
+            "charEnd": 850,
+            "quote": "Assay",
+            "verified": true
+          },
+          {
+            "docId": "STP-TLV-005",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-005@1.0#p1.c2",
+            "page": 1,
+            "charStart": 851,
+            "charEnd": 877,
+            "quote": "95.0–105.0% of label claim",
+            "verified": true
+          },
+          {
+            "docId": "STP-TLV-005",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-005@1.0#p1.c2",
+            "page": 1,
+            "charStart": 896,
+            "charEnd": 914,
+            "quote": "Not more than 1.0%",
+            "verified": true
+          },
+          {
+            "docId": "STP-TLV-005",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-005@1.0#p1.c2",
+            "page": 1,
+            "charStart": 928,
+            "charEnd": 949,
+            "quote": "Q = 80% at 30 minutes",
+            "verified": true
+          },
+          {
+            "docId": "STP-TLV-005",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-005@1.0#p1.c2",
+            "page": 1,
+            "charStart": 965,
+            "charEnd": 987,
+            "quote": "Not more than 3.0% w/w",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 2029
+      },
+      "commitment": {
+        "value": {
+          "text": "Continue the registration stability study STP-TLV-001 through 36 months and place the first three commercial-scale batches on long-term stability at 25 °C/60% RH under protocol STP-TLV-005, reporting results in each Annual Report."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "AP-TLV-0001",
+            "docVersion": "1.0",
+            "chunkId": "AP-TLV-0001@1.0#p1.c2",
+            "page": 1,
+            "charStart": 711,
+            "charEnd": 975,
+            "quote": "We acknowledge your commitment to continue the registration stability study STP-TLV-001 through 36\nmonths and place the first three commercial-scale batches on long-term stability at 25 °C/60% RH under protocol STP-TLV-005, reporting results in each Annual Report.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 2208
+      },
+      "bracketing": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: STP-TLV-005 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 3712
+      }
+    },
+    "STP-ZPR-002": {
+      "storage": {
+        "value": {
+          "columns": [
+            "Condition",
+            "Setpoint"
+          ],
+          "rows": [
+            [
+              "Long-term",
+              "25 °C ± 2 °C / 60% RH ± 5% RH"
+            ],
+            [
+              "Long-term (Zone IVb)",
+              "30 °C ± 2 °C / 75% RH ± 5% RH"
+            ],
+            [
+              "Accelerated",
+              "40 °C ± 2 °C / 75% RH ± 5% RH"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-ZPR-002",
+            "docVersion": "1.0",
+            "chunkId": "STP-ZPR-002@1.0#p1.c1",
+            "page": 1,
+            "charStart": 557,
+            "charEnd": 596,
+            "quote": "Long-term\n25 °C ± 2 °C / 60% RH ± 5% RH",
+            "verified": true
+          },
+          {
+            "docId": "STP-ZPR-002",
+            "docVersion": "1.0",
+            "chunkId": "STP-ZPR-002@1.0#p1.c1",
+            "page": 1,
+            "charStart": 598,
+            "charEnd": 648,
+            "quote": "Long-term (Zone IVb)\n30 °C ± 2 °C / 75% RH ± 5% RH",
+            "verified": true
+          },
+          {
+            "docId": "STP-ZPR-002",
+            "docVersion": "1.0",
+            "chunkId": "STP-ZPR-002@1.0#p1.c1",
+            "page": 1,
+            "charStart": 650,
+            "charEnd": 691,
+            "quote": "Accelerated\n40 °C ± 2 °C / 75% RH ± 5% RH",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 2383
+      },
+      "criteria": {
+        "value": {
+          "columns": [
+            "Test",
+            "Acceptance criterion"
+          ],
+          "rows": [
+            [
+              "Assay",
+              "95.0–105.0% of label claim"
+            ],
+            [
+              "N-nitroso-ziprenolol",
+              "Not more than 26.5 ng/day"
+            ],
+            [
+              "Total impurities",
+              "Not more than 1.5%"
+            ],
+            [
+              "Dissolution",
+              "Q = 80% at 30 minutes"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-ZPR-002",
+            "docVersion": "1.0",
+            "chunkId": "STP-ZPR-002@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1032,
+            "charEnd": 1037,
+            "quote": "Assay",
+            "verified": true
+          },
+          {
+            "docId": "STP-ZPR-002",
+            "docVersion": "1.0",
+            "chunkId": "STP-ZPR-002@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1038,
+            "charEnd": 1064,
+            "quote": "95.0–105.0% of label claim",
+            "verified": true
+          },
+          {
+            "docId": "STP-ZPR-002",
+            "docVersion": "1.0",
+            "chunkId": "STP-ZPR-002@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1087,
+            "charEnd": 1112,
+            "quote": "Not more than 26.5 ng/day",
+            "verified": true
+          },
+          {
+            "docId": "STP-ZPR-002",
+            "docVersion": "1.0",
+            "chunkId": "STP-ZPR-002@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1131,
+            "charEnd": 1149,
+            "quote": "Not more than 1.5%",
+            "verified": true
+          },
+          {
+            "docId": "STP-ZPR-002",
+            "docVersion": "1.0",
+            "chunkId": "STP-ZPR-002@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1163,
+            "charEnd": 1184,
+            "quote": "Q = 80% at 30 minutes",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 2391
+      },
+      "timepoints": {
+        "value": {
+          "columns": [
+            "Condition",
+            "Timepoints"
+          ],
+          "rows": [
+            [
+              "Long-term",
+              "0, 3, 6, 9, 12, 18, 24, 36, 48 months"
+            ],
+            [
+              "Long-term (Zone IVb)",
+              "0, 3, 6, 9, 12, 18, 24, 36 months"
+            ],
+            [
+              "Accelerated",
+              "0, 3, 6 months"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-ZPR-002",
+            "docVersion": "1.0",
+            "chunkId": "STP-ZPR-002@1.0#p1.c2",
+            "page": 1,
+            "charStart": 746,
+            "charEnd": 783,
+            "quote": "0, 3, 6, 9, 12, 18, 24, 36, 48 months",
+            "verified": true
+          },
+          {
+            "docId": "STP-ZPR-002",
+            "docVersion": "1.0",
+            "chunkId": "STP-ZPR-002@1.0#p1.c2",
+            "page": 1,
+            "charStart": 806,
+            "charEnd": 839,
+            "quote": "0, 3, 6, 9, 12, 18, 24, 36 months",
+            "verified": true
+          },
+          {
+            "docId": "STP-ZPR-002",
+            "docVersion": "1.0",
+            "chunkId": "STP-ZPR-002@1.0#p1.c2",
+            "page": 1,
+            "charStart": 853,
+            "charEnd": 867,
+            "quote": "0, 3, 6 months",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 2734
+      },
+      "bracketing": {
+        "value": {
+          "text": "Bracketing across blister pack sizes (14-count and 90-count packs tested to bracket 28-count and 56-count packs), justified under ICH Q1D because all pack sizes use the same PVC/PVdC/aluminium blister material, the same cavity geometry and the same tablet, so the extremes represent the intermediate sizes."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-ZPR-002",
+            "docVersion": "1.0",
+            "chunkId": "STP-ZPR-002@1.0#p1.c3",
+            "page": 1,
+            "charStart": 1352,
+            "charEnd": 1552,
+            "quote": "This is justified under ICH Q1D because all pack sizes use the same PVC/PVdC/aluminium blister material, the same cavity geometry and the same tablet, so the extremes represent the intermediate sizes.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 2139
+      },
+      "deviations": {
+        "value": {
+          "items": [
+            "Late pull of 6-month Zone IVb samples"
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "DEV-2025-0142",
+            "docVersion": "1.0",
+            "chunkId": "DEV-2025-0142@1.0#p1.c1",
+            "page": 1,
+            "charStart": 194,
+            "charEnd": 223,
+            "quote": "Late pull of 6-month Zone IVb",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1702
+      },
+      "commitment": {
+        "value": {
+          "text": "Continue long-term stability testing of the three primary batches under protocol STP-ZPR-002 through 48 months and submit the data in the Annual Report"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "AP-ZPR-0010",
+            "docVersion": "1.0",
+            "chunkId": "AP-ZPR-0010@1.0#p1.c2",
+            "page": 1,
+            "charStart": 729,
+            "charEnd": 915,
+            "quote": "We acknowledge your commitment to continue long-term stability testing of the three primary batches under protocol STP-ZPR-002 through 48 months and submit the data in the Annual Report.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1556
+      }
+    }
+  },
+  "jobs": [
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-NXF-003",
+      "questionId": "deviations",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "c6043562fb04421feec3671dac84d073c9119cec5dbef9a23db4a822f7f8db4d",
+      "failureKind": "retrieval"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-NXF-003",
+      "questionId": "storage",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "e0a37f63bbfb1da973700d2f46ad21ce96ab2d55a2b2f5eb2f4e3946ad60cc6e"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-NXF-003",
+      "questionId": "criteria",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "4b283991cc7f9ead4a8d82f77d28689ff4f193b669236c37eadb3a3548486985"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-NXF-003",
+      "questionId": "bracketing",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "93afb50d855cabdfc3ed11373792c263459f9f07fa349d4c979c05dea7e25fcf"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-NXF-003",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "4328aac2a6ca4881ff29d8249f0f7bd7ad09d44fd17c0d021dfeb088c10fa803"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-RVS-004",
+      "questionId": "storage",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "c47fee82e9d4ca30c647f0425447445cc5566dc542a3deef77399300b10ff404"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-NXF-003",
+      "questionId": "timepoints",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "f974d5a77d4a0e4567e8c3ff06781ee4d07f5fa7d4a395714d24218bdb16c4d1"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-RVS-004",
+      "questionId": "criteria",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "80b30f4e3183b5dd344e77e29401df70d753e7055b7accbe56a016da0d400cc3"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-RVS-004",
+      "questionId": "timepoints",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "f071f400e0219a5e53659fd747e8f7a6d2a64b022b9346a0cfd4f604ec8d227d"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-RVS-004",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "f532aa8f7785ca9b89f09153fe9bc5c33621a380c76e377281f0551a5076650d"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-RVS-004",
+      "questionId": "deviations",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "4e3ef7f4c66b6be683a3a95ce367ca4485a2c3fa37bc5b7b1f55f43f834925d2"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-RVS-004",
+      "questionId": "bracketing",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "12f9526a670a91b0f3fc8a8b87c992215a9fdc4c817041c93f1f192fcef164e1",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-TLV-001",
+      "questionId": "criteria",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "50d4255f651a5988300374fb48a2ab1e923b00de442cda3170cc349d02e13f3d"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-TLV-001",
+      "questionId": "storage",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "467b97f9f2eaadc3c3573b6a7d0288f89fec88b53ceb6cf653be18e30e800bd3"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-TLV-001",
+      "questionId": "timepoints",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "36c847326f1391207882088aaac59bd7b79f82fd8e1ab030f7803dbe4c63e056"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-TLV-001",
+      "questionId": "bracketing",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "e06c9119e70843f5215e305670a28dd91f52d9ce88016cfe64b69ab90a9a3459"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-TLV-001",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "7372712036e63a3be3fe69a49c6dbf98874bfc47c25ed41fe5d12e5bf8329b53"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-TLV-001",
+      "questionId": "deviations",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "0503b8955ef00046f7dc447d701505a985d5d6a765157cc6cc2343d8eaa596b3"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-TLV-005",
+      "questionId": "deviations",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "fd6513f12a4d79a2d6e4a91ca5a7e8dafef0c948afa005bd8a622611acfe8233",
+      "failureKind": "retrieval"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-TLV-005",
+      "questionId": "storage",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "6fad3397be31c01f7771e564027b681a1365916842ff88a4d426047b8190b6c7"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-TLV-005",
+      "questionId": "timepoints",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "ea7a3440f921669c64f0c371d38411bcd001d3343f1b0dcb2e6cbe8fd60a4635"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-TLV-005",
+      "questionId": "criteria",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "0c7063627ce52b1a8d9a08da733b6c865abfec82aacbee196d962d0997a542b7"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-TLV-005",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "7697d2c820735447b88a9d4680ec0caafb328f587e7b420bff78f2825e52b043"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-ZPR-002",
+      "questionId": "storage",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "efb3ece1846f13e0c66d92e1911db94c2fd64b1b43aa3826ea3b8ba097729623"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-ZPR-002",
+      "questionId": "criteria",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "d02c977b9d69f6f7aa6a437c17e947a897001867ca58f33296dba79eb471b175"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-ZPR-002",
+      "questionId": "timepoints",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "a7a9bcf5dd88ed0828113a2e746f9fa809a9c2b3c30b8eaf77108c023c3b77cd"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-ZPR-002",
+      "questionId": "bracketing",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "2ff4bea571f5b56856f56373c602b64a5a38e8522c2dfd0eb8466cc2aeac57a1"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-ZPR-002",
+      "questionId": "deviations",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "0a8524c66caf12a2f14e1f25260843112b0da5d5528474cd771a7ec9aa8b3afd"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-TLV-005",
+      "questionId": "bracketing",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "338dbe82a18e31edad828c292bac763aebfb2e21235ff955900b7acd597764a5",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "1f6ee406-6619-4854-92f9-40c3e40ca591",
+      "rowId": "STP-ZPR-002",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "db8606e5d654a902d2429e476eea91fcb1ac3e15c9a92e25cb11cdc71fbe5ef9"
+    }
+  ],
+  "attempts": {
+    "STP-NXF-003|deviations": [],
+    "STP-NXF-003|storage": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 2562,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "Condition",
+              "Setpoint"
+            ],
+            "rows": [
+              [
+                "Long-term",
+                "25 °C ± 2 °C / 60% RH ± 5% RH, upright and inverted"
+              ],
+              [
+                "Accelerated",
+                "40 °C ± 2 °C / NMT 25% RH, upright and inverted"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-NXF-003@1.0#p1.c1",
+              "quote": "Long-term\n25 °C ± 2 °C / 60% RH ± 5% RH, upright and inverted"
+            },
+            {
+              "chunkId": "STP-NXF-003@1.0#p1.c1",
+              "quote": "Accelerated\n40 °C ± 2 °C / NMT 25% RH, upright and inverted"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-NXF-003|criteria": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 2624,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "Test",
+              "Acceptance criterion"
+            ],
+            "rows": [
+              [
+                "Assay",
+                "95.0–105.0% of label claim"
+              ],
+              [
+                "NXF-ox1",
+                "Not more than 0.5%"
+              ],
+              [
+                "pH",
+                "4.2–4.8"
+              ],
+              [
+                "Sodium benzoate content",
+                "80.0–110.0% of label claim"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-NXF-003@1.0#p1.c2",
+              "quote": "Assay\n95.0–105.0% of label claim"
+            },
+            {
+              "chunkId": "STP-NXF-003@1.0#p1.c2",
+              "quote": "NXF-ox1\nNot more than 0.5%"
+            },
+            {
+              "chunkId": "STP-NXF-003@1.0#p1.c2",
+              "quote": "pH\n4.2–4.8"
+            },
+            {
+              "chunkId": "STP-NXF-003@1.0#p1.c2",
+              "quote": "Sodium benzoate content\n80.0–110.0% of label claim"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-NXF-003|bracketing": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 2706,
+        "claimed": {
+          "found": true,
+          "value": "Bracketing across fill volumes is justified under ICH Q1D because all presentations use the same amber PET bottle resin and closure, and the headspace-to-fill ratio of the 120 mL presentation lies between the two extremes (60 mL and 240 mL).",
+          "citations": [
+            {
+              "chunkId": "STP-NXF-003@1.0#p1.c3",
+              "quote": "This is justified under ICH Q1D because all presentations use the same amber PET bottle resin and closure, and the headspace-to-fill ratio of the 120 mL presentation lies between the two extremes."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-NXF-003|commitment": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 2123,
+        "claimed": {
+          "found": true,
+          "value": "Place the first three commercial batches on long-term stability under protocol STP-NXF-003, in both upright and inverted orientations, and report results annually.",
+          "citations": [
+            {
+              "chunkId": "AP-NXF-0001@1.0#p1.c2",
+              "quote": "We acknowledge your commitment to place the first three commercial batches on long-term stability under protocol STP-NXF-003, in both upright and inverted orientations, and report results annually."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-RVS-004|storage": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 2126,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "Condition",
+              "Setpoint"
+            ],
+            "rows": [
+              [
+                "Long-term",
+                "25 °C ± 2 °C / 60% RH ± 5% RH"
+              ],
+              [
+                "Accelerated",
+                "40 °C ± 2 °C / 75% RH ± 5% RH"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-RVS-004@1.0#p1.c1",
+              "quote": "Long-term\n25 °C ± 2 °C / 60% RH ± 5% RH"
+            },
+            {
+              "chunkId": "STP-RVS-004@1.0#p1.c2",
+              "quote": "Accelerated\n40 °C ± 2 °C / 75% RH ± 5% RH"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-NXF-003|timepoints": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 3116,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "Condition",
+              "Timepoints"
+            ],
+            "rows": [
+              [
+                "Long-term",
+                "0, 3, 6, 9, 12, 18, 24, 48 months"
+              ],
+              [
+                "Accelerated",
+                "0, 1, 3, 6 months"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-NXF-003-A1@1.0#p1.c1",
+              "quote": "0, 3, 6, 9, 12, 18, 24, 48 months"
+            },
+            {
+              "chunkId": "STP-NXF-003@1.0#p1.c2",
+              "quote": "0, 1, 3, 6 months"
+            },
+            {
+              "chunkId": "STP-NXF-003-A1@1.0#p1.c1",
+              "quote": "The 36-month long-term timepoint is replaced by a 48-month timepoint."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-RVS-004|criteria": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 2230,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "Test",
+              "Acceptance criterion"
+            ],
+            "rows": [
+              [
+                "Assay",
+                "95.0–105.0% of label claim"
+              ],
+              [
+                "Total impurities",
+                "Not more than 1.0%"
+              ],
+              [
+                "Disintegration",
+                "Not more than 30 seconds"
+              ],
+              [
+                "Water content",
+                "Not more than 4.0% w/w"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-RVS-004@1.0#p1.c2",
+              "quote": "Assay\n95.0–105.0% of label claim"
+            },
+            {
+              "chunkId": "STP-RVS-004@1.0#p1.c2",
+              "quote": "Total impurities\nNot more than 1.0%"
+            },
+            {
+              "chunkId": "STP-RVS-004@1.0#p1.c2",
+              "quote": "Disintegration\nNot more than 30 seconds"
+            },
+            {
+              "chunkId": "STP-RVS-004@1.0#p1.c2",
+              "quote": "Water content\nNot more than 4.0% w/w"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-RVS-004|timepoints": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 2305,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "Condition",
+              "Timepoints"
+            ],
+            "rows": [
+              [
+                "Long-term",
+                "0, 3, 6, 9, 12, 18, 24, 36 months"
+              ],
+              [
+                "Accelerated",
+                "0, 3, 6 months"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-RVS-004@1.0#p1.c2",
+              "quote": "0, 3, 6, 9, 12, 18, 24, 36 months"
+            },
+            {
+              "chunkId": "STP-RVS-004@1.0#p1.c2",
+              "quote": "0, 3, 6 months"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-RVS-004|commitment": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 2173,
+        "claimed": {
+          "found": true,
+          "value": "Place one production batch of each strength (5 mg and 20 mg) on long-term stability annually under protocol STP-RVS-004",
+          "citations": [
+            {
+              "chunkId": "AP-RVS-0001@1.0#p1.c2",
+              "quote": "We acknowledge your commitment to place one production batch of each strength (5 mg and 20 mg) on long-term stability annually under protocol STP-RVS-004."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-RVS-004|deviations": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1674,
+        "claimed": {
+          "found": true,
+          "value": [
+            "Out-of-trend assay result at 9 months, 20 mg"
+          ],
+          "citations": [
+            {
+              "chunkId": "DEV-2026-0031@1.0#p1.c1",
+              "quote": "Out-of-trend assay result at 9"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-RVS-004|bracketing": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1982,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 1783,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-001|criteria": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 2778,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "Test",
+              "Acceptance criterion"
+            ],
+            "rows": [
+              [
+                "Assay",
+                "95.0–105.0% of label claim"
+              ],
+              [
+                "Total impurities",
+                "Not more than 1.0%"
+              ],
+              [
+                "Dissolution",
+                "Q = 80% at 30 minutes"
+              ],
+              [
+                "Water content",
+                "Not more than 3.0% w/w"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-TLV-001@1.0#p1.c2",
+              "quote": "Assay"
+            },
+            {
+              "chunkId": "STP-TLV-001@1.0#p1.c2",
+              "quote": "95.0–105.0% of label claim"
+            },
+            {
+              "chunkId": "STP-TLV-001@1.0#p1.c2",
+              "quote": "Total impurities"
+            },
+            {
+              "chunkId": "STP-TLV-001@1.0#p1.c2",
+              "quote": "Not more than 1.0%"
+            },
+            {
+              "chunkId": "STP-TLV-001@1.0#p1.c2",
+              "quote": "Dissolution"
+            },
+            {
+              "chunkId": "STP-TLV-001@1.0#p1.c2",
+              "quote": "Q = 80% at 30 minutes"
+            },
+            {
+              "chunkId": "STP-TLV-001@1.0#p1.c2",
+              "quote": "Water content"
+            },
+            {
+              "chunkId": "STP-TLV-001@1.0#p1.c2",
+              "quote": "Not more than 3.0% w/w"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-001|storage": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 3222,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "Condition",
+              "Setpoint"
+            ],
+            "rows": [
+              [
+                "Long-term",
+                "25 °C ± 2 °C / 60% RH ± 5% RH"
+              ],
+              [
+                "Accelerated",
+                "40 °C ± 2 °C / 75% RH ± 5% RH"
+              ],
+              [
+                "Intermediate",
+                "30 °C ± 2 °C / 65% RH ± 5% RH"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-TLV-001@1.0#p1.c1",
+              "quote": "25 °C ± 2 °C / 60% RH ± 5% RH"
+            },
+            {
+              "chunkId": "STP-TLV-001@1.0#p1.c1",
+              "quote": "40 °C ± 2 °C / 75% RH ± 5% RH"
+            },
+            {
+              "chunkId": "STP-TLV-001-A1@1.0#p1.c1",
+              "quote": "30 °C ± 2 °C / 65% RH ± 5% RH"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-001|timepoints": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 3023,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "Condition",
+              "Timepoints"
+            ],
+            "rows": [
+              [
+                "Long-term",
+                "0, 3, 6, 9, 12, 18, 24, 36 months"
+              ],
+              [
+                "Accelerated",
+                "0, 3, 6 months"
+              ],
+              [
+                "Intermediate",
+                "0, 6, 9, 12 months"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-TLV-001@1.0#p1.c1",
+              "quote": "0, 3, 6, 9, 12, 18, 24, 36 months"
+            },
+            {
+              "chunkId": "STP-TLV-001@1.0#p1.c2",
+              "quote": "0, 3, 6 months"
+            },
+            {
+              "chunkId": "STP-TLV-001-A1@1.0#p1.c1",
+              "quote": "0, 6, 9, 12 months"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-001|bracketing": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 2322,
+        "claimed": {
+          "found": true,
+          "value": "Bracketing and matrixing are not applied; the study uses a full design with a single strength in a single pack (HDPE bottle, 30 count), with every batch tested at every timepoint.",
+          "citations": [
+            {
+              "chunkId": "STP-TLV-001@1.0#p1.c2",
+              "quote": "Bracketing and matrixing are not applied. The study uses a full design: a single strength in a single pack (HDPE"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-001|commitment": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 2211,
+        "claimed": {
+          "found": true,
+          "value": "Continue the registration stability study STP-TLV-001 through 36 months and place the first three commercial-scale batches on long-term stability at 25 °C/60% RH under protocol STP-TLV-005, reporting results in each Annual Report.",
+          "citations": [
+            {
+              "chunkId": "AP-TLV-0001@1.0#p1.c2",
+              "quote": "We acknowledge your commitment to continue the registration stability study STP-TLV-001 through 36\nmonths and place the first three commercial-scale batches on long-term stability at 25 °C/60% RH under\nprotocol STP-TLV-005, reporting results in each Annual Report."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-001|deviations": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 2038,
+        "claimed": {
+          "found": true,
+          "value": [
+            "DEV-2022-0388"
+          ],
+          "citations": [
+            {
+              "chunkId": "SR-STB-21-014-24M@1.0#p1.c2",
+              "quote": "deviation DEV-2022-0388"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-005|deviations": [],
+    "STP-TLV-005|storage": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1832,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "Condition",
+              "Setpoint"
+            ],
+            "rows": [
+              [
+                "Long-term",
+                "25 °C ± 2 °C / 60% RH ± 5% RH"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-TLV-005@1.0#p1.c1",
+              "quote": "Long-term\n25 °C ± 2 °C / 60% RH ± 5% RH"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-005|timepoints": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1828,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "Condition",
+              "Timepoints"
+            ],
+            "rows": [
+              [
+                "Long-term",
+                "0, 3, 6, 9, 12, 18, 24, 36, 48 months"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-TLV-005@1.0#p1.c2",
+              "quote": "0, 3, 6, 9, 12, 18, 24, 36, 48 months"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-005|criteria": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 2029,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "Test",
+              "Acceptance criterion"
+            ],
+            "rows": [
+              [
+                "Assay",
+                "95.0–105.0% of label claim"
+              ],
+              [
+                "Total impurities",
+                "Not more than 1.0%"
+              ],
+              [
+                "Dissolution",
+                "Q = 80% at 30 minutes"
+              ],
+              [
+                "Water content",
+                "Not more than 3.0% w/w"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-TLV-005@1.0#p1.c2",
+              "quote": "Assay"
+            },
+            {
+              "chunkId": "STP-TLV-005@1.0#p1.c2",
+              "quote": "95.0–105.0% of label claim"
+            },
+            {
+              "chunkId": "STP-TLV-005@1.0#p1.c2",
+              "quote": "Not more than 1.0%"
+            },
+            {
+              "chunkId": "STP-TLV-005@1.0#p1.c2",
+              "quote": "Q = 80% at 30 minutes"
+            },
+            {
+              "chunkId": "STP-TLV-005@1.0#p1.c2",
+              "quote": "Not more than 3.0% w/w"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-005|commitment": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 2208,
+        "claimed": {
+          "found": true,
+          "value": "Continue the registration stability study STP-TLV-001 through 36 months and place the first three commercial-scale batches on long-term stability at 25 °C/60% RH under protocol STP-TLV-005, reporting results in each Annual Report.",
+          "citations": [
+            {
+              "chunkId": "AP-TLV-0001@1.0#p1.c2",
+              "quote": "We acknowledge your commitment to continue the registration stability study STP-TLV-001 through 36\nmonths and place the first three commercial-scale batches on long-term stability at 25 °C/60% RH under protocol STP-TLV-005, reporting results in each Annual Report."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-ZPR-002|storage": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 2383,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "Condition",
+              "Setpoint"
+            ],
+            "rows": [
+              [
+                "Long-term",
+                "25 °C ± 2 °C / 60% RH ± 5% RH"
+              ],
+              [
+                "Long-term (Zone IVb)",
+                "30 °C ± 2 °C / 75% RH ± 5% RH"
+              ],
+              [
+                "Accelerated",
+                "40 °C ± 2 °C / 75% RH ± 5% RH"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-ZPR-002@1.0#p1.c1",
+              "quote": "Long-term\n25 °C ± 2 °C / 60% RH ± 5% RH"
+            },
+            {
+              "chunkId": "STP-ZPR-002@1.0#p1.c1",
+              "quote": "Long-term (Zone IVb)\n30 °C ± 2 °C / 75% RH ± 5% RH"
+            },
+            {
+              "chunkId": "STP-ZPR-002@1.0#p1.c1",
+              "quote": "Accelerated\n40 °C ± 2 °C / 75% RH ± 5% RH"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-ZPR-002|criteria": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 2391,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "Test",
+              "Acceptance criterion"
+            ],
+            "rows": [
+              [
+                "Assay",
+                "95.0–105.0% of label claim"
+              ],
+              [
+                "N-nitroso-ziprenolol",
+                "Not more than 26.5 ng/day"
+              ],
+              [
+                "Total impurities",
+                "Not more than 1.5%"
+              ],
+              [
+                "Dissolution",
+                "Q = 80% at 30 minutes"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-ZPR-002@1.0#p1.c2",
+              "quote": "Assay"
+            },
+            {
+              "chunkId": "STP-ZPR-002@1.0#p1.c2",
+              "quote": "95.0–105.0% of label claim"
+            },
+            {
+              "chunkId": "STP-ZPR-002@1.0#p1.c2",
+              "quote": "Not more than 26.5 ng/day"
+            },
+            {
+              "chunkId": "STP-ZPR-002@1.0#p1.c2",
+              "quote": "Not more than 1.5%"
+            },
+            {
+              "chunkId": "STP-ZPR-002@1.0#p1.c2",
+              "quote": "Q = 80% at 30 minutes"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-ZPR-002|timepoints": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 2734,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "Condition",
+              "Timepoints"
+            ],
+            "rows": [
+              [
+                "Long-term",
+                "0, 3, 6, 9, 12, 18, 24, 36, 48 months"
+              ],
+              [
+                "Long-term (Zone IVb)",
+                "0, 3, 6, 9, 12, 18, 24, 36 months"
+              ],
+              [
+                "Accelerated",
+                "0, 3, 6 months"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-ZPR-002@1.0#p1.c2",
+              "quote": "0, 3, 6, 9, 12, 18, 24, 36, 48 months"
+            },
+            {
+              "chunkId": "STP-ZPR-002@1.0#p1.c2",
+              "quote": "0, 3, 6, 9, 12, 18, 24, 36 months"
+            },
+            {
+              "chunkId": "STP-ZPR-002@1.0#p1.c2",
+              "quote": "0, 3, 6 months"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-ZPR-002|bracketing": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 2139,
+        "claimed": {
+          "found": true,
+          "value": "Bracketing across blister pack sizes (14-count and 90-count packs tested to bracket 28-count and 56-count packs), justified under ICH Q1D because all pack sizes use the same PVC/PVdC/aluminium blister material, the same cavity geometry and the same tablet, so the extremes represent the intermediate sizes.",
+          "citations": [
+            {
+              "chunkId": "STP-ZPR-002@1.0#p1.c3",
+              "quote": "This is justified under ICH Q1D because all pack sizes use the same PVC/PVdC/aluminium blister material, the same cavity geometry and the same tablet, so the extremes represent the intermediate sizes."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-ZPR-002|deviations": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1702,
+        "claimed": {
+          "found": true,
+          "value": [
+            "Late pull of 6-month Zone IVb samples"
+          ],
+          "citations": [
+            {
+              "chunkId": "DEV-2025-0142@1.0#p1.c1",
+              "quote": "Late pull of 6-month Zone IVb"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-005|bracketing": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1913,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 1799,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "STP-ZPR-002|commitment": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 1556,
+        "claimed": {
+          "found": true,
+          "value": "Continue long-term stability testing of the three primary batches under protocol STP-ZPR-002 through 48 months and submit the data in the Annual Report",
+          "citations": [
+            {
+              "chunkId": "AP-ZPR-0010@1.0#p1.c2",
+              "quote": "We acknowledge your commitment to continue long-term stability testing of the three primary batches under protocol STP-ZPR-002 through 48 months and submit the data in the Annual Report."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ]
+  }
+}

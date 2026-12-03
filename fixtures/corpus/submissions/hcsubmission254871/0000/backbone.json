@@ -1,0 +1,22 @@
+{
+  "application": "HC Submission 254871",
+  "sequence": "0000",
+  "leaves": [
+    {
+      "leafId": "L-RVS-CA-P4-001",
+      "operation": "new",
+      "modifiedLeafId": null,
+      "section": "3.2.P.4",
+      "title": "Control of Excipients",
+      "href": "RVS-CA-P4-0000.pdf"
+    },
+    {
+      "leafId": "L-RVS-CA-P41-001",
+      "operation": "new",
+      "modifiedLeafId": null,
+      "section": "3.2.P.4.1",
+      "title": "Specifications (Excipients)",
+      "href": "RVS-CA-SPEC-0000.pdf"
+    }
+  ]
+}

@@ -1,0 +1,2383 @@
+{
+  "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+  "reviewId": "ha-commitments",
+  "model": "mock",
+  "startedAt": "2026-12-01T04:10:27.960Z",
+  "routing": "tiered",
+  "cachedCells": [],
+  "scope": {
+    "confirmed": true,
+    "note": "12 uploaded documents",
+    "units": [
+      "HA-L01",
+      "HA-L02",
+      "HA-L03",
+      "HA-L04",
+      "HA-L05",
+      "HA-L06",
+      "HA-L07",
+      "HA-L08",
+      "HA-L09",
+      "HA-L10",
+      "HA-L11",
+      "HA-L12"
+    ]
+  },
+  "rows": [
+    {
+      "rowId": "HA-L01",
+      "unitId": "HA-L01"
+    },
+    {
+      "rowId": "HA-L02",
+      "unitId": "HA-L02"
+    },
+    {
+      "rowId": "HA-L03",
+      "unitId": "HA-L03"
+    },
+    {
+      "rowId": "HA-L04",
+      "unitId": "HA-L04"
+    },
+    {
+      "rowId": "HA-L05",
+      "unitId": "HA-L05"
+    },
+    {
+      "rowId": "HA-L06",
+      "unitId": "HA-L06"
+    },
+    {
+      "rowId": "HA-L07",
+      "unitId": "HA-L07"
+    },
+    {
+      "rowId": "HA-L08",
+      "unitId": "HA-L08"
+    },
+    {
+      "rowId": "HA-L09",
+      "unitId": "HA-L09"
+    },
+    {
+      "rowId": "HA-L10",
+      "unitId": "HA-L10"
+    },
+    {
+      "rowId": "HA-L11",
+      "unitId": "HA-L11"
+    },
+    {
+      "rowId": "HA-L12",
+      "unitId": "HA-L12"
+    }
+  ],
+  "splitCells": {},
+  "cells": {
+    "HA-L01": {
+      "commitment": {
+        "value": {
+          "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L01",
+            "docVersion": "1.0",
+            "chunkId": "HA-L01@1.0#p1.c1",
+            "page": 1,
+            "charStart": 0,
+            "charEnd": 39,
+            "quote": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 624
+      },
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L01",
+            "docVersion": "1.0",
+            "chunkId": "HA-L01@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1065,
+            "charEnd": 1105,
+            "quote": "{signature on file} Marisol Vance, Ph.D.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 940,
+        "resolution": "Compared with SUB-TLV-0007 v1.0 (submitted 7 Mar 2025), the submission filed for this product under NDA 214567.",
+        "note": "The row's document names ; the compared document does not mention it.",
+        "searchedScope": "Read in full: SUB-TLV-0007 v1.0 (1 page)."
+      },
+      "owner": {
+        "value": {
+          "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L01",
+            "docVersion": "1.0",
+            "chunkId": "HA-L01@1.0#p1.c1",
+            "page": 1,
+            "charStart": 0,
+            "charEnd": 39,
+            "quote": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 645
+      },
+      "due": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L01 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 1198
+      }
+    },
+    "HA-L02": {
+      "commitment": {
+        "value": {
+          "text": "FDA COMPLETE RESPONSE LETTER"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L02",
+            "docVersion": "1.0",
+            "chunkId": "HA-L02@1.0#p1.c1",
+            "page": 1,
+            "charStart": 148,
+            "charEnd": 176,
+            "quote": "FDA COMPLETE RESPONSE LETTER",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 689
+      },
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L02",
+            "docVersion": "1.0",
+            "chunkId": "HA-L02@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1275,
+            "charEnd": 1315,
+            "quote": "{signature on file} Marisol Vance, Ph.D.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 1027,
+        "resolution": "Compared with SUB-ZPR-0010 v1.0 (submitted 15 Jan 2025), the submission filed for this product under NDA 215902.",
+        "note": "The row's document names ; the compared document does not mention it.",
+        "searchedScope": "Read in full: SUB-ZPR-0010 v1.0 (1 page)."
+      },
+      "owner": {
+        "value": {
+          "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L02",
+            "docVersion": "1.0",
+            "chunkId": "HA-L02@1.0#p1.c1",
+            "page": 1,
+            "charStart": 0,
+            "charEnd": 39,
+            "quote": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 710
+      },
+      "due": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L02 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 1328
+      }
+    },
+    "HA-L03": {
+      "commitment": {
+        "value": {
+          "text": "Major Objection 1: justify the control of asbestos in talc and provide the test results for three lots."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L03",
+            "docVersion": "1.0",
+            "chunkId": "HA-L03@1.0#p1.c1",
+            "page": 1,
+            "charStart": 541,
+            "charEnd": 644,
+            "quote": "Major Objection 1: justify the control of asbestos in talc and provide the test results for three lots.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 607
+      },
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L03",
+            "docVersion": "1.0",
+            "chunkId": "HA-L03@1.0#p1.c2",
+            "page": 1,
+            "charStart": 997,
+            "charEnd": 1054,
+            "quote": "{signature on file} Dr. Henrik Vos Head of Quality Office",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 1258,
+        "resolution": "Compared with SUB-ZPR-EU-0003 v1.0 (submitted 28 May 2025) and SUB-ZPR-EU-0006 v1.0 (submitted 20 Feb 2026), the submissions filed for this product under EMEA/H/C/006104.",
+        "note": "The row's document names ; the compared document does not mention it.",
+        "searchedScope": "Read in full: SUB-ZPR-EU-0003 v1.0 (1 page); SUB-ZPR-EU-0006 v1.0 (1 page)."
+      },
+      "owner": {
+        "value": {
+          "text": "If you have any questions, please contact the Product Lead, Ms. Ines Duarte."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L03",
+            "docVersion": "1.0",
+            "chunkId": "HA-L03@1.0#p1.c2",
+            "page": 1,
+            "charStart": 907,
+            "charEnd": 983,
+            "quote": "If you have any questions, please contact the Product Lead, Ms. Ines Duarte.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 628
+      },
+      "due": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L03 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 1164
+      }
+    },
+    "HA-L04": {
+      "commitment": {
+        "value": {
+          "text": "Health Canada / Santé Canada"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L04",
+            "docVersion": "1.0",
+            "chunkId": "HA-L04@1.0#p1.c1",
+            "page": 1,
+            "charStart": 0,
+            "charEnd": 28,
+            "quote": "Health Canada / Santé Canada",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 593
+      },
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L04",
+            "docVersion": "1.0",
+            "chunkId": "HA-L04@1.0#p1.c2",
+            "page": 1,
+            "charStart": 905,
+            "charEnd": 990,
+            "quote": "{signature on file} Dr. Marc-André Gagnon Director, Bureau of Pharmaceutical Sciences",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 1162,
+        "resolution": "Compared with SUB-RVS-CA-0001 v1.0 (submitted 15 Oct 2024) and SUB-RVS-CA-0004 v1.0 (submitted 25 Feb 2026), the submissions filed for this product under HC Submission 254871.",
+        "note": "The row's document names ; the compared document does not mention it.",
+        "searchedScope": "Read in full: SUB-RVS-CA-0001 v1.0 (1 page); SUB-RVS-CA-0004 v1.0 (1 page)."
+      },
+      "owner": {
+        "value": {
+          "text": "Health Canada / Santé Canada"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L04",
+            "docVersion": "1.0",
+            "chunkId": "HA-L04@1.0#p1.c1",
+            "page": 1,
+            "charStart": 0,
+            "charEnd": 28,
+            "quote": "Health Canada / Santé Canada",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 614
+      },
+      "due": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L04 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 1136
+      }
+    },
+    "HA-L05": {
+      "commitment": {
+        "value": {
+          "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L05",
+            "docVersion": "1.0",
+            "chunkId": "HA-L05@1.0#p1.c1",
+            "page": 1,
+            "charStart": 0,
+            "charEnd": 39,
+            "quote": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 616
+      },
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L05",
+            "docVersion": "1.0",
+            "chunkId": "HA-L05@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1034,
+            "charEnd": 1074,
+            "quote": "{signature on file} Marisol Vance, Ph.D.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 865,
+        "resolution": "Compared with SUB-NXF-0011 v1.0 (submitted 8 Apr 2026), the submission filed for this product under NDA 216330.",
+        "note": "The row's document names ; the compared document does not mention it.",
+        "searchedScope": "Read in full: SUB-NXF-0011 v1.0 (1 page)."
+      },
+      "owner": {
+        "value": {
+          "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L05",
+            "docVersion": "1.0",
+            "chunkId": "HA-L05@1.0#p1.c1",
+            "page": 1,
+            "charStart": 0,
+            "charEnd": 39,
+            "quote": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 637
+      },
+      "due": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L05 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 1182
+      }
+    },
+    "HA-L06": {
+      "commitment": {
+        "value": {
+          "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L06",
+            "docVersion": "1.0",
+            "chunkId": "HA-L06@1.0#p1.c1",
+            "page": 1,
+            "charStart": 0,
+            "charEnd": 39,
+            "quote": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 609
+      },
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L06",
+            "docVersion": "1.0",
+            "chunkId": "HA-L06@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1006,
+            "charEnd": 1046,
+            "quote": "{signature on file} Marisol Vance, Ph.D.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 595,
+        "resolution": "No submission for this product in the United States is in the library.",
+        "note": "The row's document names ; the compared document does not mention it.",
+        "searchedScope": "There was nothing to compare against. No submission for this product in the United States is in the library."
+      },
+      "owner": {
+        "value": {
+          "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L06",
+            "docVersion": "1.0",
+            "chunkId": "HA-L06@1.0#p1.c1",
+            "page": 1,
+            "charStart": 0,
+            "charEnd": 39,
+            "quote": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 630
+      },
+      "due": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L06 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 1168
+      }
+    },
+    "HA-L07": {
+      "commitment": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L07 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 1130
+      },
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L07",
+            "docVersion": "1.0",
+            "chunkId": "HA-L07@1.0#p1.c2",
+            "page": 1,
+            "charStart": 841,
+            "charEnd": 898,
+            "quote": "{signature on file} Dr. Henrik Vos Head of Quality Office",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 552,
+        "resolution": "No submission for this product in the European Union is in the library.",
+        "note": "The row's document names ; the compared document does not mention it.",
+        "searchedScope": "There was nothing to compare against. No submission for this product in the European Union is in the library."
+      },
+      "owner": {
+        "value": {
+          "text": "If you have any questions, please contact the Product Lead, Ms. Ines Duarte."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L07",
+            "docVersion": "1.0",
+            "chunkId": "HA-L07@1.0#p1.c2",
+            "page": 1,
+            "charStart": 751,
+            "charEnd": 827,
+            "quote": "If you have any questions, please contact the Product Lead, Ms. Ines Duarte.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 586
+      },
+      "due": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L07 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 1080
+      }
+    },
+    "HA-L08": {
+      "commitment": {
+        "value": {
+          "text": "HEALTH CANADA NOTICE"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L08",
+            "docVersion": "1.0",
+            "chunkId": "HA-L08@1.0#p1.c1",
+            "page": 1,
+            "charStart": 140,
+            "charEnd": 160,
+            "quote": "HEALTH CANADA NOTICE",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 582
+      },
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L08",
+            "docVersion": "1.0",
+            "chunkId": "HA-L08@1.0#p1.c2",
+            "page": 1,
+            "charStart": 881,
+            "charEnd": 966,
+            "quote": "{signature on file} Dr. Marc-André Gagnon Director, Bureau of Pharmaceutical Sciences",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 1150,
+        "resolution": "Compared with SUB-RVS-CA-0001 v1.0 (submitted 15 Oct 2024) and SUB-RVS-CA-0004 v1.0 (submitted 25 Feb 2026), the submissions filed for this product under HC Submission 254871.",
+        "note": "The row's document names ; the compared document does not mention it.",
+        "searchedScope": "Read in full: SUB-RVS-CA-0001 v1.0 (1 page); SUB-RVS-CA-0004 v1.0 (1 page)."
+      },
+      "owner": {
+        "value": {
+          "text": "HEALTH CANADA NOTICE"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L08",
+            "docVersion": "1.0",
+            "chunkId": "HA-L08@1.0#p1.c1",
+            "page": 1,
+            "charStart": 140,
+            "charEnd": 160,
+            "quote": "HEALTH CANADA NOTICE",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 603
+      },
+      "due": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L08 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 1114
+      }
+    },
+    "HA-L09": {
+      "commitment": {
+        "value": {
+          "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L09",
+            "docVersion": "1.0",
+            "chunkId": "HA-L09@1.0#p1.c1",
+            "page": 1,
+            "charStart": 0,
+            "charEnd": 39,
+            "quote": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 611
+      },
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L09",
+            "docVersion": "1.0",
+            "chunkId": "HA-L09@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1014,
+            "charEnd": 1054,
+            "quote": "{signature on file} Marisol Vance, Ph.D.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 928,
+        "resolution": "Compared with SUB-TLV-0007 v1.0 (submitted 7 Mar 2025), the submission filed for this product under NDA 214567.",
+        "note": "The row's document names ; the compared document does not mention it.",
+        "searchedScope": "Read in full: SUB-TLV-0007 v1.0 (1 page)."
+      },
+      "owner": {
+        "value": {
+          "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L09",
+            "docVersion": "1.0",
+            "chunkId": "HA-L09@1.0#p1.c1",
+            "page": 1,
+            "charStart": 0,
+            "charEnd": 39,
+            "quote": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 632
+      },
+      "due": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L09 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 1172
+      }
+    },
+    "HA-L10": {
+      "commitment": {
+        "value": {
+          "text": "Provide the updated hypromellose specification and batch data for two lots of the 5 mPa·s grade."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L10",
+            "docVersion": "1.0",
+            "chunkId": "HA-L10@1.0#p1.c1",
+            "page": 1,
+            "charStart": 534,
+            "charEnd": 630,
+            "quote": "Provide the updated hypromellose specification and batch data for two lots of the 5 mPa·s grade.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 567
+      },
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L10",
+            "docVersion": "1.0",
+            "chunkId": "HA-L10@1.0#p1.c2",
+            "page": 1,
+            "charStart": 845,
+            "charEnd": 902,
+            "quote": "{signature on file} Dr. Henrik Vos Head of Quality Office",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 1218,
+        "resolution": "Compared with SUB-ZPR-EU-0003 v1.0 (submitted 28 May 2025) and SUB-ZPR-EU-0006 v1.0 (submitted 20 Feb 2026), the submissions filed for this product under EMEA/H/C/006104.",
+        "note": "The row's document names ; the compared document does not mention it.",
+        "searchedScope": "Read in full: SUB-ZPR-EU-0003 v1.0 (1 page); SUB-ZPR-EU-0006 v1.0 (1 page)."
+      },
+      "owner": {
+        "value": {
+          "text": "If you have any questions, please contact the Product Lead, Ms. Ines Duarte."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L10",
+            "docVersion": "1.0",
+            "chunkId": "HA-L10@1.0#p1.c2",
+            "page": 1,
+            "charStart": 755,
+            "charEnd": 831,
+            "quote": "If you have any questions, please contact the Product Lead, Ms. Ines Duarte.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 588
+      },
+      "due": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L10 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 1084
+      }
+    },
+    "HA-L11": {
+      "commitment": {
+        "value": {
+          "text": "FDA ADVICE LETTER"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L11",
+            "docVersion": "1.0",
+            "chunkId": "HA-L11@1.0#p1.c1",
+            "page": 1,
+            "charStart": 148,
+            "charEnd": 165,
+            "quote": "FDA ADVICE LETTER",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 585
+      },
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L11",
+            "docVersion": "1.0",
+            "chunkId": "HA-L11@1.0#p1.c2",
+            "page": 1,
+            "charStart": 916,
+            "charEnd": 956,
+            "quote": "{signature on file} Marisol Vance, Ph.D.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 834,
+        "resolution": "Compared with SUB-NXF-0011 v1.0 (submitted 8 Apr 2026), the submission filed for this product under NDA 216330.",
+        "note": "The row's document names ; the compared document does not mention it.",
+        "searchedScope": "Read in full: SUB-NXF-0011 v1.0 (1 page)."
+      },
+      "owner": {
+        "value": {
+          "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L11",
+            "docVersion": "1.0",
+            "chunkId": "HA-L11@1.0#p1.c1",
+            "page": 1,
+            "charStart": 0,
+            "charEnd": 39,
+            "quote": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 606
+      },
+      "due": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L11 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 1120
+      }
+    },
+    "HA-L12": {
+      "commitment": {
+        "value": {
+          "text": "Health Canada / Santé Canada"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L12",
+            "docVersion": "1.0",
+            "chunkId": "HA-L12@1.0#p1.c1",
+            "page": 1,
+            "charStart": 0,
+            "charEnd": 28,
+            "quote": "Health Canada / Santé Canada",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 591
+      },
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L12",
+            "docVersion": "1.0",
+            "chunkId": "HA-L12@1.0#p1.c2",
+            "page": 1,
+            "charStart": 904,
+            "charEnd": 923,
+            "quote": "{signature on file}",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 1160,
+        "resolution": "Compared with SUB-RVS-CA-0001 v1.0 (submitted 15 Oct 2024) and SUB-RVS-CA-0004 v1.0 (submitted 25 Feb 2026), the submissions filed for this product under HC Submission 254871.",
+        "note": "The row's document names ; the compared document does not mention it.",
+        "searchedScope": "Read in full: SUB-RVS-CA-0001 v1.0 (1 page); SUB-RVS-CA-0004 v1.0 (1 page)."
+      },
+      "owner": {
+        "value": {
+          "text": "Health Canada / Santé Canada"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L12",
+            "docVersion": "1.0",
+            "chunkId": "HA-L12@1.0#p1.c1",
+            "page": 1,
+            "charStart": 0,
+            "charEnd": 28,
+            "quote": "Health Canada / Santé Canada",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 612
+      },
+      "due": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L12 v1.0 (1 page, scanned text).",
+        "tier": "frontier",
+        "tokensUsed": 1132
+      }
+    }
+  },
+  "jobs": [
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L01",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "81737d02c233c7a830e887f7f6c40238315389ba22e03b5873346d4b8db5f9f6"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L01",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "236f5b5adc06dc1ae5a6e2f09e3b6137c295a57369cfd261247c351cda4b06de"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L01",
+      "questionId": "owner",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "6a0716fddf83bd7dc7ad2ba3efbd323500cee71987e181b130d8e590899fb399"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L01",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "df0f7e4f5f021a5ee3499a2b20bd9a43b77afdbcc6cdb8736e5b9bca9d2bbd55",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L02",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "96ef157dfacdb4a4c09766a84b411e5dc6924e103649e5a417c62a0f99a543df"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L02",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "e3839715cce4a3898117b548b99bb0517ebf5f05dd26e5a4970f60bfca977756"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L02",
+      "questionId": "owner",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "6998af0b6e56a483597f4fabb07c9e591efcc471f6715a7ffb7e2d8d7a96a9e0"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L02",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "519b894254e1711377429afccaeaa6fc24c833bc3ccc0de805c46eaea19a7c36",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L03",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "4f3178babc4942002ab18ec7ae4f058f98f90105437710f9fd74aa710b6db5ed"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L03",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "9595a81bc6417b58516bb22c91fafc94742220871278a2c0310b92384e1d4b5b"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L03",
+      "questionId": "owner",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "0c1666aa1c98f94cbcab9ed0ea64df64572fb939be9a4289fc1b6462c4c671d3"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L03",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "16f672847d192605f770f7384acb8a4a097f98d1baef359d576bcfbff9563856",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L04",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "e7b15124de2c28d11437faa28aa9d06163682949bd9264648b79b95fa8148723"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L04",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "6a7bfdc229c9c5cb365f4eb095b9a8c74eddf6ce9d8852225e5a0b259ee9c10d"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L04",
+      "questionId": "owner",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "a011d0c3dfb59efb10cefd7097ba4f3629110f65f1d53a06add54856eba446f2"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L04",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "71ffd73495223beabb85ae9cf535ec81aa8448a8044882b3b8b7e4eed7125463",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L05",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "41d9d45305f2216c20067fbc8b59f67088d6a3f00b85b972e1ffd028038f04d8"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L05",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "19bc2bcdbce2c7da815652e480157548e145776fae390ca56e7180ffab7816a6"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L05",
+      "questionId": "owner",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "7d88e146c5b3ee27d1c0e7d151d54729a536ae752f0e4b583a3ec4d69d3b07a7"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L05",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "24924668f2622e9fcae8085d2d2d39fec1685ec0f13450464dd1b597f3e6118b",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L06",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "ae2b6dbf60afc86c6a6a3693ea99b488a859cccf54f8fd18963868edcfb2dd02"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L06",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "8a65b6e59701fd21b1aa24563ff0f1a0486a0d3b365ee238d26ace19efd2d928"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L06",
+      "questionId": "owner",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "625ae407400ba1079d78cec9ce63605d358fe8298921d8b989b18ac235ab514f"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L06",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "23f4960595064d928447f41ca3000b3fd1ddddd6eb1894ffee2c02a743008a56",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L07",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "161b2a77abf664833402e932341400819d679863ed27b7092e174cdde5514a03",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L07",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "803308e297a639cff7a9ee2623b5af289c90fcb562a540a4658f4a631b04b2d2"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L07",
+      "questionId": "owner",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "c53c0095db21dca997b1a1653b8e3e3bcc0054535a3e8ea26adbcdc0756d309b"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L07",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "d338ec5da31dce563a0e861449f735cb1760103813bed131783bca391d61f62d",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L08",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "1b8711e00488b7fd22e03e06ae9d643778fe2fe39aaf6d5baec3950e4ab60cab"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L08",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "566f58c287bc48dd91b2e62011b042938a42d595c74a8f78937080a2c618d9fa"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L08",
+      "questionId": "owner",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "0c5e8fa6ad411e345807b3f025c904bafb92ffc17d0a261dc018418482a71176"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L08",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "e5a4e0880dba75ca1ef5be1a716e2e4588b5ef0df649e266250c34ea3482f52f",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L09",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "f73a2fd8e26afb2d9681b493503f54c07f32f1b0d0c1db3912dc091b1d0ead94"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L09",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "7e4c021f491efdb5b5148e58fc9edf81948fd84b05c61e017edf6c98399ad418"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L09",
+      "questionId": "owner",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "a4c28b4f06e33eb8491aa8741b80a81d96ff55b03d22d2ce19d5746f0e88ea76"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L09",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "8dd1abdb0633b570420883568d639ae6da050014481fb3c203b6868159d2f5c0",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L10",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "6b8ee911cb40732b28f49ea8eb30b7b54d8582df0fd951f54b468a2b9bc2874e"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L10",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "9f1772fa78088cef5bd9ecab370c0921580c503769d561d6d19ef0281236c803"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L10",
+      "questionId": "owner",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "b380f4f63f01f591649c5a6a231dc77c2a36482b9656c5ff68f9f8584e5a64ad"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L11",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "d48b3dc7859b7dd9a928ff20c459401cd6f40e288eb9f4579890ae0b769b26d0"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L10",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "0ada266239eb2ef7821827d2b363ec26ce4ba1ff8b4145462b88dc54fdb3e2db",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L11",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "49bf60cf99769cb73edb5447235f12fc75bd192ece39605ac5da39a4a0395df7"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L11",
+      "questionId": "owner",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "c2dbf50df38ad3ac2dd0f2a302f61a27f4c988aaaaa2a4c4a165ec168bc45f66"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L12",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "090e355d2c25ffaa454e5427e2c31b020db6ac914d4cc739ba38a87e24299b1d"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L11",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "c80b8a502e90af8c5be6605c0a97c0f57f787cd218baacc575c03b878792b37d",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L12",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "75f2a16d78aced1f4bad25f8baaf32817d4e31370880d943d78ae2565b4a17a9"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L12",
+      "questionId": "owner",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "f80f0e858934d89a9142bc47f06a862e340a9fe525869c2e0f885ba3bc962d3b"
+    },
+    {
+      "runId": "1682bd10-01d1-4686-9eb1-2f63e6b1e77e",
+      "rowId": "HA-L12",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "150e18480ceb22272360299674cde3339d0b58c35e6ecbc2a363e57836383d4a",
+      "failureKind": "absent"
+    }
+  ],
+  "attempts": {
+    "HA-L01|commitment": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 624,
+        "claimed": {
+          "found": true,
+          "value": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "citations": [
+            {
+              "chunkId": "HA-L01@1.0#p1.c1",
+              "quote": "DEPARTMENT OF HEALTH AND HUMAN SERVICES"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L01|met": [
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 940,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L01@1.0#p1.c2",
+              "quote": "{signature on file} Marisol Vance, Ph.D."
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's document names ; the compared document does not mention it.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L01|owner": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 645,
+        "claimed": {
+          "found": true,
+          "value": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "citations": [
+            {
+              "chunkId": "HA-L01@1.0#p1.c1",
+              "quote": "DEPARTMENT OF HEALTH AND HUMAN SERVICES"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L01|due": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 599,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 599,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L02|commitment": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 689,
+        "claimed": {
+          "found": true,
+          "value": "FDA COMPLETE RESPONSE LETTER",
+          "citations": [
+            {
+              "chunkId": "HA-L02@1.0#p1.c1",
+              "quote": "FDA COMPLETE RESPONSE LETTER"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L02|met": [
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 1027,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L02@1.0#p1.c2",
+              "quote": "{signature on file} Marisol Vance, Ph.D."
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's document names ; the compared document does not mention it.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L02|owner": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 710,
+        "claimed": {
+          "found": true,
+          "value": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "citations": [
+            {
+              "chunkId": "HA-L02@1.0#p1.c1",
+              "quote": "DEPARTMENT OF HEALTH AND HUMAN SERVICES"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L02|due": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 664,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 664,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L03|commitment": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 607,
+        "claimed": {
+          "found": true,
+          "value": "Major Objection 1: justify the control of asbestos in talc and provide the test results for three lots.",
+          "citations": [
+            {
+              "chunkId": "HA-L03@1.0#p1.c1",
+              "quote": "Major Objection 1: justify the control of asbestos in talc and provide the test results for three lots."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L03|met": [
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 1258,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L03@1.0#p1.c2",
+              "quote": "{signature on file} Dr. Henrik Vos Head of Quality Office"
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's document names ; the compared document does not mention it.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L03|owner": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 628,
+        "claimed": {
+          "found": true,
+          "value": "If you have any questions, please contact the Product Lead, Ms. Ines Duarte.",
+          "citations": [
+            {
+              "chunkId": "HA-L03@1.0#p1.c2",
+              "quote": "If you have any questions, please contact the Product Lead, Ms. Ines Duarte."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L03|due": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 582,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 582,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L04|commitment": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 593,
+        "claimed": {
+          "found": true,
+          "value": "Health Canada / Santé Canada",
+          "citations": [
+            {
+              "chunkId": "HA-L04@1.0#p1.c1",
+              "quote": "Health Canada / Santé Canada"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L04|met": [
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 1162,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L04@1.0#p1.c2",
+              "quote": "{signature on file} Dr. Marc-André Gagnon Director, Bureau of Pharmaceutical Sciences"
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's document names ; the compared document does not mention it.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L04|owner": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 614,
+        "claimed": {
+          "found": true,
+          "value": "Health Canada / Santé Canada",
+          "citations": [
+            {
+              "chunkId": "HA-L04@1.0#p1.c1",
+              "quote": "Health Canada / Santé Canada"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L04|due": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 568,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 568,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L05|commitment": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 616,
+        "claimed": {
+          "found": true,
+          "value": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "citations": [
+            {
+              "chunkId": "HA-L05@1.0#p1.c1",
+              "quote": "DEPARTMENT OF HEALTH AND HUMAN SERVICES"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L05|met": [
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 865,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L05@1.0#p1.c2",
+              "quote": "{signature on file} Marisol Vance, Ph.D."
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's document names ; the compared document does not mention it.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L05|owner": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 637,
+        "claimed": {
+          "found": true,
+          "value": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "citations": [
+            {
+              "chunkId": "HA-L05@1.0#p1.c1",
+              "quote": "DEPARTMENT OF HEALTH AND HUMAN SERVICES"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L05|due": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 591,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 591,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L06|commitment": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 609,
+        "claimed": {
+          "found": true,
+          "value": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "citations": [
+            {
+              "chunkId": "HA-L06@1.0#p1.c1",
+              "quote": "DEPARTMENT OF HEALTH AND HUMAN SERVICES"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L06|met": [
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 595,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L06@1.0#p1.c2",
+              "quote": "{signature on file} Marisol Vance, Ph.D."
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's document names ; the compared document does not mention it.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L06|owner": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 630,
+        "claimed": {
+          "found": true,
+          "value": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "citations": [
+            {
+              "chunkId": "HA-L06@1.0#p1.c1",
+              "quote": "DEPARTMENT OF HEALTH AND HUMAN SERVICES"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L06|due": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 584,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 584,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L07|commitment": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 565,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 565,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L07|met": [
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 552,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L07@1.0#p1.c2",
+              "quote": "{signature on file} Dr. Henrik Vos Head of Quality Office"
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's document names ; the compared document does not mention it.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L07|owner": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 586,
+        "claimed": {
+          "found": true,
+          "value": "If you have any questions, please contact the Product Lead, Ms. Ines Duarte.",
+          "citations": [
+            {
+              "chunkId": "HA-L07@1.0#p1.c2",
+              "quote": "If you have any questions, please contact the Product Lead, Ms. Ines Duarte."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L07|due": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 540,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 540,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L08|commitment": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 582,
+        "claimed": {
+          "found": true,
+          "value": "HEALTH CANADA NOTICE",
+          "citations": [
+            {
+              "chunkId": "HA-L08@1.0#p1.c1",
+              "quote": "HEALTH CANADA NOTICE"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L08|met": [
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 1150,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L08@1.0#p1.c2",
+              "quote": "{signature on file} Dr. Marc-André Gagnon Director, Bureau of Pharmaceutical Sciences"
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's document names ; the compared document does not mention it.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L08|owner": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 603,
+        "claimed": {
+          "found": true,
+          "value": "HEALTH CANADA NOTICE",
+          "citations": [
+            {
+              "chunkId": "HA-L08@1.0#p1.c1",
+              "quote": "HEALTH CANADA NOTICE"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L08|due": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 557,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 557,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L09|commitment": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 611,
+        "claimed": {
+          "found": true,
+          "value": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "citations": [
+            {
+              "chunkId": "HA-L09@1.0#p1.c1",
+              "quote": "DEPARTMENT OF HEALTH AND HUMAN SERVICES"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L09|met": [
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 928,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L09@1.0#p1.c2",
+              "quote": "{signature on file} Marisol Vance, Ph.D."
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's document names ; the compared document does not mention it.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L09|owner": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 632,
+        "claimed": {
+          "found": true,
+          "value": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "citations": [
+            {
+              "chunkId": "HA-L09@1.0#p1.c1",
+              "quote": "DEPARTMENT OF HEALTH AND HUMAN SERVICES"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L09|due": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 586,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 586,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L10|commitment": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 567,
+        "claimed": {
+          "found": true,
+          "value": "Provide the updated hypromellose specification and batch data for two lots of the 5 mPa·s grade.",
+          "citations": [
+            {
+              "chunkId": "HA-L10@1.0#p1.c1",
+              "quote": "Provide the updated hypromellose specification and batch data for two lots of the 5 mPa·s grade."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L10|met": [
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 1218,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L10@1.0#p1.c2",
+              "quote": "{signature on file} Dr. Henrik Vos Head of Quality Office"
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's document names ; the compared document does not mention it.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L10|owner": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 588,
+        "claimed": {
+          "found": true,
+          "value": "If you have any questions, please contact the Product Lead, Ms. Ines Duarte.",
+          "citations": [
+            {
+              "chunkId": "HA-L10@1.0#p1.c2",
+              "quote": "If you have any questions, please contact the Product Lead, Ms. Ines Duarte."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L11|commitment": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 585,
+        "claimed": {
+          "found": true,
+          "value": "FDA ADVICE LETTER",
+          "citations": [
+            {
+              "chunkId": "HA-L11@1.0#p1.c1",
+              "quote": "FDA ADVICE LETTER"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L10|due": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 542,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 542,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L11|met": [
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 834,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L11@1.0#p1.c2",
+              "quote": "{signature on file} Marisol Vance, Ph.D."
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's document names ; the compared document does not mention it.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L11|owner": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 606,
+        "claimed": {
+          "found": true,
+          "value": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "citations": [
+            {
+              "chunkId": "HA-L11@1.0#p1.c1",
+              "quote": "DEPARTMENT OF HEALTH AND HUMAN SERVICES"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L12|commitment": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 591,
+        "claimed": {
+          "found": true,
+          "value": "Health Canada / Santé Canada",
+          "citations": [
+            {
+              "chunkId": "HA-L12@1.0#p1.c1",
+              "quote": "Health Canada / Santé Canada"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L11|due": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 560,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 560,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L12|met": [
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 1160,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L12@1.0#p1.c2",
+              "quote": "{signature on file}"
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's document names ; the compared document does not mention it.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L12|owner": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 612,
+        "claimed": {
+          "found": true,
+          "value": "Health Canada / Santé Canada",
+          "citations": [
+            {
+              "chunkId": "HA-L12@1.0#p1.c1",
+              "quote": "Health Canada / Santé Canada"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L12|due": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 566,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 566,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ]
+  }
+}

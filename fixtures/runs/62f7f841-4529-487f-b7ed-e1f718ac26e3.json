@@ -1,0 +1,621 @@
+{
+  "runId": "62f7f841-4529-487f-b7ed-e1f718ac26e3",
+  "reviewId": "ha-commitments",
+  "model": "mock",
+  "startedAt": "2026-12-01T01:16:18.123Z",
+  "scope": {
+    "confirmed": true,
+    "note": "12 uploaded documents",
+    "units": [
+      "HA-L01",
+      "HA-L02",
+      "HA-L03",
+      "HA-L04",
+      "HA-L05",
+      "HA-L06",
+      "HA-L07",
+      "HA-L08",
+      "HA-L09",
+      "HA-L10",
+      "HA-L11",
+      "HA-L12"
+    ]
+  },
+  "rows": [
+    {
+      "rowId": "HA-L01",
+      "unitId": "HA-L01"
+    },
+    {
+      "rowId": "HA-L02",
+      "unitId": "HA-L02"
+    },
+    {
+      "rowId": "HA-L03",
+      "unitId": "HA-L03"
+    },
+    {
+      "rowId": "HA-L04",
+      "unitId": "HA-L04"
+    },
+    {
+      "rowId": "HA-L05",
+      "unitId": "HA-L05"
+    },
+    {
+      "rowId": "HA-L06",
+      "unitId": "HA-L06"
+    },
+    {
+      "rowId": "HA-L07",
+      "unitId": "HA-L07"
+    },
+    {
+      "rowId": "HA-L08",
+      "unitId": "HA-L08"
+    },
+    {
+      "rowId": "HA-L09",
+      "unitId": "HA-L09"
+    },
+    {
+      "rowId": "HA-L10",
+      "unitId": "HA-L10"
+    },
+    {
+      "rowId": "HA-L11",
+      "unitId": "HA-L11"
+    },
+    {
+      "rowId": "HA-L12",
+      "unitId": "HA-L12"
+    }
+  ],
+  "splitCells": {},
+  "cells": {
+    "HA-L01": {
+      "due": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L01 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 1198
+      }
+    },
+    "HA-L02": {
+      "due": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L02 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 1328
+      }
+    },
+    "HA-L03": {
+      "due": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L03 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 1164
+      }
+    },
+    "HA-L04": {
+      "due": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L04 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 1136
+      }
+    },
+    "HA-L05": {
+      "due": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L05 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 1182
+      }
+    },
+    "HA-L06": {
+      "due": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L06 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 1168
+      }
+    },
+    "HA-L07": {
+      "due": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L07 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 1080
+      }
+    },
+    "HA-L08": {
+      "due": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L08 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 1114
+      }
+    },
+    "HA-L09": {
+      "due": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L09 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 1172
+      }
+    },
+    "HA-L10": {
+      "due": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L10 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 1084
+      }
+    },
+    "HA-L11": {
+      "due": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L11 v1.0 (1 page).",
+        "tier": "frontier",
+        "tokensUsed": 1120
+      }
+    },
+    "HA-L12": {
+      "due": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: HA-L12 v1.0 (1 page, scanned text).",
+        "tier": "frontier",
+        "tokensUsed": 1132
+      }
+    }
+  },
+  "jobs": [
+    {
+      "runId": "62f7f841-4529-487f-b7ed-e1f718ac26e3",
+      "rowId": "HA-L01",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "2be258ed2a1d6f3ddecee8723bbfea7b7e0b8ab4b20d268e676eec76e22f132d",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "62f7f841-4529-487f-b7ed-e1f718ac26e3",
+      "rowId": "HA-L02",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "09f1a8a898255412fbde0bd32526c45b65ea0bc382e3d21074ebdfe2fd53cf94",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "62f7f841-4529-487f-b7ed-e1f718ac26e3",
+      "rowId": "HA-L03",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "7f286993b9a1740c28e13847c49b74e56eba07a76eaeed0a1bcf304a6afcffe2",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "62f7f841-4529-487f-b7ed-e1f718ac26e3",
+      "rowId": "HA-L04",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "18ba83d0477f87665824ac1620ee64dbdcc09c48066d5b138684b3fbb287a731",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "62f7f841-4529-487f-b7ed-e1f718ac26e3",
+      "rowId": "HA-L05",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "c4f79492b6ef5dca77f0f52d85d14355e3ac4a81df2b18e0978a8a7c77d437b1",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "62f7f841-4529-487f-b7ed-e1f718ac26e3",
+      "rowId": "HA-L06",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "f26be041ed78de306145b39738feb7b10a45a01339a57a09b3492a333a24cb4c",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "62f7f841-4529-487f-b7ed-e1f718ac26e3",
+      "rowId": "HA-L07",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "ced4b01acc828de8bd8936ab0c55cf6297282ff511f6c97bb6eecf5a5b9383c5",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "62f7f841-4529-487f-b7ed-e1f718ac26e3",
+      "rowId": "HA-L08",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "da5f510361c5ec5826c37dd32d3fcf6e40c44ee938bafeddabd4e20151be63d5",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "62f7f841-4529-487f-b7ed-e1f718ac26e3",
+      "rowId": "HA-L09",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "4e06f60ed4877b594b8884b210b706f289401805572285502f9d9bb74327871f",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "62f7f841-4529-487f-b7ed-e1f718ac26e3",
+      "rowId": "HA-L10",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "ce504f518ed4feefc313876a8dda64d33712d8da38b3c9d62a420be2c66bc49f",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "62f7f841-4529-487f-b7ed-e1f718ac26e3",
+      "rowId": "HA-L11",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "3ed3ab63f1e70efe34fa23017779e80b837dca8a059dc94bba8a34d16e3cd810",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "62f7f841-4529-487f-b7ed-e1f718ac26e3",
+      "rowId": "HA-L12",
+      "questionId": "due",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "3642b77b75824be124f4722b5e69f35a165e5d693150b1613b792d46dba0a220",
+      "failureKind": "absent"
+    }
+  ],
+  "attempts": {
+    "HA-L01|due": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 599,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 599,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L02|due": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 664,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 664,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L03|due": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 582,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 582,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L04|due": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 568,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 568,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L05|due": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 591,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 591,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L06|due": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 584,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 584,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L07|due": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 540,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 540,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L08|due": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 557,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 557,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L09|due": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 586,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 586,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L10|due": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 542,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 542,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L11|due": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 560,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 560,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "HA-L12|due": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 566,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 566,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ]
+  }
+}

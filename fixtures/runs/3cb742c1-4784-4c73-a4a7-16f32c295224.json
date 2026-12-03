@@ -1,0 +1,741 @@
+{
+  "runId": "3cb742c1-4784-4c73-a4a7-16f32c295224",
+  "reviewId": "ha-commitments",
+  "model": "mock",
+  "startedAt": "2026-12-01T01:16:18.293Z",
+  "scope": {
+    "confirmed": true,
+    "note": "12 uploaded documents",
+    "units": [
+      "HA-L01",
+      "HA-L02",
+      "HA-L03",
+      "HA-L04",
+      "HA-L05",
+      "HA-L06",
+      "HA-L07",
+      "HA-L08",
+      "HA-L09",
+      "HA-L10",
+      "HA-L11",
+      "HA-L12"
+    ]
+  },
+  "rows": [
+    {
+      "rowId": "HA-L01",
+      "unitId": "HA-L01"
+    },
+    {
+      "rowId": "HA-L02",
+      "unitId": "HA-L02"
+    },
+    {
+      "rowId": "HA-L03",
+      "unitId": "HA-L03"
+    },
+    {
+      "rowId": "HA-L04",
+      "unitId": "HA-L04"
+    },
+    {
+      "rowId": "HA-L05",
+      "unitId": "HA-L05"
+    },
+    {
+      "rowId": "HA-L06",
+      "unitId": "HA-L06"
+    },
+    {
+      "rowId": "HA-L07",
+      "unitId": "HA-L07"
+    },
+    {
+      "rowId": "HA-L08",
+      "unitId": "HA-L08"
+    },
+    {
+      "rowId": "HA-L09",
+      "unitId": "HA-L09"
+    },
+    {
+      "rowId": "HA-L10",
+      "unitId": "HA-L10"
+    },
+    {
+      "rowId": "HA-L11",
+      "unitId": "HA-L11"
+    },
+    {
+      "rowId": "HA-L12",
+      "unitId": "HA-L12"
+    }
+  ],
+  "splitCells": {},
+  "cells": {
+    "HA-L01": {
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L01",
+            "docVersion": "1.0",
+            "chunkId": "HA-L01@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1065,
+            "charEnd": 1105,
+            "quote": "{signature on file} Marisol Vance, Ph.D.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 940,
+        "resolution": "Compared with SUB-TLV-0007 v1.0 (submitted 7 Mar 2025), the submission filed for this product under NDA 214567.",
+        "note": "The row's document names ; the compared document does not mention it.",
+        "searchedScope": "Read in full: SUB-TLV-0007 v1.0 (1 page)."
+      }
+    },
+    "HA-L02": {
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L02",
+            "docVersion": "1.0",
+            "chunkId": "HA-L02@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1275,
+            "charEnd": 1315,
+            "quote": "{signature on file} Marisol Vance, Ph.D.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 1027,
+        "resolution": "Compared with SUB-ZPR-0010 v1.0 (submitted 15 Jan 2025), the submission filed for this product under NDA 215902.",
+        "note": "The row's document names ; the compared document does not mention it.",
+        "searchedScope": "Read in full: SUB-ZPR-0010 v1.0 (1 page)."
+      }
+    },
+    "HA-L03": {
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L03",
+            "docVersion": "1.0",
+            "chunkId": "HA-L03@1.0#p1.c2",
+            "page": 1,
+            "charStart": 997,
+            "charEnd": 1054,
+            "quote": "{signature on file} Dr. Henrik Vos Head of Quality Office",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 1258,
+        "resolution": "Compared with SUB-ZPR-EU-0003 v1.0 (submitted 28 May 2025) and SUB-ZPR-EU-0006 v1.0 (submitted 20 Feb 2026), the submissions filed for this product under EMEA/H/C/006104.",
+        "note": "The row's document names ; the compared document does not mention it.",
+        "searchedScope": "Read in full: SUB-ZPR-EU-0003 v1.0 (1 page); SUB-ZPR-EU-0006 v1.0 (1 page)."
+      }
+    },
+    "HA-L04": {
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L04",
+            "docVersion": "1.0",
+            "chunkId": "HA-L04@1.0#p1.c2",
+            "page": 1,
+            "charStart": 905,
+            "charEnd": 990,
+            "quote": "{signature on file} Dr. Marc-André Gagnon Director, Bureau of Pharmaceutical Sciences",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 1162,
+        "resolution": "Compared with SUB-RVS-CA-0001 v1.0 (submitted 15 Oct 2024) and SUB-RVS-CA-0004 v1.0 (submitted 25 Feb 2026), the submissions filed for this product under HC Submission 254871.",
+        "note": "The row's document names ; the compared document does not mention it.",
+        "searchedScope": "Read in full: SUB-RVS-CA-0001 v1.0 (1 page); SUB-RVS-CA-0004 v1.0 (1 page)."
+      }
+    },
+    "HA-L05": {
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L05",
+            "docVersion": "1.0",
+            "chunkId": "HA-L05@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1034,
+            "charEnd": 1074,
+            "quote": "{signature on file} Marisol Vance, Ph.D.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 865,
+        "resolution": "Compared with SUB-NXF-0011 v1.0 (submitted 8 Apr 2026), the submission filed for this product under NDA 216330.",
+        "note": "The row's document names ; the compared document does not mention it.",
+        "searchedScope": "Read in full: SUB-NXF-0011 v1.0 (1 page)."
+      }
+    },
+    "HA-L06": {
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L06",
+            "docVersion": "1.0",
+            "chunkId": "HA-L06@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1006,
+            "charEnd": 1046,
+            "quote": "{signature on file} Marisol Vance, Ph.D.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 595,
+        "resolution": "No submission for this product in the United States is in the library.",
+        "note": "The row's document names ; the compared document does not mention it.",
+        "searchedScope": "There was nothing to compare against. No submission for this product in the United States is in the library."
+      }
+    },
+    "HA-L07": {
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L07",
+            "docVersion": "1.0",
+            "chunkId": "HA-L07@1.0#p1.c2",
+            "page": 1,
+            "charStart": 841,
+            "charEnd": 898,
+            "quote": "{signature on file} Dr. Henrik Vos Head of Quality Office",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 552,
+        "resolution": "No submission for this product in the European Union is in the library.",
+        "note": "The row's document names ; the compared document does not mention it.",
+        "searchedScope": "There was nothing to compare against. No submission for this product in the European Union is in the library."
+      }
+    },
+    "HA-L08": {
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L08",
+            "docVersion": "1.0",
+            "chunkId": "HA-L08@1.0#p1.c2",
+            "page": 1,
+            "charStart": 881,
+            "charEnd": 966,
+            "quote": "{signature on file} Dr. Marc-André Gagnon Director, Bureau of Pharmaceutical Sciences",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 1150,
+        "resolution": "Compared with SUB-RVS-CA-0001 v1.0 (submitted 15 Oct 2024) and SUB-RVS-CA-0004 v1.0 (submitted 25 Feb 2026), the submissions filed for this product under HC Submission 254871.",
+        "note": "The row's document names ; the compared document does not mention it.",
+        "searchedScope": "Read in full: SUB-RVS-CA-0001 v1.0 (1 page); SUB-RVS-CA-0004 v1.0 (1 page)."
+      }
+    },
+    "HA-L09": {
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L09",
+            "docVersion": "1.0",
+            "chunkId": "HA-L09@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1014,
+            "charEnd": 1054,
+            "quote": "{signature on file} Marisol Vance, Ph.D.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 928,
+        "resolution": "Compared with SUB-TLV-0007 v1.0 (submitted 7 Mar 2025), the submission filed for this product under NDA 214567.",
+        "note": "The row's document names ; the compared document does not mention it.",
+        "searchedScope": "Read in full: SUB-TLV-0007 v1.0 (1 page)."
+      }
+    },
+    "HA-L10": {
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L10",
+            "docVersion": "1.0",
+            "chunkId": "HA-L10@1.0#p1.c2",
+            "page": 1,
+            "charStart": 845,
+            "charEnd": 902,
+            "quote": "{signature on file} Dr. Henrik Vos Head of Quality Office",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 1218,
+        "resolution": "Compared with SUB-ZPR-EU-0003 v1.0 (submitted 28 May 2025) and SUB-ZPR-EU-0006 v1.0 (submitted 20 Feb 2026), the submissions filed for this product under EMEA/H/C/006104.",
+        "note": "The row's document names ; the compared document does not mention it.",
+        "searchedScope": "Read in full: SUB-ZPR-EU-0003 v1.0 (1 page); SUB-ZPR-EU-0006 v1.0 (1 page)."
+      }
+    },
+    "HA-L11": {
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L11",
+            "docVersion": "1.0",
+            "chunkId": "HA-L11@1.0#p1.c2",
+            "page": 1,
+            "charStart": 916,
+            "charEnd": 956,
+            "quote": "{signature on file} Marisol Vance, Ph.D.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 834,
+        "resolution": "Compared with SUB-NXF-0011 v1.0 (submitted 8 Apr 2026), the submission filed for this product under NDA 216330.",
+        "note": "The row's document names ; the compared document does not mention it.",
+        "searchedScope": "Read in full: SUB-NXF-0011 v1.0 (1 page)."
+      }
+    },
+    "HA-L12": {
+      "met": {
+        "value": {
+          "choice": "not met"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "HA-L12",
+            "docVersion": "1.0",
+            "chunkId": "HA-L12@1.0#p1.c2",
+            "page": 1,
+            "charStart": 904,
+            "charEnd": 923,
+            "quote": "{signature on file}",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 1160,
+        "resolution": "Compared with SUB-RVS-CA-0001 v1.0 (submitted 15 Oct 2024) and SUB-RVS-CA-0004 v1.0 (submitted 25 Feb 2026), the submissions filed for this product under HC Submission 254871.",
+        "note": "The row's document names ; the compared document does not mention it.",
+        "searchedScope": "Read in full: SUB-RVS-CA-0001 v1.0 (1 page); SUB-RVS-CA-0004 v1.0 (1 page)."
+      }
+    }
+  },
+  "jobs": [
+    {
+      "runId": "3cb742c1-4784-4c73-a4a7-16f32c295224",
+      "rowId": "HA-L01",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "cbffa2ac5e7798df1d3c8cb24bd05a6b05f696fd2471968cdb2e49d03a870ed1"
+    },
+    {
+      "runId": "3cb742c1-4784-4c73-a4a7-16f32c295224",
+      "rowId": "HA-L02",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "0cc793d6bd830650e04a020c1ebf2893fbd4a49e79edab9d29780fd38df34963"
+    },
+    {
+      "runId": "3cb742c1-4784-4c73-a4a7-16f32c295224",
+      "rowId": "HA-L03",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "8f9124f114e99359c342dc171e5bf58170a0e779094e8a242e5a1a3f38ccc96f"
+    },
+    {
+      "runId": "3cb742c1-4784-4c73-a4a7-16f32c295224",
+      "rowId": "HA-L04",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "b044a1ffd45d45ebc4f8e0b115552eb985c41cfa10d7450f01c4d56279bfb14f"
+    },
+    {
+      "runId": "3cb742c1-4784-4c73-a4a7-16f32c295224",
+      "rowId": "HA-L05",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "7fa7783d38f9a015fec84b73c56bdb2917ae2c307a6da265366c398960104a5e"
+    },
+    {
+      "runId": "3cb742c1-4784-4c73-a4a7-16f32c295224",
+      "rowId": "HA-L06",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "257b6b1aa64f2f27a109a0abe0a399dbf4ea089493441933ede3b34a1a4fc01d"
+    },
+    {
+      "runId": "3cb742c1-4784-4c73-a4a7-16f32c295224",
+      "rowId": "HA-L07",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "167f5694d9632fe1e2a1f056ac449f433ea6df4e462cdd1ecb8d25c0e8a19b19"
+    },
+    {
+      "runId": "3cb742c1-4784-4c73-a4a7-16f32c295224",
+      "rowId": "HA-L08",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "3fd9242a33bf40013006a67642c4cf818f719c9cf3983bbd6bfe388bed84ee33"
+    },
+    {
+      "runId": "3cb742c1-4784-4c73-a4a7-16f32c295224",
+      "rowId": "HA-L09",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "cfdd80b1d13be87c53147c3c32563111493eff7ca79b62e3988ae657f00304ba"
+    },
+    {
+      "runId": "3cb742c1-4784-4c73-a4a7-16f32c295224",
+      "rowId": "HA-L10",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "9171d7dc1f497ea6882af9ab4681bbafe241c9ce0832b8e0631b8aaaebb54da0"
+    },
+    {
+      "runId": "3cb742c1-4784-4c73-a4a7-16f32c295224",
+      "rowId": "HA-L11",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "6c39f521a9c39f74d452dd816b6bc69258b3415e9c0502242a7861ba6445908c"
+    },
+    {
+      "runId": "3cb742c1-4784-4c73-a4a7-16f32c295224",
+      "rowId": "HA-L12",
+      "questionId": "met",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "2e6c5b1e05ee21832a76db10e96486c5e66a946fbae7fd207b60fc8ad56fa8e4"
+    }
+  ],
+  "attempts": {
+    "HA-L01|met": [
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 940,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L01@1.0#p1.c2",
+              "quote": "{signature on file} Marisol Vance, Ph.D."
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's document names ; the compared document does not mention it.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L02|met": [
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 1027,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L02@1.0#p1.c2",
+              "quote": "{signature on file} Marisol Vance, Ph.D."
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's document names ; the compared document does not mention it.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L03|met": [
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 1258,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L03@1.0#p1.c2",
+              "quote": "{signature on file} Dr. Henrik Vos Head of Quality Office"
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's document names ; the compared document does not mention it.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L04|met": [
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 1162,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L04@1.0#p1.c2",
+              "quote": "{signature on file} Dr. Marc-André Gagnon Director, Bureau of Pharmaceutical Sciences"
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's document names ; the compared document does not mention it.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L05|met": [
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 865,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L05@1.0#p1.c2",
+              "quote": "{signature on file} Marisol Vance, Ph.D."
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's document names ; the compared document does not mention it.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L06|met": [
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 595,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L06@1.0#p1.c2",
+              "quote": "{signature on file} Marisol Vance, Ph.D."
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's document names ; the compared document does not mention it.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L07|met": [
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 552,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L07@1.0#p1.c2",
+              "quote": "{signature on file} Dr. Henrik Vos Head of Quality Office"
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's document names ; the compared document does not mention it.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L08|met": [
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 1150,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L08@1.0#p1.c2",
+              "quote": "{signature on file} Dr. Marc-André Gagnon Director, Bureau of Pharmaceutical Sciences"
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's document names ; the compared document does not mention it.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L09|met": [
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 928,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L09@1.0#p1.c2",
+              "quote": "{signature on file} Marisol Vance, Ph.D."
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's document names ; the compared document does not mention it.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L10|met": [
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 1218,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L10@1.0#p1.c2",
+              "quote": "{signature on file} Dr. Henrik Vos Head of Quality Office"
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's document names ; the compared document does not mention it.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L11|met": [
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 834,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L11@1.0#p1.c2",
+              "quote": "{signature on file} Marisol Vance, Ph.D."
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's document names ; the compared document does not mention it.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "HA-L12|met": [
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 1160,
+        "claimed": {
+          "found": true,
+          "value": "not met",
+          "citations": [
+            {
+              "chunkId": "HA-L12@1.0#p1.c2",
+              "quote": "{signature on file}"
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The row's document names ; the compared document does not mention it.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ]
+  }
+}

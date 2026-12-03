@@ -1,0 +1,21 @@
+# Postgres for the production path. SCAFFOLDING: the app does not use it yet; `npm start` runs on SQLite and
+# needs none of this. Start it with `docker compose up -d`; schema.sql is applied on first start.
+services:
+  postgres:
+    image: postgres:16.4-alpine
+    environment:
+      POSTGRES_DB: ra_review
+      POSTGRES_USER: ra_review
+      POSTGRES_PASSWORD: ra_review   # local development only
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./infra/postgres/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ra_review -d ra_review"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+volumes:
+  pgdata:

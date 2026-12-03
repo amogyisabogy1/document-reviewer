@@ -1,0 +1,580 @@
+{
+  "runId": "77a34629-db0e-4d90-bc98-f43cdad397a6",
+  "reviewId": "cmc-excipient-grade",
+  "model": "anthropic",
+  "startedAt": "2026-12-01T00:29:42.562Z",
+  "scope": {
+    "confirmed": false,
+    "note": "6 search hits, scope NOT yet confirmed by a reviewer",
+    "units": [
+      "TLV-US-P4-0001"
+    ]
+  },
+  "rows": [
+    {
+      "rowId": "TLV-US-P4-0001::Colloidal silicon dioxide",
+      "unitId": "TLV-US-P4-0001",
+      "key": "Colloidal silicon dioxide",
+      "splitCitation": {
+        "docId": "TLV-US-P4-0001",
+        "docVersion": "1.0",
+        "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+        "page": 1,
+        "charStart": 1187,
+        "charEnd": 1212,
+        "quote": "Colloidal silicon dioxide",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "TLV-US-P4-0001::Croscarmellose sodium",
+      "unitId": "TLV-US-P4-0001",
+      "key": "Croscarmellose sodium",
+      "splitCitation": {
+        "docId": "TLV-US-P4-0001",
+        "docVersion": "1.0",
+        "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+        "page": 1,
+        "charStart": 1070,
+        "charEnd": 1091,
+        "quote": "Croscarmellose sodium",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "TLV-US-P4-0001::Lactose monohydrate",
+      "unitId": "TLV-US-P4-0001",
+      "key": "Lactose monohydrate",
+      "splitCitation": {
+        "docId": "TLV-US-P4-0001",
+        "docVersion": "1.0",
+        "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+        "page": 1,
+        "charStart": 1007,
+        "charEnd": 1026,
+        "quote": "Lactose monohydrate",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "TLV-US-P4-0001::Magnesium stearate",
+      "unitId": "TLV-US-P4-0001",
+      "key": "Magnesium stearate",
+      "splitCitation": {
+        "docId": "TLV-US-P4-0001",
+        "docVersion": "1.0",
+        "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+        "page": 1,
+        "charStart": 1244,
+        "charEnd": 1262,
+        "quote": "Magnesium stearate",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "TLV-US-P4-0001::Microcrystalline cellulose",
+      "unitId": "TLV-US-P4-0001",
+      "key": "Microcrystalline cellulose",
+      "splitCitation": {
+        "docId": "TLV-US-P4-0001",
+        "docVersion": "1.0",
+        "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+        "page": 1,
+        "charStart": 888,
+        "charEnd": 914,
+        "quote": "Microcrystalline cellulose",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "TLV-US-P4-0001::Sodium lauryl sulfate",
+      "unitId": "TLV-US-P4-0001",
+      "key": "Sodium lauryl sulfate",
+      "splitCitation": {
+        "docId": "TLV-US-P4-0001",
+        "docVersion": "1.0",
+        "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+        "page": 1,
+        "charStart": 1128,
+        "charEnd": 1149,
+        "quote": "Sodium lauryl sulfate",
+        "verified": true
+      }
+    }
+  ],
+  "splitCells": {
+    "TLV-US-P4-0001": {
+      "value": {
+        "items": [
+          "Microcrystalline cellulose",
+          "Lactose monohydrate",
+          "Croscarmellose sodium",
+          "Sodium lauryl sulfate",
+          "Colloidal silicon dioxide",
+          "Magnesium stearate"
+        ]
+      },
+      "status": "ok",
+      "citations": [
+        {
+          "docId": "TLV-US-P4-0001",
+          "docVersion": "1.0",
+          "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+          "page": 1,
+          "charStart": 888,
+          "charEnd": 914,
+          "quote": "Microcrystalline cellulose",
+          "verified": true
+        },
+        {
+          "docId": "TLV-US-P4-0001",
+          "docVersion": "1.0",
+          "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+          "page": 1,
+          "charStart": 1007,
+          "charEnd": 1026,
+          "quote": "Lactose monohydrate",
+          "verified": true
+        },
+        {
+          "docId": "TLV-US-P4-0001",
+          "docVersion": "1.0",
+          "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+          "page": 1,
+          "charStart": 1070,
+          "charEnd": 1091,
+          "quote": "Croscarmellose sodium",
+          "verified": true
+        },
+        {
+          "docId": "TLV-US-P4-0001",
+          "docVersion": "1.0",
+          "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+          "page": 1,
+          "charStart": 1128,
+          "charEnd": 1149,
+          "quote": "Sodium lauryl sulfate",
+          "verified": true
+        },
+        {
+          "docId": "TLV-US-P4-0001",
+          "docVersion": "1.0",
+          "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+          "page": 1,
+          "charStart": 1187,
+          "charEnd": 1212,
+          "quote": "Colloidal silicon dioxide",
+          "verified": true
+        },
+        {
+          "docId": "TLV-US-P4-0001",
+          "docVersion": "1.0",
+          "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+          "page": 1,
+          "charStart": 1244,
+          "charEnd": 1262,
+          "quote": "Magnesium stearate",
+          "verified": true
+        }
+      ],
+      "tier": "small",
+      "tokensUsed": 3825
+    }
+  },
+  "cells": {
+    "TLV-US-P4-0001::Croscarmellose sodium": {
+      "grade": {
+        "value": {
+          "text": "NF / Ph. Eur."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "TLV-US-P4-0001",
+            "docVersion": "1.0",
+            "chunkId": "TLV-US-P4-0001@1.0#p2.c2",
+            "page": 2,
+            "charStart": 2734,
+            "charEnd": 2796,
+            "quote": "The grade specified for croscarmellose sodium is NF / Ph. Eur.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 3546
+      }
+    },
+    "TLV-US-P4-0001::Colloidal silicon dioxide": {
+      "grade": {
+        "value": {
+          "text": "NF / Ph. Eur."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "TLV-US-P4-0001",
+            "docVersion": "1.0",
+            "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+            "page": 1,
+            "charStart": 1187,
+            "charEnd": 1242,
+            "quote": "Colloidal silicon dioxide\nGlidant\n0.63 mg\nNF / Ph. Eur.",
+            "verified": true
+          },
+          {
+            "docId": "TLV-US-P4-0001",
+            "docVersion": "1.0",
+            "chunkId": "TLV-US-P4-0001@1.0#p2.c3",
+            "page": 2,
+            "charStart": 3430,
+            "charEnd": 3496,
+            "quote": "The grade specified for colloidal silicon dioxide is NF / Ph. Eur.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 3624
+      }
+    },
+    "TLV-US-P4-0001::Lactose monohydrate": {
+      "grade": {
+        "value": {
+          "text": "NF / Ph. Eur.; spray-dried"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "TLV-US-P4-0001",
+            "docVersion": "1.0",
+            "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+            "page": 1,
+            "charStart": 1007,
+            "charEnd": 1068,
+            "quote": "Lactose monohydrate\nFiller\n38.2 mg\nNF / Ph. Eur.; spray-dried",
+            "verified": true
+          },
+          {
+            "docId": "TLV-US-P4-0001",
+            "docVersion": "1.0",
+            "chunkId": "TLV-US-P4-0001@1.0#p2.c1",
+            "page": 2,
+            "charStart": 2158,
+            "charEnd": 2232,
+            "quote": "The grade specified for lactose monohydrate is NF / Ph. Eur.; spray-dried.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 3638
+      }
+    },
+    "TLV-US-P4-0001::Magnesium stearate": {
+      "grade": {
+        "value": {
+          "text": "NF / Ph. Eur."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "TLV-US-P4-0001",
+            "docVersion": "1.0",
+            "chunkId": "TLV-US-P4-0001@1.0#p2.c3",
+            "page": 2,
+            "charStart": 3758,
+            "charEnd": 3817,
+            "quote": "The grade specified for magnesium stearate is NF / Ph. Eur.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 3544
+      }
+    },
+    "TLV-US-P4-0001::Sodium lauryl sulfate": {
+      "grade": {
+        "value": {
+          "text": "NF / Ph. Eur."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "TLV-US-P4-0001",
+            "docVersion": "1.0",
+            "chunkId": "TLV-US-P4-0001@1.0#p2.c2",
+            "page": 2,
+            "charStart": 3084,
+            "charEnd": 3146,
+            "quote": "The grade specified for sodium lauryl sulfate is NF / Ph. Eur.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 3552
+      }
+    },
+    "TLV-US-P4-0001::Microcrystalline cellulose": {
+      "grade": {
+        "value": {
+          "text": "NF / Ph. Eur.; particle-size grade 102 (nominal median 100 µm)"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "TLV-US-P4-0001",
+            "docVersion": "1.0",
+            "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+            "page": 1,
+            "charStart": 943,
+            "charEnd": 1005,
+            "quote": "NF / Ph. Eur.; particle-size grade 102 (nominal\nmedian 100 µm)",
+            "verified": true
+          },
+          {
+            "docId": "TLV-US-P4-0001",
+            "docVersion": "1.0",
+            "chunkId": "TLV-US-P4-0001@1.0#p1.c4",
+            "page": 1,
+            "charStart": 1592,
+            "charEnd": 1709,
+            "quote": "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 102 (nominal median 100\nµm).",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 3664
+      }
+    }
+  },
+  "jobs": [
+    {
+      "runId": "77a34629-db0e-4d90-bc98-f43cdad397a6",
+      "rowId": "TLV-US-P4-0001",
+      "questionId": "excipients",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "9bcb9c58178a3b9dbe62a666811ff9187422a295107aaca9996492f47acc3682"
+    },
+    {
+      "runId": "77a34629-db0e-4d90-bc98-f43cdad397a6",
+      "rowId": "TLV-US-P4-0001::Croscarmellose sodium",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "605c01a2147226f222a7c01b415037097fcb41ccf4c105fd17c525691eeab81a"
+    },
+    {
+      "runId": "77a34629-db0e-4d90-bc98-f43cdad397a6",
+      "rowId": "TLV-US-P4-0001::Colloidal silicon dioxide",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "8738909cfe33b7a620af045c66d33a2e4b084288aa1d42d1d4b20041080966c5"
+    },
+    {
+      "runId": "77a34629-db0e-4d90-bc98-f43cdad397a6",
+      "rowId": "TLV-US-P4-0001::Lactose monohydrate",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "ab0160c8fcc53bf9317cf86e93293acb8391ea4d93b31001bb6ded312e076fd8"
+    },
+    {
+      "runId": "77a34629-db0e-4d90-bc98-f43cdad397a6",
+      "rowId": "TLV-US-P4-0001::Magnesium stearate",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "634c133cdc0592285bcaad4562a6b7b1899427fd3627c3056d1f21f07c9a9131"
+    },
+    {
+      "runId": "77a34629-db0e-4d90-bc98-f43cdad397a6",
+      "rowId": "TLV-US-P4-0001::Sodium lauryl sulfate",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "af304e340c14bec59828b38c32e02eb62411681634aa4edb5b6016e9b1ce3e98"
+    },
+    {
+      "runId": "77a34629-db0e-4d90-bc98-f43cdad397a6",
+      "rowId": "TLV-US-P4-0001::Microcrystalline cellulose",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "3a5f07decc8beafb26bb7006be70911e092e87d8254de0a9a3966c3a80813b3d"
+    }
+  ],
+  "attempts": {
+    "TLV-US-P4-0001|excipients": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 3825,
+        "claimed": {
+          "found": true,
+          "value": [
+            "Microcrystalline cellulose",
+            "Lactose monohydrate",
+            "Croscarmellose sodium",
+            "Sodium lauryl sulfate",
+            "Colloidal silicon dioxide",
+            "Magnesium stearate"
+          ],
+          "citations": [
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+              "quote": "Microcrystalline cellulose"
+            },
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+              "quote": "Lactose monohydrate"
+            },
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+              "quote": "Croscarmellose sodium"
+            },
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+              "quote": "Sodium lauryl sulfate"
+            },
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+              "quote": "Colloidal silicon dioxide"
+            },
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+              "quote": "Magnesium stearate"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "TLV-US-P4-0001::Croscarmellose sodium|grade": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 3546,
+        "claimed": {
+          "found": true,
+          "value": "NF / Ph. Eur.",
+          "citations": [
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p2.c2",
+              "quote": "The grade specified for croscarmellose sodium is NF / Ph. Eur."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "TLV-US-P4-0001::Colloidal silicon dioxide|grade": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 3624,
+        "claimed": {
+          "found": true,
+          "value": "NF / Ph. Eur.",
+          "citations": [
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+              "quote": "Colloidal silicon dioxide\nGlidant\n0.63 mg\nNF / Ph. Eur."
+            },
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p2.c3",
+              "quote": "The grade specified for colloidal silicon dioxide is NF / Ph. Eur."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "TLV-US-P4-0001::Lactose monohydrate|grade": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 3638,
+        "claimed": {
+          "found": true,
+          "value": "NF / Ph. Eur.; spray-dried",
+          "citations": [
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+              "quote": "Lactose monohydrate\nFiller\n38.2 mg\nNF / Ph. Eur.; spray-dried"
+            },
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p2.c1",
+              "quote": "The grade specified for lactose monohydrate is NF / Ph. Eur.; spray-dried."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "TLV-US-P4-0001::Magnesium stearate|grade": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 3544,
+        "claimed": {
+          "found": true,
+          "value": "NF / Ph. Eur.",
+          "citations": [
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p2.c3",
+              "quote": "The grade specified for magnesium stearate is NF / Ph. Eur."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "TLV-US-P4-0001::Sodium lauryl sulfate|grade": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 3552,
+        "claimed": {
+          "found": true,
+          "value": "NF / Ph. Eur.",
+          "citations": [
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p2.c2",
+              "quote": "The grade specified for sodium lauryl sulfate is NF / Ph. Eur."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "TLV-US-P4-0001::Microcrystalline cellulose|grade": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 3664,
+        "claimed": {
+          "found": true,
+          "value": "NF / Ph. Eur.; particle-size grade 102 (nominal median 100 µm)",
+          "citations": [
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+              "quote": "NF / Ph. Eur.; particle-size grade 102 (nominal\nmedian 100 µm)"
+            },
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p1.c4",
+              "quote": "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 102 (nominal median 100\nµm)."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "cmc-excipients-eu-epar-test",
+  "name": "CMC sections: excipient grade, justification, guidance cited, contradicts current spec?",
+  "version": 4,
+  "description": "Reads the quality (CMC) section of public assessment reports (EMA EPARs and FDA product quality reviews), which stand in for our own 3.2.P.4 sections. One row per excipient: its grade, the justification given, the guidance cited, and whether it contradicts the current spec. The internal spec is not public, so the approved label's list of excipients stands in for it.",
+  "defaultDocuments": {
+    "from": "upload",
+    "docIds": []
+  },
+  "inputs": {
+    "accepts": [
+      "assessment-report-quality"
+    ],
+    "requires": [
+      "productCode",
+      "market"
+    ]
+  },
+  "splitBy": "excipients",
+  "questions": [
+    {
+      "id": "excipients",
+      "name": "Excipient",
+      "ask": "List every excipient in the composition of the finished product described in this section, including coating, capsule-shell and solvent components. Name each one as the document does.",
+      "answer": "list"
+    },
+    {
+      "id": "grade",
+      "name": "Excipient grade",
+      "ask": "What grade or compendial standard is stated for this excipient?",
+      "answer": "text"
+    },
+    {
+      "id": "justification",
+      "name": "Justification",
+      "ask": "What justification is given for this excipient, its grade or its quality?",
+      "answer": "text"
+    },
+    {
+      "id": "guidance",
+      "name": "Guidance cited",
+      "ask": "Which guidance documents or pharmacopoeial monographs are cited for this excipient?",
+      "answer": "list"
+    },
+    {
+      "id": "vsPI",
+      "name": "Contradicts current spec? (vs label)",
+      "ask": "Is this excipient listed in the product information list of excipients (EU SmPC section 6.1, or US prescribing information section 11 Description), and does what is listed match the assessment report? Use \"differs from product information\" only when both name it but say different things.",
+      "answer": "choice",
+      "choices": [
+        "consistent",
+        "differs from product information",
+        "not listed in product information",
+        "not comparable"
+      ],
+      "compareTo": {
+        "from": "related",
+        "docType": "product-information",
+        "sameProduct": true
+      },
+      "onMissing": "not comparable",
+      "onAmbiguous": "not comparable",
+      "intents": {
+        "not listed in product information": "warning"
+      }
+    }
+  ],
+  "builtIn": true
+}

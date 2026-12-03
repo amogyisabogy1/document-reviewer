@@ -1,0 +1,291 @@
+{
+  "runId": "769d6907-c036-420c-9639-4b2d15deeb7e",
+  "reviewId": "stability-protocols",
+  "model": "mock",
+  "startedAt": "2026-12-01T01:16:18.909Z",
+  "scope": {
+    "confirmed": true,
+    "note": "5 bundles, 19 documents",
+    "units": [
+      "STP-TLV-001",
+      "STP-ZPR-002",
+      "STP-NXF-003",
+      "STP-RVS-004",
+      "STP-TLV-005"
+    ]
+  },
+  "rows": [
+    {
+      "rowId": "STP-NXF-003",
+      "unitId": "STP-NXF-003"
+    },
+    {
+      "rowId": "STP-RVS-004",
+      "unitId": "STP-RVS-004"
+    },
+    {
+      "rowId": "STP-TLV-001",
+      "unitId": "STP-TLV-001"
+    },
+    {
+      "rowId": "STP-TLV-005",
+      "unitId": "STP-TLV-005"
+    },
+    {
+      "rowId": "STP-ZPR-002",
+      "unitId": "STP-ZPR-002"
+    }
+  ],
+  "splitCells": {},
+  "cells": {
+    "STP-NXF-003": {
+      "bracketing": {
+        "value": {
+          "text": "Bracketing and matrixing"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-NXF-003",
+            "docVersion": "1.0",
+            "chunkId": "STP-NXF-003@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1086,
+            "charEnd": 1110,
+            "quote": "Bracketing and matrixing",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1004
+      }
+    },
+    "STP-RVS-004": {
+      "bracketing": {
+        "value": {
+          "text": "Bracketing and matrixing"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-RVS-004",
+            "docVersion": "1.0",
+            "chunkId": "STP-RVS-004@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1144,
+            "charEnd": 1168,
+            "quote": "Bracketing and matrixing",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 776
+      }
+    },
+    "STP-TLV-001": {
+      "bracketing": {
+        "value": {
+          "text": "Bracketing and matrixing"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-TLV-001",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-001@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1031,
+            "charEnd": 1055,
+            "quote": "Bracketing and matrixing",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 973
+      }
+    },
+    "STP-TLV-005": {
+      "bracketing": {
+        "value": {
+          "text": "Bracketing and matrixing"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-TLV-005",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-005@1.0#p1.c2",
+            "page": 1,
+            "charStart": 992,
+            "charEnd": 1016,
+            "quote": "Bracketing and matrixing",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 710
+      }
+    },
+    "STP-ZPR-002": {
+      "bracketing": {
+        "value": {
+          "text": "Bracketing and matrixing"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-ZPR-002",
+            "docVersion": "1.0",
+            "chunkId": "STP-ZPR-002@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1189,
+            "charEnd": 1213,
+            "quote": "Bracketing and matrixing",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 849
+      }
+    }
+  },
+  "jobs": [
+    {
+      "runId": "769d6907-c036-420c-9639-4b2d15deeb7e",
+      "rowId": "STP-NXF-003",
+      "questionId": "bracketing",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "62bb5346eb991458053e805cfdb05d77217a8e42076c4169a916235a1ecaeea8"
+    },
+    {
+      "runId": "769d6907-c036-420c-9639-4b2d15deeb7e",
+      "rowId": "STP-RVS-004",
+      "questionId": "bracketing",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "8cf30559ac1f8eef522bd23840eb35c7285772f865cb6d1973519d432c541e59"
+    },
+    {
+      "runId": "769d6907-c036-420c-9639-4b2d15deeb7e",
+      "rowId": "STP-TLV-001",
+      "questionId": "bracketing",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "22a89284e339e26d1937c4e79052dfc1c8e7498a3c762bf245f9b472e3f9f67c"
+    },
+    {
+      "runId": "769d6907-c036-420c-9639-4b2d15deeb7e",
+      "rowId": "STP-TLV-005",
+      "questionId": "bracketing",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "fc823b6a26e2fb0864918666d34aed9a768c03f9538dcbe63378b546d8329d84"
+    },
+    {
+      "runId": "769d6907-c036-420c-9639-4b2d15deeb7e",
+      "rowId": "STP-ZPR-002",
+      "questionId": "bracketing",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "c8d9191101197a5d6c3e74ac6450959256053047cded459705bdd07f0db48fe4"
+    }
+  ],
+  "attempts": {
+    "STP-NXF-003|bracketing": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1004,
+        "claimed": {
+          "found": true,
+          "value": "Bracketing and matrixing",
+          "citations": [
+            {
+              "chunkId": "STP-NXF-003@1.0#p1.c2",
+              "quote": "Bracketing and matrixing"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-RVS-004|bracketing": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 776,
+        "claimed": {
+          "found": true,
+          "value": "Bracketing and matrixing",
+          "citations": [
+            {
+              "chunkId": "STP-RVS-004@1.0#p1.c2",
+              "quote": "Bracketing and matrixing"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-001|bracketing": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 973,
+        "claimed": {
+          "found": true,
+          "value": "Bracketing and matrixing",
+          "citations": [
+            {
+              "chunkId": "STP-TLV-001@1.0#p1.c2",
+              "quote": "Bracketing and matrixing"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-005|bracketing": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 710,
+        "claimed": {
+          "found": true,
+          "value": "Bracketing and matrixing",
+          "citations": [
+            {
+              "chunkId": "STP-TLV-005@1.0#p1.c2",
+              "quote": "Bracketing and matrixing"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-ZPR-002|bracketing": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 849,
+        "claimed": {
+          "found": true,
+          "value": "Bracketing and matrixing",
+          "citations": [
+            {
+              "chunkId": "STP-ZPR-002@1.0#p1.c2",
+              "quote": "Bracketing and matrixing"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ]
+  }
+}

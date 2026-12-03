@@ -1,0 +1,1741 @@
+{
+  "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+  "reviewId": "stability-protocols",
+  "model": "mock",
+  "startedAt": "2026-12-01T04:09:56.663Z",
+  "routing": "tiered",
+  "cachedCells": [
+    "STP-NXF-003|storage",
+    "STP-NXF-003|timepoints",
+    "STP-NXF-003|criteria",
+    "STP-NXF-003|deviations",
+    "STP-NXF-003|bracketing",
+    "STP-NXF-003|commitment",
+    "STP-RVS-004|storage",
+    "STP-RVS-004|timepoints",
+    "STP-RVS-004|criteria",
+    "STP-RVS-004|deviations",
+    "STP-RVS-004|bracketing",
+    "STP-RVS-004|commitment",
+    "STP-TLV-001|storage",
+    "STP-TLV-001|timepoints",
+    "STP-TLV-001|criteria",
+    "STP-TLV-001|deviations",
+    "STP-TLV-001|bracketing",
+    "STP-TLV-001|commitment",
+    "STP-TLV-005|storage",
+    "STP-TLV-005|timepoints",
+    "STP-TLV-005|criteria",
+    "STP-TLV-005|deviations",
+    "STP-TLV-005|bracketing",
+    "STP-TLV-005|commitment",
+    "STP-ZPR-002|storage",
+    "STP-ZPR-002|timepoints",
+    "STP-ZPR-002|criteria",
+    "STP-ZPR-002|deviations",
+    "STP-ZPR-002|bracketing",
+    "STP-ZPR-002|commitment"
+  ],
+  "scope": {
+    "confirmed": true,
+    "note": "5 bundles, 19 documents",
+    "units": [
+      "STP-TLV-001",
+      "STP-ZPR-002",
+      "STP-NXF-003",
+      "STP-RVS-004",
+      "STP-TLV-005"
+    ]
+  },
+  "rows": [
+    {
+      "rowId": "STP-NXF-003",
+      "unitId": "STP-NXF-003"
+    },
+    {
+      "rowId": "STP-RVS-004",
+      "unitId": "STP-RVS-004"
+    },
+    {
+      "rowId": "STP-TLV-001",
+      "unitId": "STP-TLV-001"
+    },
+    {
+      "rowId": "STP-TLV-005",
+      "unitId": "STP-TLV-005"
+    },
+    {
+      "rowId": "STP-ZPR-002",
+      "unitId": "STP-ZPR-002"
+    }
+  ],
+  "splitCells": {},
+  "cells": {
+    "STP-NXF-003": {
+      "storage": {
+        "value": {
+          "columns": [
+            "text"
+          ],
+          "rows": [
+            [
+              "Storage conditions"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-NXF-003",
+            "docVersion": "1.0",
+            "chunkId": "STP-NXF-003@1.0#p1.c1",
+            "page": 1,
+            "charStart": 261,
+            "charEnd": 279,
+            "quote": "Storage conditions",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 997
+      },
+      "timepoints": {
+        "value": {
+          "columns": [
+            "text"
+          ],
+          "rows": [
+            [
+              "Condition Timepoints"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-NXF-003",
+            "docVersion": "1.0",
+            "chunkId": "STP-NXF-003@1.0#p1.c2",
+            "page": 1,
+            "charStart": 696,
+            "charEnd": 716,
+            "quote": "Condition Timepoints",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 995
+      },
+      "criteria": {
+        "value": {
+          "columns": [
+            "text"
+          ],
+          "rows": [
+            [
+              "Tests and acceptance criteria"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-NXF-003",
+            "docVersion": "1.0",
+            "chunkId": "STP-NXF-003@1.0#p1.c2",
+            "page": 1,
+            "charStart": 899,
+            "charEnd": 928,
+            "quote": "Tests and acceptance criteria",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 997
+      },
+      "deviations": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "This row has no deviation or study report documents to read, so nothing was searched.",
+        "tier": "small",
+        "tokensUsed": 0
+      },
+      "bracketing": {
+        "value": {
+          "text": "Bracketing and matrixing"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-NXF-003",
+            "docVersion": "1.0",
+            "chunkId": "STP-NXF-003@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1086,
+            "charEnd": 1110,
+            "quote": "Bracketing and matrixing",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1033
+      },
+      "commitment": {
+        "value": {
+          "text": "We acknowledge your commitment to place the first three commercial batches on long-term stability under protocol STP-NXF-003, in both upright and inverted orientations, and report results annually."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "AP-NXF-0001",
+            "docVersion": "1.0",
+            "chunkId": "AP-NXF-0001@1.0#p1.c2",
+            "page": 1,
+            "charStart": 725,
+            "charEnd": 922,
+            "quote": "We acknowledge your commitment to place the first three commercial batches on long-term stability under protocol STP-NXF-003, in both upright and inverted orientations, and report results annually.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 930
+      }
+    },
+    "STP-RVS-004": {
+      "storage": {
+        "value": {
+          "columns": [
+            "text"
+          ],
+          "rows": [
+            [
+              "Storage conditions"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-RVS-004",
+            "docVersion": "1.0",
+            "chunkId": "STP-RVS-004@1.0#p1.c1",
+            "page": 1,
+            "charStart": 283,
+            "charEnd": 301,
+            "quote": "Storage conditions",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 769
+      },
+      "timepoints": {
+        "value": {
+          "columns": [
+            "text"
+          ],
+          "rows": [
+            [
+              "Condition Timepoints"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-RVS-004",
+            "docVersion": "1.0",
+            "chunkId": "STP-RVS-004@1.0#p1.c2",
+            "page": 1,
+            "charStart": 733,
+            "charEnd": 753,
+            "quote": "Condition Timepoints",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 767
+      },
+      "criteria": {
+        "value": {
+          "columns": [
+            "text"
+          ],
+          "rows": [
+            [
+              "Tests and acceptance criteria"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-RVS-004",
+            "docVersion": "1.0",
+            "chunkId": "STP-RVS-004@1.0#p1.c2",
+            "page": 1,
+            "charStart": 933,
+            "charEnd": 962,
+            "quote": "Tests and acceptance criteria",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 769
+      },
+      "deviations": {
+        "value": {
+          "items": [
+            "Deviation number DEV-2026-0031"
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "DEV-2026-0031",
+            "docVersion": "1.0",
+            "chunkId": "DEV-2026-0031@1.0#p1.c1",
+            "page": 1,
+            "charStart": 0,
+            "charEnd": 30,
+            "quote": "Deviation number DEV-2026-0031",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 508
+      },
+      "bracketing": {
+        "value": {
+          "text": "Bracketing and matrixing"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-RVS-004",
+            "docVersion": "1.0",
+            "chunkId": "STP-RVS-004@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1144,
+            "charEnd": 1168,
+            "quote": "Bracketing and matrixing",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 805
+      },
+      "commitment": {
+        "value": {
+          "text": "We acknowledge your commitment to place one production batch of each strength (5 mg and 20 mg) on long-term stability annually under protocol STP-RVS-004."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "AP-RVS-0001",
+            "docVersion": "1.0",
+            "chunkId": "AP-RVS-0001@1.0#p1.c2",
+            "page": 1,
+            "charStart": 734,
+            "charEnd": 888,
+            "quote": "We acknowledge your commitment to place one production batch of each strength (5 mg and 20 mg) on long-term stability annually under protocol STP-RVS-004.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 938
+      }
+    },
+    "STP-TLV-001": {
+      "storage": {
+        "value": {
+          "columns": [
+            "text"
+          ],
+          "rows": [
+            [
+              "Storage conditions"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-TLV-001",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-001@1.0#p1.c1",
+            "page": 1,
+            "charStart": 241,
+            "charEnd": 259,
+            "quote": "Storage conditions",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 966
+      },
+      "timepoints": {
+        "value": {
+          "columns": [
+            "text"
+          ],
+          "rows": [
+            [
+              "Condition Timepoints"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-TLV-001",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-001@1.0#p1.c1",
+            "page": 1,
+            "charStart": 626,
+            "charEnd": 646,
+            "quote": "Condition Timepoints",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 964
+      },
+      "criteria": {
+        "value": {
+          "columns": [
+            "text"
+          ],
+          "rows": [
+            [
+              "Tests and acceptance criteria"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-TLV-001",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-001@1.0#p1.c2",
+            "page": 1,
+            "charStart": 826,
+            "charEnd": 855,
+            "quote": "Tests and acceptance criteria",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 966
+      },
+      "deviations": {
+        "value": {
+          "items": [
+            "Batch",
+            "TLV-20-101",
+            "TLV-20-102",
+            "TLV-20-104"
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "SR-STB-21-014-24M",
+            "docVersion": "1.0",
+            "chunkId": "SR-STB-21-014-24M@1.0#p1.c1",
+            "page": 1,
+            "charStart": 492,
+            "charEnd": 497,
+            "quote": "Batch",
+            "verified": true
+          },
+          {
+            "docId": "SR-STB-21-014-24M",
+            "docVersion": "1.0",
+            "chunkId": "SR-STB-21-014-24M@1.0#p1.c1",
+            "page": 1,
+            "charStart": 570,
+            "charEnd": 580,
+            "quote": "TLV-20-101",
+            "verified": true
+          },
+          {
+            "docId": "SR-STB-21-014-24M",
+            "docVersion": "1.0",
+            "chunkId": "SR-STB-21-014-24M@1.0#p1.c1",
+            "page": 1,
+            "charStart": 599,
+            "charEnd": 609,
+            "quote": "TLV-20-102",
+            "verified": true
+          },
+          {
+            "docId": "SR-STB-21-014-24M",
+            "docVersion": "1.0",
+            "chunkId": "SR-STB-21-014-24M@1.0#p1.c1",
+            "page": 1,
+            "charStart": 628,
+            "charEnd": 638,
+            "quote": "TLV-20-104",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 563
+      },
+      "bracketing": {
+        "value": {
+          "text": "Bracketing and matrixing are not applied."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-TLV-001",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-001@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1057,
+            "charEnd": 1098,
+            "quote": "Bracketing and matrixing are not applied.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1001
+      },
+      "commitment": {
+        "value": {
+          "text": "We acknowledge your commitment to continue the registration stability study STP-TLV-001 through 36 months and place the first three commercial-scale batches on long-term stability at 25 °C/60% RH under protocol STP-TLV-005, reporting results in each Annual Report."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "AP-TLV-0001",
+            "docVersion": "1.0",
+            "chunkId": "AP-TLV-0001@1.0#p1.c2",
+            "page": 1,
+            "charStart": 711,
+            "charEnd": 975,
+            "quote": "We acknowledge your commitment to continue the registration stability study STP-TLV-001 through 36 months and place the first three commercial-scale batches on long-term stability at 25 °C/60% RH under protocol STP-TLV-005, reporting results in each Annual Report.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 939
+      }
+    },
+    "STP-TLV-005": {
+      "storage": {
+        "value": {
+          "columns": [
+            "text"
+          ],
+          "rows": [
+            [
+              "Storage conditions"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-TLV-005",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-005@1.0#p1.c1",
+            "page": 1,
+            "charStart": 273,
+            "charEnd": 291,
+            "quote": "Storage conditions",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 703
+      },
+      "timepoints": {
+        "value": {
+          "columns": [
+            "text"
+          ],
+          "rows": [
+            [
+              "Condition Timepoints"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-TLV-005",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-005@1.0#p1.c1",
+            "page": 1,
+            "charStart": 611,
+            "charEnd": 631,
+            "quote": "Condition Timepoints",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 701
+      },
+      "criteria": {
+        "value": {
+          "columns": [
+            "text"
+          ],
+          "rows": [
+            [
+              "Tests and acceptance criteria"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-TLV-005",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-005@1.0#p1.c2",
+            "page": 1,
+            "charStart": 787,
+            "charEnd": 816,
+            "quote": "Tests and acceptance criteria",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 703
+      },
+      "deviations": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "This row has no deviation or study report documents to read, so nothing was searched.",
+        "tier": "small",
+        "tokensUsed": 0
+      },
+      "bracketing": {
+        "value": {
+          "text": "Bracketing and matrixing are not applied; each of the three commercial batches is fully tested at every timepoint."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-TLV-005",
+            "docVersion": "1.0",
+            "chunkId": "STP-TLV-005@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1018,
+            "charEnd": 1132,
+            "quote": "Bracketing and matrixing are not applied; each of the three commercial batches is fully tested at every timepoint.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 739
+      },
+      "commitment": {
+        "value": {
+          "text": "We acknowledge your commitment to continue the registration stability study STP-TLV-001 through 36 months and place the first three commercial-scale batches on long-term stability at 25 °C/60% RH under protocol STP-TLV-005, reporting results in each Annual Report."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "AP-TLV-0001",
+            "docVersion": "1.0",
+            "chunkId": "AP-TLV-0001@1.0#p1.c2",
+            "page": 1,
+            "charStart": 711,
+            "charEnd": 975,
+            "quote": "We acknowledge your commitment to continue the registration stability study STP-TLV-001 through 36 months and place the first three commercial-scale batches on long-term stability at 25 °C/60% RH under protocol STP-TLV-005, reporting results in each Annual Report.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 939
+      }
+    },
+    "STP-ZPR-002": {
+      "storage": {
+        "value": {
+          "columns": [
+            "text"
+          ],
+          "rows": [
+            [
+              "Storage conditions"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-ZPR-002",
+            "docVersion": "1.0",
+            "chunkId": "STP-ZPR-002@1.0#p1.c1",
+            "page": 1,
+            "charStart": 265,
+            "charEnd": 283,
+            "quote": "Storage conditions",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 842
+      },
+      "timepoints": {
+        "value": {
+          "columns": [
+            "text"
+          ],
+          "rows": [
+            [
+              "Condition Timepoints"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-ZPR-002",
+            "docVersion": "1.0",
+            "chunkId": "STP-ZPR-002@1.0#p1.c2",
+            "page": 1,
+            "charStart": 714,
+            "charEnd": 734,
+            "quote": "Condition Timepoints",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 840
+      },
+      "criteria": {
+        "value": {
+          "columns": [
+            "text"
+          ],
+          "rows": [
+            [
+              "Tests and acceptance criteria"
+            ]
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-ZPR-002",
+            "docVersion": "1.0",
+            "chunkId": "STP-ZPR-002@1.0#p1.c2",
+            "page": 1,
+            "charStart": 974,
+            "charEnd": 1003,
+            "quote": "Tests and acceptance criteria",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 842
+      },
+      "deviations": {
+        "value": {
+          "items": [
+            "Deviation number DEV-2025-0142"
+          ]
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "DEV-2025-0142",
+            "docVersion": "1.0",
+            "chunkId": "DEV-2025-0142@1.0#p1.c1",
+            "page": 1,
+            "charStart": 0,
+            "charEnd": 30,
+            "quote": "Deviation number DEV-2025-0142",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 492
+      },
+      "bracketing": {
+        "value": {
+          "text": "Bracketing and matrixing"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "STP-ZPR-002",
+            "docVersion": "1.0",
+            "chunkId": "STP-ZPR-002@1.0#p1.c2",
+            "page": 1,
+            "charStart": 1189,
+            "charEnd": 1213,
+            "quote": "Bracketing and matrixing",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 878
+      },
+      "commitment": {
+        "value": {
+          "text": "We acknowledge your commitment to continue long-term stability testing of the three primary batches under protocol STP-ZPR-002 through 48 months and submit the data in the Annual Report."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "AP-ZPR-0010",
+            "docVersion": "1.0",
+            "chunkId": "AP-ZPR-0010@1.0#p1.c2",
+            "page": 1,
+            "charStart": 729,
+            "charEnd": 915,
+            "quote": "We acknowledge your commitment to continue long-term stability testing of the three primary batches under protocol STP-ZPR-002 through 48 months and submit the data in the Annual Report.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 636
+      }
+    }
+  },
+  "jobs": [
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-NXF-003",
+      "questionId": "storage",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "d27b2f95d11641a1c0bb711bfc83d23dc5e634a150749d3e9fcf90f3a101c833"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-NXF-003",
+      "questionId": "timepoints",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "71d12d5dd648011f25323fbc665936459e21ef85ffb8f1ccb09ca1d7568a3cc6"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-NXF-003",
+      "questionId": "criteria",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "a9395dda468ece884112b9717ea7db8e60fd3f616bae871861da3b9bfbfbc5b1"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-NXF-003",
+      "questionId": "deviations",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "720bac8dba5edf1bebce4233096082ca9c0f76c9fe40c9c3d93a5535673a2448",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-NXF-003",
+      "questionId": "bracketing",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "1b5beb17b0c44e4755269a8a8fae4e03eb34c3c85bf161d26d16aabb713db9fc"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-NXF-003",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "5e8e846f9112dd7fe5dd9a2712f2561bf9fb319f616fcf7a07dcd842d8c30edc"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-RVS-004",
+      "questionId": "storage",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "f16798a59a3c5bf89c63f59ba4de44525a0ba0e86659aae64a624deb57f7f30e"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-RVS-004",
+      "questionId": "timepoints",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "c05cb6d1a0c6b0604b28098b51ed2bffca4bbf8c8cb67c93ca9999afe14fcf8a"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-RVS-004",
+      "questionId": "criteria",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "10e34dc24089e4c7157eac955bf0e90ff3b616225b57ae1cc584a963ad81dc7d"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-RVS-004",
+      "questionId": "deviations",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "6b39fb5af048e1eb2caf4cc7dae25c50a072fa6a718bd2b86ef6ee93bc88b293"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-RVS-004",
+      "questionId": "bracketing",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "14ed77328601f3c9b61437d5c93a755dc2bdec603ae69f515e409ba34e0421a2"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-RVS-004",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "c32383f0a978d151efbd0812387a8b80d914b7b5cc050e882cb3ed583b424ac4"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-TLV-001",
+      "questionId": "storage",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "7b37348f7fc71ebb08a38f8cb950a9d3f6e6b5508f89d1dbc5598212580bbafa"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-TLV-001",
+      "questionId": "timepoints",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "c0397aa5d185e421c23022fb73453e0303263d205a4c8623d8347a2a334828ea"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-TLV-001",
+      "questionId": "criteria",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "feab9d1897e78a881a33cec4eb32cf42a597fe95cbdac74848c827f6dbf885e1"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-TLV-001",
+      "questionId": "deviations",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "3e4a9253752c17f6f16f3fb063e752ebed465e8c5508d253ad0b502b19390d0f"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-TLV-001",
+      "questionId": "bracketing",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "e6f912f5a2b4cbaf369c876e7d266bafbb82a5b1eb8072d64bacfc2df783f5a1"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-TLV-001",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "5c1afab216797e04eb4efc97d3d9a1e2b923c1089712a27b0b31ed28521184af"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-TLV-005",
+      "questionId": "storage",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "9b2c8dd5c824eea237c5c4e419496552fa7d68cd70b24bf8fc8e7d660798bf52"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-TLV-005",
+      "questionId": "timepoints",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "52d51d9a8cacabfe3cb412e40e47fb45ae092a9edb3b9bde4615d145b3f31747"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-TLV-005",
+      "questionId": "criteria",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "cf24fb20c1bda022b2bd2f3b9a9ef96b1b36d8ac12e3cc87dc1f65083a722f50"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-TLV-005",
+      "questionId": "deviations",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "f420dd8fa201a8fc0362a6ad55668cfd7b3788663943e05ded6c62163696dcec",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-TLV-005",
+      "questionId": "bracketing",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "d4e99312c502002b51784207da57e966f39a1c845edcc85b9023d4c44dbacb8f"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-TLV-005",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "a6e917d17de68b697efae9a9367a3cabc10e9f653929c3d9c6f7958a2032df22"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-ZPR-002",
+      "questionId": "storage",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "45ca29dbab981a1ffdb49b2cc4cfb77139ef87467d298418acd48f699723ec70"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-ZPR-002",
+      "questionId": "timepoints",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "bd68127f410ca0371637924cce8623567c255875f6c57b91f80e7a4e384f357b"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-ZPR-002",
+      "questionId": "criteria",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "836a4046b389980ed6ccff7aea5662bd81595629eb143f84a14aa2cf84321e2c"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-ZPR-002",
+      "questionId": "deviations",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "afe9c9a8c58c5f191d4fffc54096fe294ed89de134d3ae7c0446dbb52a953214"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-ZPR-002",
+      "questionId": "bracketing",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "46cadaafc4b7c8012d973143ba6927d41952a7816db17532670fdf6422fdd890"
+    },
+    {
+      "runId": "075abb2f-c23f-424f-bb85-1a97232794de",
+      "rowId": "STP-ZPR-002",
+      "questionId": "commitment",
+      "status": "done",
+      "attempts": 0,
+      "cacheKey": "5e1c61d974031a453657c4c7536eecdf64da29c35a0588b7728f63b656bb8bba"
+    }
+  ],
+  "attempts": {
+    "STP-NXF-003|storage": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 997,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "text"
+            ],
+            "rows": [
+              [
+                "Storage conditions"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-NXF-003@1.0#p1.c1",
+              "quote": "Storage conditions"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-NXF-003|timepoints": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 995,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "text"
+            ],
+            "rows": [
+              [
+                "Condition Timepoints"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-NXF-003@1.0#p1.c2",
+              "quote": "Condition Timepoints"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-NXF-003|criteria": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 997,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "text"
+            ],
+            "rows": [
+              [
+                "Tests and acceptance criteria"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-NXF-003@1.0#p1.c2",
+              "quote": "Tests and acceptance criteria"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-NXF-003|deviations": [],
+    "STP-NXF-003|bracketing": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1033,
+        "claimed": {
+          "found": true,
+          "value": "Bracketing and matrixing",
+          "citations": [
+            {
+              "chunkId": "STP-NXF-003@1.0#p1.c2",
+              "quote": "Bracketing and matrixing"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-NXF-003|commitment": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 930,
+        "claimed": {
+          "found": true,
+          "value": "We acknowledge your commitment to place the first three commercial batches on long-term stability under protocol STP-NXF-003, in both upright and inverted orientations, and report results annually.",
+          "citations": [
+            {
+              "chunkId": "AP-NXF-0001@1.0#p1.c2",
+              "quote": "We acknowledge your commitment to place the first three commercial batches on long-term stability under protocol STP-NXF-003, in both upright and inverted orientations, and report results annually."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-RVS-004|storage": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 769,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "text"
+            ],
+            "rows": [
+              [
+                "Storage conditions"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-RVS-004@1.0#p1.c1",
+              "quote": "Storage conditions"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-RVS-004|timepoints": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 767,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "text"
+            ],
+            "rows": [
+              [
+                "Condition Timepoints"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-RVS-004@1.0#p1.c2",
+              "quote": "Condition Timepoints"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-RVS-004|criteria": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 769,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "text"
+            ],
+            "rows": [
+              [
+                "Tests and acceptance criteria"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-RVS-004@1.0#p1.c2",
+              "quote": "Tests and acceptance criteria"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-RVS-004|deviations": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 508,
+        "claimed": {
+          "found": true,
+          "value": [
+            "Deviation number DEV-2026-0031"
+          ],
+          "citations": [
+            {
+              "chunkId": "DEV-2026-0031@1.0#p1.c1",
+              "quote": "Deviation number DEV-2026-0031"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-RVS-004|bracketing": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 805,
+        "claimed": {
+          "found": true,
+          "value": "Bracketing and matrixing",
+          "citations": [
+            {
+              "chunkId": "STP-RVS-004@1.0#p1.c2",
+              "quote": "Bracketing and matrixing"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-RVS-004|commitment": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 938,
+        "claimed": {
+          "found": true,
+          "value": "We acknowledge your commitment to place one production batch of each strength (5 mg and 20 mg) on long-term stability annually under protocol STP-RVS-004.",
+          "citations": [
+            {
+              "chunkId": "AP-RVS-0001@1.0#p1.c2",
+              "quote": "We acknowledge your commitment to place one production batch of each strength (5 mg and 20 mg) on long-term stability annually under protocol STP-RVS-004."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-001|storage": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 966,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "text"
+            ],
+            "rows": [
+              [
+                "Storage conditions"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-TLV-001@1.0#p1.c1",
+              "quote": "Storage conditions"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-001|timepoints": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 964,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "text"
+            ],
+            "rows": [
+              [
+                "Condition Timepoints"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-TLV-001@1.0#p1.c1",
+              "quote": "Condition Timepoints"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-001|criteria": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 966,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "text"
+            ],
+            "rows": [
+              [
+                "Tests and acceptance criteria"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-TLV-001@1.0#p1.c2",
+              "quote": "Tests and acceptance criteria"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-001|deviations": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 563,
+        "claimed": {
+          "found": true,
+          "value": [
+            "Batch",
+            "TLV-20-101",
+            "TLV-20-102",
+            "TLV-20-104"
+          ],
+          "citations": [
+            {
+              "chunkId": "SR-STB-21-014-24M@1.0#p1.c1",
+              "quote": "Batch"
+            },
+            {
+              "chunkId": "SR-STB-21-014-24M@1.0#p1.c1",
+              "quote": "TLV-20-101"
+            },
+            {
+              "chunkId": "SR-STB-21-014-24M@1.0#p1.c1",
+              "quote": "TLV-20-102"
+            },
+            {
+              "chunkId": "SR-STB-21-014-24M@1.0#p1.c1",
+              "quote": "TLV-20-104"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-001|bracketing": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1001,
+        "claimed": {
+          "found": true,
+          "value": "Bracketing and matrixing are not applied.",
+          "citations": [
+            {
+              "chunkId": "STP-TLV-001@1.0#p1.c2",
+              "quote": "Bracketing and matrixing are not applied."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-001|commitment": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 939,
+        "claimed": {
+          "found": true,
+          "value": "We acknowledge your commitment to continue the registration stability study STP-TLV-001 through 36 months and place the first three commercial-scale batches on long-term stability at 25 °C/60% RH under protocol STP-TLV-005, reporting results in each Annual Report.",
+          "citations": [
+            {
+              "chunkId": "AP-TLV-0001@1.0#p1.c2",
+              "quote": "We acknowledge your commitment to continue the registration stability study STP-TLV-001 through 36 months and place the first three commercial-scale batches on long-term stability at 25 °C/60% RH under protocol STP-TLV-005, reporting results in each Annual Report."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-005|storage": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 703,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "text"
+            ],
+            "rows": [
+              [
+                "Storage conditions"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-TLV-005@1.0#p1.c1",
+              "quote": "Storage conditions"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-005|timepoints": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 701,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "text"
+            ],
+            "rows": [
+              [
+                "Condition Timepoints"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-TLV-005@1.0#p1.c1",
+              "quote": "Condition Timepoints"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-005|criteria": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 703,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "text"
+            ],
+            "rows": [
+              [
+                "Tests and acceptance criteria"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-TLV-005@1.0#p1.c2",
+              "quote": "Tests and acceptance criteria"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-005|deviations": [],
+    "STP-TLV-005|bracketing": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 739,
+        "claimed": {
+          "found": true,
+          "value": "Bracketing and matrixing are not applied; each of the three commercial batches is fully tested at every timepoint.",
+          "citations": [
+            {
+              "chunkId": "STP-TLV-005@1.0#p1.c2",
+              "quote": "Bracketing and matrixing are not applied; each of the three commercial batches is fully tested at every timepoint."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-TLV-005|commitment": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 939,
+        "claimed": {
+          "found": true,
+          "value": "We acknowledge your commitment to continue the registration stability study STP-TLV-001 through 36 months and place the first three commercial-scale batches on long-term stability at 25 °C/60% RH under protocol STP-TLV-005, reporting results in each Annual Report.",
+          "citations": [
+            {
+              "chunkId": "AP-TLV-0001@1.0#p1.c2",
+              "quote": "We acknowledge your commitment to continue the registration stability study STP-TLV-001 through 36 months and place the first three commercial-scale batches on long-term stability at 25 °C/60% RH under protocol STP-TLV-005, reporting results in each Annual Report."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-ZPR-002|storage": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 842,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "text"
+            ],
+            "rows": [
+              [
+                "Storage conditions"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-ZPR-002@1.0#p1.c1",
+              "quote": "Storage conditions"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-ZPR-002|timepoints": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 840,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "text"
+            ],
+            "rows": [
+              [
+                "Condition Timepoints"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-ZPR-002@1.0#p1.c2",
+              "quote": "Condition Timepoints"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-ZPR-002|criteria": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 842,
+        "claimed": {
+          "found": true,
+          "value": {
+            "columns": [
+              "text"
+            ],
+            "rows": [
+              [
+                "Tests and acceptance criteria"
+              ]
+            ]
+          },
+          "citations": [
+            {
+              "chunkId": "STP-ZPR-002@1.0#p1.c2",
+              "quote": "Tests and acceptance criteria"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-ZPR-002|deviations": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 492,
+        "claimed": {
+          "found": true,
+          "value": [
+            "Deviation number DEV-2025-0142"
+          ],
+          "citations": [
+            {
+              "chunkId": "DEV-2025-0142@1.0#p1.c1",
+              "quote": "Deviation number DEV-2025-0142"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-ZPR-002|bracketing": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 878,
+        "claimed": {
+          "found": true,
+          "value": "Bracketing and matrixing",
+          "citations": [
+            {
+              "chunkId": "STP-ZPR-002@1.0#p1.c2",
+              "quote": "Bracketing and matrixing"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "STP-ZPR-002|commitment": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 636,
+        "claimed": {
+          "found": true,
+          "value": "We acknowledge your commitment to continue long-term stability testing of the three primary batches under protocol STP-ZPR-002 through 48 months and submit the data in the Annual Report.",
+          "citations": [
+            {
+              "chunkId": "AP-ZPR-0010@1.0#p1.c2",
+              "quote": "We acknowledge your commitment to continue long-term stability testing of the three primary batches under protocol STP-ZPR-002 through 48 months and submit the data in the Annual Report."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ]
+  }
+}

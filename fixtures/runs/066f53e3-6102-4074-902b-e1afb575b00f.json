@@ -1,0 +1,1038 @@
+{
+  "runId": "066f53e3-6102-4074-902b-e1afb575b00f",
+  "reviewId": "cmc-excipient-grade",
+  "model": "anthropic",
+  "startedAt": "2026-12-01T01:30:07.245Z",
+  "routing": "tiered",
+  "cachedCells": [],
+  "scope": {
+    "confirmed": false,
+    "note": "6 search hits, scope NOT yet confirmed by a reviewer",
+    "units": [
+      "RVS-US-P4-0015"
+    ]
+  },
+  "rows": [
+    {
+      "rowId": "RVS-US-P4-0015::Aspartame",
+      "unitId": "RVS-US-P4-0015",
+      "key": "Aspartame",
+      "splitCitation": {
+        "docId": "RVS-US-P4-0015",
+        "docVersion": "2.0",
+        "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1145,
+        "charEnd": 1154,
+        "quote": "Aspartame",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "RVS-US-P4-0015::Calcium silicate",
+      "unitId": "RVS-US-P4-0015",
+      "key": "Calcium silicate",
+      "splitCitation": {
+        "docId": "RVS-US-P4-0015",
+        "docVersion": "2.0",
+        "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1477,
+        "charEnd": 1493,
+        "quote": "Calcium silicate",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "RVS-US-P4-0015::Colloidal silicon dioxide",
+      "unitId": "RVS-US-P4-0015",
+      "key": "Colloidal silicon dioxide",
+      "splitCitation": {
+        "docId": "RVS-US-P4-0015",
+        "docVersion": "2.0",
+        "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1254,
+        "charEnd": 1279,
+        "quote": "Colloidal silicon dioxide",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "RVS-US-P4-0015::Crospovidone",
+      "unitId": "RVS-US-P4-0015",
+      "key": "Crospovidone",
+      "splitCitation": {
+        "docId": "RVS-US-P4-0015",
+        "docVersion": "2.0",
+        "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1084,
+        "charEnd": 1096,
+        "quote": "Crospovidone",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "RVS-US-P4-0015::Iron oxide red",
+      "unitId": "RVS-US-P4-0015",
+      "key": "Iron oxide red",
+      "splitCitation": {
+        "docId": "RVS-US-P4-0015",
+        "docVersion": "2.0",
+        "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1524,
+        "charEnd": 1538,
+        "quote": "Iron oxide red",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "RVS-US-P4-0015::Low-substituted hydroxypropyl cellulose",
+      "unitId": "RVS-US-P4-0015",
+      "key": "Low-substituted hydroxypropyl cellulose",
+      "splitCitation": {
+        "docId": "RVS-US-P4-0015",
+        "docVersion": "2.0",
+        "chunkId": "RVS-US-P4-0015@2.0#p2.c3",
+        "page": 2,
+        "charStart": 3688,
+        "charEnd": 3762,
+        "quote": "The grade specified for low-substituted hydroxypropyl cellulose is NF / JP",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "RVS-US-P4-0015::Magnesium stearate",
+      "unitId": "RVS-US-P4-0015",
+      "key": "Magnesium stearate",
+      "splitCitation": {
+        "docId": "RVS-US-P4-0015",
+        "docVersion": "2.0",
+        "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1310,
+        "charEnd": 1328,
+        "quote": "Magnesium stearate",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "RVS-US-P4-0015::Mannitol",
+      "unitId": "RVS-US-P4-0015",
+      "key": "Mannitol",
+      "splitCitation": {
+        "docId": "RVS-US-P4-0015",
+        "docVersion": "2.0",
+        "chunkId": "RVS-US-P4-0015@2.0#p1.c2",
+        "page": 1,
+        "charStart": 930,
+        "charEnd": 938,
+        "quote": "Mannitol",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "RVS-US-P4-0015::Microcrystalline cellulose",
+      "unitId": "RVS-US-P4-0015",
+      "key": "Microcrystalline cellulose",
+      "splitCitation": {
+        "docId": "RVS-US-P4-0015",
+        "docVersion": "2.0",
+        "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1002,
+        "charEnd": 1028,
+        "quote": "Microcrystalline cellulose",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "RVS-US-P4-0015::Peppermint flavour",
+      "unitId": "RVS-US-P4-0015",
+      "key": "Peppermint flavour",
+      "splitCitation": {
+        "docId": "RVS-US-P4-0015",
+        "docVersion": "2.0",
+        "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1187,
+        "charEnd": 1205,
+        "quote": "Peppermint flavour",
+        "verified": true
+      }
+    }
+  ],
+  "splitCells": {
+    "RVS-US-P4-0015": {
+      "value": {
+        "items": [
+          "Mannitol",
+          "Microcrystalline cellulose",
+          "Crospovidone",
+          "Aspartame",
+          "Peppermint flavour",
+          "Colloidal silicon dioxide",
+          "Magnesium stearate",
+          "Low-substituted hydroxypropyl cellulose",
+          "Calcium silicate",
+          "Iron oxide red"
+        ]
+      },
+      "status": "ok",
+      "citations": [
+        {
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "chunkId": "RVS-US-P4-0015@2.0#p1.c2",
+          "page": 1,
+          "charStart": 930,
+          "charEnd": 938,
+          "quote": "Mannitol",
+          "verified": true
+        },
+        {
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1002,
+          "charEnd": 1028,
+          "quote": "Microcrystalline cellulose",
+          "verified": true
+        },
+        {
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1084,
+          "charEnd": 1096,
+          "quote": "Crospovidone",
+          "verified": true
+        },
+        {
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1145,
+          "charEnd": 1154,
+          "quote": "Aspartame",
+          "verified": true
+        },
+        {
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1187,
+          "charEnd": 1205,
+          "quote": "Peppermint flavour",
+          "verified": true
+        },
+        {
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1254,
+          "charEnd": 1279,
+          "quote": "Colloidal silicon dioxide",
+          "verified": true
+        },
+        {
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1310,
+          "charEnd": 1328,
+          "quote": "Magnesium stearate",
+          "verified": true
+        },
+        {
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "chunkId": "RVS-US-P4-0015@2.0#p2.c3",
+          "page": 2,
+          "charStart": 3688,
+          "charEnd": 3762,
+          "quote": "The grade specified for low-substituted hydroxypropyl cellulose is NF / JP",
+          "verified": true
+        },
+        {
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1477,
+          "charEnd": 1493,
+          "quote": "Calcium silicate",
+          "verified": true
+        },
+        {
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1524,
+          "charEnd": 1538,
+          "quote": "Iron oxide red",
+          "verified": true
+        }
+      ],
+      "tier": "small",
+      "tokensUsed": 5180
+    }
+  },
+  "cells": {
+    "RVS-US-P4-0015::Aspartame": {
+      "vsSpec": {
+        "value": {
+          "choice": "consistent"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "RVS-US-P4-0015",
+            "docVersion": "2.0",
+            "chunkId": "RVS-US-P4-0015@2.0#p2.c1",
+            "page": 2,
+            "charStart": 2744,
+            "charEnd": 2794,
+            "quote": "The grade specified for aspartame is NF / Ph. Eur.",
+            "verified": true
+          },
+          {
+            "docId": "RVS-US-SPEC-0015",
+            "docVersion": "3.0",
+            "chunkId": "RVS-US-SPEC-0015@3.0#p1.c3",
+            "page": 1,
+            "charStart": 1259,
+            "charEnd": 1282,
+            "quote": "Aspartame\nNF / Ph. Eur.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 5672,
+        "resolution": "Compared with RVS-US-SPEC-0015 v3.0 (seq 0015), the current approved specification, approved by AP-RVS-0015 on 2 Jul 2026. Found by following the eCTD history of NDA 217118 (sequences 0001, 0008, 0013 and 0015).",
+        "note": "The filing (RVS-US-P4-0015) specifies aspartame as NF / Ph. Eur., and the current spec RVS-US-SPEC-0015 v3.0 also lists aspartame as NF / Ph. Eur. Both are for the US market, so the grades match."
+      }
+    },
+    "RVS-US-P4-0015::Calcium silicate": {
+      "vsSpec": {
+        "value": {
+          "choice": "consistent"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "RVS-US-P4-0015",
+            "docVersion": "2.0",
+            "chunkId": "RVS-US-P4-0015@2.0#p2.c3",
+            "page": 2,
+            "charStart": 3945,
+            "charEnd": 3992,
+            "quote": "The grade specified for calcium silicate is NF.",
+            "verified": true
+          },
+          {
+            "docId": "RVS-US-SPEC-0015",
+            "docVersion": "3.0",
+            "chunkId": "RVS-US-SPEC-0015@3.0#p1.c3",
+            "page": 1,
+            "charStart": 1669,
+            "charEnd": 1744,
+            "quote": "Calcium silicate\nNF\nIdentification by IR; full\nmonograph on 3 lots per year",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 5679,
+        "resolution": "Compared with RVS-US-SPEC-0015 v3.0 (seq 0015), the current approved specification, approved by AP-RVS-0015 on 2 Jul 2026. Found by following the eCTD history of NDA 217118 (sequences 0001, 0008, 0013 and 0015).",
+        "note": "The filing (RVS-US-P4-0015 v2.0) specifies calcium silicate as NF grade. The current approved spec RVS-US-SPEC-0015 v3.0 (US market) also lists calcium silicate as NF, so the grades match."
+      }
+    },
+    "RVS-US-P4-0015::Crospovidone": {
+      "vsSpec": {
+        "value": {
+          "choice": "narrower than spec"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "RVS-US-P4-0015",
+            "docVersion": "2.0",
+            "chunkId": "RVS-US-P4-0015@2.0#p2.c1",
+            "page": 2,
+            "charStart": 2459,
+            "charEnd": 2526,
+            "quote": "The grade specified for crospovidone is NF / Ph. Eur.; Type A only.",
+            "verified": true
+          },
+          {
+            "docId": "RVS-US-SPEC-0015",
+            "docVersion": "3.0",
+            "chunkId": "RVS-US-SPEC-0015@3.0#p1.c2",
+            "page": 1,
+            "charStart": 1170,
+            "charEnd": 1201,
+            "quote": "NF / Ph. Eur.; Type A or Type B",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 5691,
+        "resolution": "Compared with RVS-US-SPEC-0015 v3.0 (seq 0015), the current approved specification, approved by AP-RVS-0015 on 2 Jul 2026. Found by following the eCTD history of NDA 217118 (sequences 0001, 0008, 0013 and 0015).",
+        "note": "The filing (3.2.P.4, seq 0015) specifies crospovidone as NF / Ph. Eur.; Type A only. The current US spec RVS-US-SPEC-0015 v3.0 allows Type A or Type B, so the filing is narrower than the spec; both are for the US market."
+      }
+    },
+    "RVS-US-P4-0015::Colloidal silicon dioxide": {
+      "vsSpec": {
+        "value": {
+          "choice": "consistent"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "RVS-US-P4-0015",
+            "docVersion": "2.0",
+            "chunkId": "RVS-US-P4-0015@2.0#p2.c2",
+            "page": 2,
+            "charStart": 3158,
+            "charEnd": 3224,
+            "quote": "The grade specified for colloidal silicon dioxide is NF / Ph. Eur.",
+            "verified": true
+          },
+          {
+            "docId": "RVS-US-SPEC-0015",
+            "docVersion": "3.0",
+            "chunkId": "RVS-US-SPEC-0015@3.0#p1.c3",
+            "page": 1,
+            "charStart": 1340,
+            "charEnd": 1379,
+            "quote": "Colloidal silicon dioxide\nNF / Ph. Eur.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 5695,
+        "resolution": "Compared with RVS-US-SPEC-0015 v3.0 (seq 0015), the current approved specification, approved by AP-RVS-0015 on 2 Jul 2026. Found by following the eCTD history of NDA 217118 (sequences 0001, 0008, 0013 and 0015).",
+        "note": "The filing (RVS-US-P4-0015 v2.0) specifies colloidal silicon dioxide as NF / Ph. Eur. The current US spec (RVS-US-SPEC-0015 v3.0) also lists it as NF / Ph. Eur., so the grades match."
+      }
+    },
+    "RVS-US-P4-0015::Iron oxide red": {
+      "vsSpec": {
+        "value": {
+          "choice": "no spec found"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "RVS-US-P4-0015",
+            "docVersion": "2.0",
+            "chunkId": "RVS-US-P4-0015@2.0#p2.c3",
+            "page": 2,
+            "charStart": 4136,
+            "charEnd": 4197,
+            "quote": "The grade specified for iron oxide red is NF; 21 CFR 73.1200.",
+            "verified": true
+          },
+          {
+            "docId": "RVS-US-SPEC-0015",
+            "docVersion": "3.0",
+            "chunkId": "RVS-US-SPEC-0015@3.0#p1.c2",
+            "page": 1,
+            "charStart": 671,
+            "charEnd": 787,
+            "quote": "Non-compendial materials (flavours,\ncolourants) are controlled under supplier qualification and are not listed here.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 5707,
+        "resolution": "Compared with RVS-US-SPEC-0015 v3.0 (seq 0015), the current approved specification, approved by AP-RVS-0015 on 2 Jul 2026. Found by following the eCTD history of NDA 217118 (sequences 0001, 0008, 0013 and 0015).",
+        "note": "The filing specifies iron oxide red as NF; 21 CFR 73.1200. The current spec RVS-US-SPEC-0015 v3.0 does not list iron oxide red in its table and states that colourants are controlled under supplier qualification and not listed, so there is no spec grade to compare against.",
+        "searchedScope": "Read in full: RVS-US-SPEC-0015 v3.0 (1 page)."
+      }
+    },
+    "RVS-US-P4-0015::Low-substituted hydroxypropyl cellulose": {
+      "vsSpec": {
+        "value": {
+          "choice": "consistent"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "RVS-US-P4-0015",
+            "docVersion": "2.0",
+            "chunkId": "RVS-US-P4-0015@2.0#p2.c3",
+            "page": 2,
+            "charStart": 3688,
+            "charEnd": 3776,
+            "quote": "The grade specified for low-substituted hydroxypropyl cellulose is NF / JP; grade LH-11.",
+            "verified": true
+          },
+          {
+            "docId": "RVS-US-SPEC-0015",
+            "docVersion": "3.0",
+            "chunkId": "RVS-US-SPEC-0015@3.0#p1.c3",
+            "page": 1,
+            "charStart": 1591,
+            "charEnd": 1611,
+            "quote": "NF / JP; grade LH-11",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 5715,
+        "resolution": "Compared with RVS-US-SPEC-0015 v3.0 (seq 0015), the current approved specification, approved by AP-RVS-0015 on 2 Jul 2026. Found by following the eCTD history of NDA 217118 (sequences 0001, 0008, 0013 and 0015).",
+        "note": "The filing (RVS-US-P4-0015 v2.0) specifies low-substituted hydroxypropyl cellulose as NF / JP; grade LH-11. The current spec RVS-US-SPEC-0015 v3.0 lists the same grade, NF / JP; grade LH-11, for the same US market, so the two are consistent."
+      }
+    },
+    "RVS-US-P4-0015::Magnesium stearate": {
+      "vsSpec": {
+        "value": {
+          "choice": "consistent"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "RVS-US-P4-0015",
+            "docVersion": "2.0",
+            "chunkId": "RVS-US-P4-0015@2.0#p2.c2",
+            "page": 2,
+            "charStart": 3383,
+            "charEnd": 3466,
+            "quote": "The grade specified for magnesium stearate is NF / Ph. Eur.; vegetable origin only.",
+            "verified": true
+          },
+          {
+            "docId": "RVS-US-SPEC-0015",
+            "docVersion": "3.0",
+            "chunkId": "RVS-US-SPEC-0015@3.0#p1.c3",
+            "page": 1,
+            "charStart": 1437,
+            "charEnd": 1492,
+            "quote": "Magnesium stearate\nNF / Ph. Eur.; vegetable origin only",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 5702,
+        "resolution": "Compared with RVS-US-SPEC-0015 v3.0 (seq 0015), the current approved specification, approved by AP-RVS-0015 on 2 Jul 2026. Found by following the eCTD history of NDA 217118 (sequences 0001, 0008, 0013 and 0015).",
+        "note": "The filing (RVS-US-P4-0015 v2.0) specifies magnesium stearate as NF / Ph. Eur.; vegetable origin only. The current spec RVS-US-SPEC-0015 v3.0 states the identical grade for the same US market, so the two are consistent."
+      }
+    },
+    "RVS-US-P4-0015::Mannitol": {
+      "vsSpec": {
+        "value": {
+          "choice": "consistent"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "RVS-US-P4-0015",
+            "docVersion": "2.0",
+            "chunkId": "RVS-US-P4-0015@2.0#p1.c4",
+            "page": 1,
+            "charStart": 1854,
+            "charEnd": 1937,
+            "quote": "The grade specified for mannitol is USP / Ph. Eur.; spray-dried (Pearlitol 200 SD).",
+            "verified": true
+          },
+          {
+            "docId": "RVS-US-SPEC-0015",
+            "docVersion": "3.0",
+            "chunkId": "RVS-US-SPEC-0015@3.0#p1.c2",
+            "page": 1,
+            "charStart": 921,
+            "charEnd": 976,
+            "quote": "Mannitol\nUSP / Ph. Eur.; spray-dried (Pearlitol 200 SD)",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 5728,
+        "resolution": "Compared with RVS-US-SPEC-0015 v3.0 (seq 0015), the current approved specification, approved by AP-RVS-0015 on 2 Jul 2026. Found by following the eCTD history of NDA 217118 (sequences 0001, 0008, 0013 and 0015).",
+        "note": "The filing (RVS-US-P4-0015 v2.0) specifies mannitol as USP / Ph. Eur.; spray-dried (Pearlitol 200 SD), and the current spec RVS-US-SPEC-0015 v3.0 states the identical grade. Both are for the US market, so the grades are consistent."
+      }
+    },
+    "RVS-US-P4-0015::Microcrystalline cellulose": {
+      "vsSpec": {
+        "value": {
+          "choice": "consistent"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "RVS-US-P4-0015",
+            "docVersion": "2.0",
+            "chunkId": "RVS-US-P4-0015@2.0#p1.c5",
+            "page": 1,
+            "charStart": 2130,
+            "charEnd": 2223,
+            "quote": "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 102.",
+            "verified": true
+          },
+          {
+            "docId": "RVS-US-SPEC-0015",
+            "docVersion": "3.0",
+            "chunkId": "RVS-US-SPEC-0015@3.0#p1.c2",
+            "page": 1,
+            "charStart": 1034,
+            "charEnd": 1099,
+            "quote": "Microcrystalline cellulose\nNF / Ph. Eur.; particle-size grade 102",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 5712,
+        "resolution": "Compared with RVS-US-SPEC-0015 v3.0 (seq 0015), the current approved specification, approved by AP-RVS-0015 on 2 Jul 2026. Found by following the eCTD history of NDA 217118 (sequences 0001, 0008, 0013 and 0015).",
+        "note": "The filing (RVS-US-P4-0015 v2.0) specifies microcrystalline cellulose as NF / Ph. Eur.; particle-size grade 102. The current US spec RVS-US-SPEC-0015 v3.0 states the same grade, so the two are consistent."
+      }
+    },
+    "RVS-US-P4-0015::Peppermint flavour": {
+      "vsSpec": {
+        "value": {
+          "choice": "no spec found"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "RVS-US-P4-0015",
+            "docVersion": "2.0",
+            "chunkId": "RVS-US-P4-0015@2.0#p2.c1",
+            "page": 2,
+            "charStart": 2942,
+            "charEnd": 3020,
+            "quote": "The grade specified for peppermint flavour is Natural peppermint flavour; FCC.",
+            "verified": true
+          }
+        ],
+        "tier": "frontier",
+        "tokensUsed": 5966,
+        "resolution": "Compared with RVS-US-SPEC-0015 v3.0 (seq 0015), the current approved specification, approved by AP-RVS-0015 on 2 Jul 2026. Found by following the eCTD history of NDA 217118 (sequences 0001, 0008, 0013 and 0015).",
+        "note": "The filing specifies peppermint flavour as 'Natural peppermint flavour; FCC'. The current spec RVS-US-SPEC-0015 v3.0 lists compendial excipients only and does not name peppermint flavour, so there is no spec grade to compare against.",
+        "searchedScope": "Read in full: RVS-US-SPEC-0015 v3.0 (1 page)."
+      }
+    }
+  },
+  "jobs": [
+    {
+      "runId": "066f53e3-6102-4074-902b-e1afb575b00f",
+      "rowId": "RVS-US-P4-0015",
+      "questionId": "excipients",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "ee66d0a80c27de6d736006ec5d952a0c2348708781c4bebad9e41c49118b9ed2"
+    },
+    {
+      "runId": "066f53e3-6102-4074-902b-e1afb575b00f",
+      "rowId": "RVS-US-P4-0015::Aspartame",
+      "questionId": "vsSpec",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "e9ce31c0fffb10dd13d17b72352d2f93fb3ddda0c95c59df21c1e70222813db6"
+    },
+    {
+      "runId": "066f53e3-6102-4074-902b-e1afb575b00f",
+      "rowId": "RVS-US-P4-0015::Calcium silicate",
+      "questionId": "vsSpec",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "083e068c2efbe1c09ecf92ca17d1aaa54a9b59ab31cf82eb119d18a27f7bbf29"
+    },
+    {
+      "runId": "066f53e3-6102-4074-902b-e1afb575b00f",
+      "rowId": "RVS-US-P4-0015::Crospovidone",
+      "questionId": "vsSpec",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "90f42834a15b4f9e02f9d842457317d1585ed067252d69199047f9bd61f07677"
+    },
+    {
+      "runId": "066f53e3-6102-4074-902b-e1afb575b00f",
+      "rowId": "RVS-US-P4-0015::Colloidal silicon dioxide",
+      "questionId": "vsSpec",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "b89cb0a1f0ad400ff38a83f40e943e5d82355507e866055d3583f6044693c6dd"
+    },
+    {
+      "runId": "066f53e3-6102-4074-902b-e1afb575b00f",
+      "rowId": "RVS-US-P4-0015::Iron oxide red",
+      "questionId": "vsSpec",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "f84c7fa253b97b4d2f8925bb2a816bd6e2ee5130c4ee493189f4e257c4a4ee30"
+    },
+    {
+      "runId": "066f53e3-6102-4074-902b-e1afb575b00f",
+      "rowId": "RVS-US-P4-0015::Low-substituted hydroxypropyl cellulose",
+      "questionId": "vsSpec",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "74135d25b6c91958e40210c803030a245bf6ca138b54126e0f0813044122b55f"
+    },
+    {
+      "runId": "066f53e3-6102-4074-902b-e1afb575b00f",
+      "rowId": "RVS-US-P4-0015::Magnesium stearate",
+      "questionId": "vsSpec",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "4db47f750622354159811a8cd722d29a86cee8d121781c9bb71408c5fe47b9f5"
+    },
+    {
+      "runId": "066f53e3-6102-4074-902b-e1afb575b00f",
+      "rowId": "RVS-US-P4-0015::Mannitol",
+      "questionId": "vsSpec",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "00b987a218fa932cf7432f4c87ba4229876471c751ceeb24241f02943cd35a93"
+    },
+    {
+      "runId": "066f53e3-6102-4074-902b-e1afb575b00f",
+      "rowId": "RVS-US-P4-0015::Microcrystalline cellulose",
+      "questionId": "vsSpec",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "a238f210a8d79993595a83877d6de050b1a277f3b51fb91307beec7a2c758d6a"
+    },
+    {
+      "runId": "066f53e3-6102-4074-902b-e1afb575b00f",
+      "rowId": "RVS-US-P4-0015::Peppermint flavour",
+      "questionId": "vsSpec",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "7bac07701b25a1cb60290950a55377f2e0df44f82eaf40749cfe462927e744a9"
+    }
+  ],
+  "attempts": {
+    "RVS-US-P4-0015|excipients": [
+      {
+        "tier": "small",
+        "model": "claude-haiku-5-5",
+        "tokensUsed": 5180,
+        "claimed": {
+          "found": true,
+          "value": [
+            "Mannitol",
+            "Microcrystalline cellulose",
+            "Crospovidone",
+            "Aspartame",
+            "Peppermint flavour",
+            "Colloidal silicon dioxide",
+            "Magnesium stearate",
+            "Low-substituted hydroxypropyl cellulose",
+            "Calcium silicate",
+            "Iron oxide red"
+          ],
+          "citations": [
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p1.c2",
+              "quote": "Mannitol"
+            },
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+              "quote": "Microcrystalline cellulose"
+            },
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+              "quote": "Crospovidone"
+            },
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+              "quote": "Aspartame"
+            },
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+              "quote": "Peppermint flavour"
+            },
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+              "quote": "Colloidal silicon dioxide"
+            },
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+              "quote": "Magnesium stearate"
+            },
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p2.c3",
+              "quote": "The grade specified for low-substituted hydroxypropyl cellulose is NF / JP"
+            },
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+              "quote": "Calcium silicate"
+            },
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+              "quote": "Iron oxide red"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "RVS-US-P4-0015::Aspartame|vsSpec": [
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 5672,
+        "claimed": {
+          "found": true,
+          "value": "consistent",
+          "citations": [
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p2.c1",
+              "quote": "The grade specified for aspartame is NF / Ph. Eur."
+            },
+            {
+              "chunkId": "RVS-US-SPEC-0015@3.0#p1.c3",
+              "quote": "Aspartame\nNF / Ph. Eur."
+            }
+          ],
+          "compareSideAbsent": false,
+          "note": "The filing (RVS-US-P4-0015) specifies aspartame as NF / Ph. Eur., and the current spec RVS-US-SPEC-0015 v3.0 also lists aspartame as NF / Ph. Eur. Both are for the US market, so the grades match.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "RVS-US-P4-0015::Calcium silicate|vsSpec": [
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 5679,
+        "claimed": {
+          "found": true,
+          "value": "consistent",
+          "citations": [
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p2.c3",
+              "quote": "The grade specified for calcium silicate is NF."
+            },
+            {
+              "chunkId": "RVS-US-SPEC-0015@3.0#p1.c3",
+              "quote": "Calcium silicate\nNF\nIdentification by IR; full\nmonograph on 3 lots per year"
+            }
+          ],
+          "compareSideAbsent": false,
+          "note": "The filing (RVS-US-P4-0015 v2.0) specifies calcium silicate as NF grade. The current approved spec RVS-US-SPEC-0015 v3.0 (US market) also lists calcium silicate as NF, so the grades match.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "RVS-US-P4-0015::Crospovidone|vsSpec": [
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 5691,
+        "claimed": {
+          "found": true,
+          "value": "narrower than spec",
+          "citations": [
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p2.c1",
+              "quote": "The grade specified for crospovidone is NF / Ph. Eur.; Type A only."
+            },
+            {
+              "chunkId": "RVS-US-SPEC-0015@3.0#p1.c2",
+              "quote": "NF / Ph. Eur.; Type A or Type B"
+            }
+          ],
+          "compareSideAbsent": false,
+          "note": "The filing (3.2.P.4, seq 0015) specifies crospovidone as NF / Ph. Eur.; Type A only. The current US spec RVS-US-SPEC-0015 v3.0 allows Type A or Type B, so the filing is narrower than the spec; both are for the US market.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "RVS-US-P4-0015::Colloidal silicon dioxide|vsSpec": [
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 5695,
+        "claimed": {
+          "found": true,
+          "value": "consistent",
+          "citations": [
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p2.c2",
+              "quote": "The grade specified for colloidal silicon dioxide is NF / Ph. Eur."
+            },
+            {
+              "chunkId": "RVS-US-SPEC-0015@3.0#p1.c3",
+              "quote": "Colloidal silicon dioxide\nNF / Ph. Eur."
+            }
+          ],
+          "compareSideAbsent": false,
+          "note": "The filing (RVS-US-P4-0015 v2.0) specifies colloidal silicon dioxide as NF / Ph. Eur. The current US spec (RVS-US-SPEC-0015 v3.0) also lists it as NF / Ph. Eur., so the grades match.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "RVS-US-P4-0015::Iron oxide red|vsSpec": [
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 5707,
+        "claimed": {
+          "found": true,
+          "value": "no spec found",
+          "citations": [
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p2.c3",
+              "quote": "The grade specified for iron oxide red is NF; 21 CFR 73.1200."
+            },
+            {
+              "chunkId": "RVS-US-SPEC-0015@3.0#p1.c2",
+              "quote": "Non-compendial materials (flavours,\ncolourants) are controlled under supplier qualification and are not listed here."
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The filing specifies iron oxide red as NF; 21 CFR 73.1200. The current spec RVS-US-SPEC-0015 v3.0 does not list iron oxide red in its table and states that colourants are controlled under supplier qualification and not listed, so there is no spec grade to compare against.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "RVS-US-P4-0015::Low-substituted hydroxypropyl cellulose|vsSpec": [
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 5715,
+        "claimed": {
+          "found": true,
+          "value": "consistent",
+          "citations": [
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p2.c3",
+              "quote": "The grade specified for low-substituted hydroxypropyl cellulose is NF / JP; grade LH-11."
+            },
+            {
+              "chunkId": "RVS-US-SPEC-0015@3.0#p1.c3",
+              "quote": "NF / JP; grade LH-11"
+            }
+          ],
+          "compareSideAbsent": false,
+          "note": "The filing (RVS-US-P4-0015 v2.0) specifies low-substituted hydroxypropyl cellulose as NF / JP; grade LH-11. The current spec RVS-US-SPEC-0015 v3.0 lists the same grade, NF / JP; grade LH-11, for the same US market, so the two are consistent.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "RVS-US-P4-0015::Magnesium stearate|vsSpec": [
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 5702,
+        "claimed": {
+          "found": true,
+          "value": "consistent",
+          "citations": [
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p2.c2",
+              "quote": "The grade specified for magnesium stearate is NF / Ph. Eur.; vegetable origin only."
+            },
+            {
+              "chunkId": "RVS-US-SPEC-0015@3.0#p1.c3",
+              "quote": "Magnesium stearate\nNF / Ph. Eur.; vegetable origin only"
+            }
+          ],
+          "compareSideAbsent": false,
+          "note": "The filing (RVS-US-P4-0015 v2.0) specifies magnesium stearate as NF / Ph. Eur.; vegetable origin only. The current spec RVS-US-SPEC-0015 v3.0 states the identical grade for the same US market, so the two are consistent.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "RVS-US-P4-0015::Mannitol|vsSpec": [
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 5728,
+        "claimed": {
+          "found": true,
+          "value": "consistent",
+          "citations": [
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p1.c4",
+              "quote": "The grade specified for mannitol is USP / Ph. Eur.; spray-dried (Pearlitol 200 SD)."
+            },
+            {
+              "chunkId": "RVS-US-SPEC-0015@3.0#p1.c2",
+              "quote": "Mannitol\nUSP / Ph. Eur.; spray-dried (Pearlitol 200 SD)"
+            }
+          ],
+          "compareSideAbsent": false,
+          "note": "The filing (RVS-US-P4-0015 v2.0) specifies mannitol as USP / Ph. Eur.; spray-dried (Pearlitol 200 SD), and the current spec RVS-US-SPEC-0015 v3.0 states the identical grade. Both are for the US market, so the grades are consistent.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "RVS-US-P4-0015::Microcrystalline cellulose|vsSpec": [
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 5712,
+        "claimed": {
+          "found": true,
+          "value": "consistent",
+          "citations": [
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p1.c5",
+              "quote": "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 102."
+            },
+            {
+              "chunkId": "RVS-US-SPEC-0015@3.0#p1.c2",
+              "quote": "Microcrystalline cellulose\nNF / Ph. Eur.; particle-size grade 102"
+            }
+          ],
+          "compareSideAbsent": false,
+          "note": "The filing (RVS-US-P4-0015 v2.0) specifies microcrystalline cellulose as NF / Ph. Eur.; particle-size grade 102. The current US spec RVS-US-SPEC-0015 v3.0 states the same grade, so the two are consistent.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "RVS-US-P4-0015::Peppermint flavour|vsSpec": [
+      {
+        "tier": "frontier",
+        "model": "claude-opus-5-5",
+        "tokensUsed": 5966,
+        "claimed": {
+          "found": true,
+          "value": "no spec found",
+          "citations": [
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p2.c1",
+              "quote": "The grade specified for peppermint flavour is Natural peppermint flavour; FCC."
+            }
+          ],
+          "compareSideAbsent": true,
+          "note": "The filing specifies peppermint flavour as 'Natural peppermint flavour; FCC'. The current spec RVS-US-SPEC-0015 v3.0 lists compendial excipients only and does not name peppermint flavour, so there is no spec grade to compare against.",
+          "pendingValue": null
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ]
+  }
+}

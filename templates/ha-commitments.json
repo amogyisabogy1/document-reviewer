@@ -1,0 +1,95 @@
+{
+  "id": "ha-commitments",
+  "name": "Health authority letters: commitment, due date, met, owner",
+  "description": "Lists each request in a health authority letter with what we need to do, its own due date and the owner, and checks what happened next: a later submission from us or the agency's approval. The letter's resubmission deadline is shown once per letter.",
+  "version": 6,
+  "builtIn": true,
+  "defaultDocuments": {
+    "from": "search",
+    "filters": {
+      "docType": "ha-letter"
+    },
+    "confirmed": []
+  },
+  "inputs": {
+    "accepts": [
+      "ha-letter"
+    ],
+    "requires": [
+      "productCode",
+      "market"
+    ]
+  },
+  "questions": [
+    {
+      "id": "requests",
+      "name": "Request",
+      "ask": "List every separate deficiency, request or condition in this letter that we must address. Give each as a short label of at most 12 words, in the letter's own terms. Leave out boilerplate, general statements and signatures.",
+      "answer": "list"
+    },
+    {
+      "id": "commitment",
+      "name": "Commitment",
+      "ask": "What must we do to address this item? In a health authority letter this is what the letter requires us to provide or do.",
+      "answer": "text"
+    },
+    {
+      "id": "due",
+      "name": "Due date",
+      "ask": "By when must this item be done? Give only a deadline set for this item itself. First look at the later document: if it carries this item or the same issue forward as a postmarketing requirement or commitment, give the date its final report or completion is due there. Otherwise give a date only if this letter sets one for this item. The general deadline to resubmit or take other action on the whole application (for example, within one year after the date of this letter) is not a deadline for this item: do not give it. If no date is set for this item, the answer is not found.",
+      "answer": "date",
+      "compareTo": {
+        "from": "related",
+        "docType": "submission",
+        "alsoDocTypes": [
+          "approval-letter"
+        ],
+        "sameProduct": true,
+        "filedAfter": true
+      },
+      "compareOptional": true
+    },
+    {
+      "id": "resubmitBy",
+      "name": "Resubmission deadline",
+      "ask": "By what date must we resubmit or take other action on this letter? A complete response letter usually says this must happen within a period (for example, one year) after the date of the letter: give the date that period ends, counted from the letter's date. If the file holds several letters, use the most recent one. If the letter sets no such deadline, the answer is not found.",
+      "answer": "date",
+      "perDocument": true
+    },
+    {
+      "id": "met",
+      "name": "Met?",
+      "ask": "Was this item resolved? Look at the later document. If it is our own submission or response, answer \"met\" only if it provides what the item asked for. If it is an approval letter for this application, the agency approved the application after reviewing our resubmission, which means it accepted our response to the deficiencies in this letter: answer \"met\", unless this item or the same issue appears in the approval letter as a postmarketing requirement or commitment, in which case answer \"partially met\". When the answer rests on the approval alone, say in your note that it is inferred from the approval and that no document addressing this item directly was checked. Answer \"not met\" only if the later document says the item is still unresolved.",
+      "answer": "choice",
+      "choices": [
+        "met",
+        "not met",
+        "partially met",
+        "cannot determine"
+      ],
+      "compareTo": {
+        "from": "related",
+        "docType": "submission",
+        "alsoDocTypes": [
+          "approval-letter"
+        ],
+        "sameProduct": true,
+        "filedAfter": true
+      },
+      "onMissing": "cannot determine",
+      "onAmbiguous": "cannot determine",
+      "intents": {
+        "not met": "danger",
+        "partially met": "danger",
+        "cannot determine": "warning"
+      }
+    },
+    {
+      "id": "owner",
+      "name": "Owner",
+      "ask": "Who owns this commitment? Give the person at our company named as the addressee or contact. Health authority staff are not owners; if no person at our company is named, the owner is not found.",
+      "answer": "text"
+    }
+  ],
+  "splitBy": "requests"
+}

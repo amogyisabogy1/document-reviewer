@@ -1,0 +1,54 @@
+{
+  "id": "stability-eu-epar-test",
+  "name": "Stability protocols: storage condition, timepoints, acceptance criteria, deviations, bracketing justification, post-approval commitment",
+  "version": 3,
+  "description": "Reads the stability section of public assessment reports, EMA EPARs and FDA product quality reviews, which stand in for our own stability protocols. Answers the same six questions for each one.",
+  "defaultDocuments": {
+    "from": "upload",
+    "docIds": []
+  },
+  "inputs": {
+    "accepts": [
+      "assessment-report-quality"
+    ]
+  },
+  "questions": [
+    {
+      "id": "storage",
+      "name": "Storage condition",
+      "ask": "What storage conditions were used in the finished product stability studies?",
+      "answer": "table"
+    },
+    {
+      "id": "timepoints",
+      "name": "Timepoints",
+      "ask": "What timepoints or study durations are reported for the finished product stability studies?",
+      "answer": "table"
+    },
+    {
+      "id": "criteria",
+      "name": "Acceptance criteria",
+      "ask": "What acceptance criteria or tested parameters are reported for finished product stability?",
+      "answer": "table"
+    },
+    {
+      "id": "deviations",
+      "name": "Deviations",
+      "ask": "What deviations or out-of-specification / out-of-trend results occurred in the stability studies?",
+      "answer": "list"
+    },
+    {
+      "id": "bracketing",
+      "name": "Bracketing justification",
+      "ask": "What bracketing or matrixing justification is given? A statement that bracketing is used is not a justification; if no reason is given, the justification is not found.",
+      "answer": "text"
+    },
+    {
+      "id": "commitment",
+      "name": "Post-approval commitment",
+      "ask": "What post-approval stability commitment was made (for example, to continue studies on production batches or to place batches on stability each year)? Shelf life and storage instructions are not a commitment.",
+      "answer": "text"
+    }
+  ],
+  "builtIn": true
+}

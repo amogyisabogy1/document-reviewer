@@ -1,0 +1,102 @@
+{
+  "id": "cmc-excipient-grade",
+  "name": "CMC excipient grade vs current spec (sample data)",
+  "templateId": "cmc-excipient-grade",
+  "templateVersion": 1,
+  "template": {
+    "id": "cmc-excipient-grade",
+    "name": "CMC sections: excipient grade, justification, guidance, vs current spec",
+    "description": "For every excipient in a 3.2.P.4 section: the grade, its justification, the guidance cited, and whether it contradicts the current approved US specification.",
+    "version": 1,
+    "builtIn": true,
+    "defaultDocuments": {
+      "from": "search",
+      "filters": {
+        "docType": "ectd-module-3",
+        "section": "3.2.P.4",
+        "status": "current-approved"
+      },
+      "confirmed": []
+    },
+    "inputs": {
+      "accepts": [
+        "ectd-module-3"
+      ],
+      "requires": [
+        "productCode",
+        "market"
+      ]
+    },
+    "splitBy": "excipients",
+    "questions": [
+      {
+        "id": "excipients",
+        "name": "Excipient",
+        "ask": "List every excipient named in this section.",
+        "answer": "list"
+      },
+      {
+        "id": "grade",
+        "name": "Grade",
+        "ask": "What grade is specified for this excipient?",
+        "answer": "text"
+      },
+      {
+        "id": "justification",
+        "name": "Justification",
+        "ask": "What justification is given for this grade?",
+        "answer": "text"
+      },
+      {
+        "id": "guidance",
+        "name": "Guidance cited",
+        "ask": "Which guidance documents are cited?",
+        "answer": "list"
+      },
+      {
+        "id": "vsSpec",
+        "name": "vs current spec",
+        "ask": "Compare the grade in the filing to the grade in the current specification. Use \"different market\" only when the grades differ and the filing is for a different market than the specification.",
+        "answer": "choice",
+        "choices": [
+          "consistent",
+          "broader than spec",
+          "narrower than spec",
+          "different market",
+          "not comparable",
+          "no spec found"
+        ],
+        "compareTo": {
+          "from": "related",
+          "docType": "spec",
+          "sameProduct": true,
+          "market": "United States",
+          "latestApproved": true
+        },
+        "onMissing": "no spec found",
+        "onAmbiguous": "not comparable",
+        "intents": {
+          "different market": "none"
+        }
+      }
+    ]
+  },
+  "documents": {
+    "from": "search",
+    "filters": {
+      "docType": "ectd-module-3",
+      "section": "3.2.P.4",
+      "status": "current-approved"
+    },
+    "confirmed": [
+      "TLV-US-P4-0001",
+      "TLV-EU-P4-0000",
+      "ZPR-US-P4-0010",
+      "ZPR-EU-P4-0000",
+      "NXF-US-P4-0009",
+      "RVS-US-P4-0015"
+    ]
+  },
+  "uploaded": [],
+  "createdAt": "2026-11-30T23:52:17.072Z"
+}

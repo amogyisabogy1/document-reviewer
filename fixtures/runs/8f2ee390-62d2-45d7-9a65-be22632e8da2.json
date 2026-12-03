@@ -1,0 +1,3986 @@
+{
+  "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+  "reviewId": "cmc-excipient-grade",
+  "model": "mock",
+  "startedAt": "2026-12-01T00:01:03.043Z",
+  "scope": {
+    "confirmed": false,
+    "note": "6 search hits, scope NOT yet confirmed by a reviewer",
+    "units": [
+      "NXF-US-P4-0009",
+      "RVS-US-P4-0015",
+      "TLV-EU-P4-0000",
+      "TLV-US-P4-0001",
+      "ZPR-EU-P4-0000",
+      "ZPR-US-P4-0010"
+    ]
+  },
+  "rows": [
+    {
+      "rowId": "NXF-US-P4-0009::Cherry flavour 501044",
+      "unitId": "NXF-US-P4-0009",
+      "key": "Cherry flavour 501044",
+      "splitCitation": {
+        "docId": "NXF-US-P4-0009",
+        "docVersion": "2.0",
+        "chunkId": "NXF-US-P4-0009@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1458,
+        "charEnd": 1479,
+        "quote": "Cherry flavour 501044",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "NXF-US-P4-0009::Citric acid monohydrate",
+      "unitId": "NXF-US-P4-0009",
+      "key": "Citric acid monohydrate",
+      "splitCitation": {
+        "docId": "NXF-US-P4-0009",
+        "docVersion": "2.0",
+        "chunkId": "NXF-US-P4-0009@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1368,
+        "charEnd": 1391,
+        "quote": "Citric acid monohydrate",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "NXF-US-P4-0009::Glycerin",
+      "unitId": "NXF-US-P4-0009",
+      "key": "Glycerin",
+      "splitCitation": {
+        "docId": "NXF-US-P4-0009",
+        "docVersion": "2.0",
+        "chunkId": "NXF-US-P4-0009@2.0#p1.c2",
+        "page": 1,
+        "charStart": 970,
+        "charEnd": 978,
+        "quote": "Glycerin",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "NXF-US-P4-0009::Polysorbate 80",
+      "unitId": "NXF-US-P4-0009",
+      "key": "Polysorbate 80",
+      "splitCitation": {
+        "docId": "NXF-US-P4-0009",
+        "docVersion": "2.0",
+        "chunkId": "NXF-US-P4-0009@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1421,
+        "charEnd": 1435,
+        "quote": "Polysorbate 80",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "NXF-US-P4-0009::Propylene glycol",
+      "unitId": "NXF-US-P4-0009",
+      "key": "Propylene glycol",
+      "splitCitation": {
+        "docId": "NXF-US-P4-0009",
+        "docVersion": "2.0",
+        "chunkId": "NXF-US-P4-0009@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1100,
+        "charEnd": 1116,
+        "quote": "Propylene glycol",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "NXF-US-P4-0009::Purified water",
+      "unitId": "NXF-US-P4-0009",
+      "key": "Purified water",
+      "splitCitation": {
+        "docId": "NXF-US-P4-0009",
+        "docVersion": "2.0",
+        "chunkId": "NXF-US-P4-0009@2.0#p1.c2",
+        "page": 1,
+        "charStart": 918,
+        "charEnd": 932,
+        "quote": "Purified water",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "NXF-US-P4-0009::Sodium benzoate",
+      "unitId": "NXF-US-P4-0009",
+      "key": "Sodium benzoate",
+      "splitCitation": {
+        "docId": "NXF-US-P4-0009",
+        "docVersion": "2.0",
+        "chunkId": "NXF-US-P4-0009@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1319,
+        "charEnd": 1334,
+        "quote": "Sodium benzoate",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "NXF-US-P4-0009::Sucralose",
+      "unitId": "NXF-US-P4-0009",
+      "key": "Sucralose",
+      "splitCitation": {
+        "docId": "NXF-US-P4-0009",
+        "docVersion": "2.0",
+        "chunkId": "NXF-US-P4-0009@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1290,
+        "charEnd": 1299,
+        "quote": "Sucralose",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "NXF-US-P4-0009::Sweetener",
+      "unitId": "NXF-US-P4-0009",
+      "key": "Sweetener",
+      "splitCitation": {
+        "docId": "NXF-US-P4-0009",
+        "docVersion": "2.0",
+        "chunkId": "NXF-US-P4-0009@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1225,
+        "charEnd": 1234,
+        "quote": "Sweetener",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "RVS-US-P4-0015::Aspartame",
+      "unitId": "RVS-US-P4-0015",
+      "key": "Aspartame",
+      "splitCitation": {
+        "docId": "RVS-US-P4-0015",
+        "docVersion": "2.0",
+        "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1145,
+        "charEnd": 1154,
+        "quote": "Aspartame",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "RVS-US-P4-0015::Calcium silicate",
+      "unitId": "RVS-US-P4-0015",
+      "key": "Calcium silicate",
+      "splitCitation": {
+        "docId": "RVS-US-P4-0015",
+        "docVersion": "2.0",
+        "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1477,
+        "charEnd": 1493,
+        "quote": "Calcium silicate",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "RVS-US-P4-0015::Colloidal silicon dioxide",
+      "unitId": "RVS-US-P4-0015",
+      "key": "Colloidal silicon dioxide",
+      "splitCitation": {
+        "docId": "RVS-US-P4-0015",
+        "docVersion": "2.0",
+        "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1254,
+        "charEnd": 1279,
+        "quote": "Colloidal silicon dioxide",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "RVS-US-P4-0015::Crospovidone",
+      "unitId": "RVS-US-P4-0015",
+      "key": "Crospovidone",
+      "splitCitation": {
+        "docId": "RVS-US-P4-0015",
+        "docVersion": "2.0",
+        "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1084,
+        "charEnd": 1096,
+        "quote": "Crospovidone",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "RVS-US-P4-0015::Disintegrant / binder",
+      "unitId": "RVS-US-P4-0015",
+      "key": "Disintegrant / binder",
+      "splitCitation": {
+        "docId": "RVS-US-P4-0015",
+        "docVersion": "2.0",
+        "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1384,
+        "charEnd": 1405,
+        "quote": "Disintegrant / binder",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "RVS-US-P4-0015::Iron oxide red",
+      "unitId": "RVS-US-P4-0015",
+      "key": "Iron oxide red",
+      "splitCitation": {
+        "docId": "RVS-US-P4-0015",
+        "docVersion": "2.0",
+        "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1524,
+        "charEnd": 1538,
+        "quote": "Iron oxide red",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "RVS-US-P4-0015::Magnesium stearate",
+      "unitId": "RVS-US-P4-0015",
+      "key": "Magnesium stearate",
+      "splitCitation": {
+        "docId": "RVS-US-P4-0015",
+        "docVersion": "2.0",
+        "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1310,
+        "charEnd": 1328,
+        "quote": "Magnesium stearate",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "RVS-US-P4-0015::Mannitol",
+      "unitId": "RVS-US-P4-0015",
+      "key": "Mannitol",
+      "splitCitation": {
+        "docId": "RVS-US-P4-0015",
+        "docVersion": "2.0",
+        "chunkId": "RVS-US-P4-0015@2.0#p1.c2",
+        "page": 1,
+        "charStart": 930,
+        "charEnd": 938,
+        "quote": "Mannitol",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "RVS-US-P4-0015::Microcrystalline cellulose",
+      "unitId": "RVS-US-P4-0015",
+      "key": "Microcrystalline cellulose",
+      "splitCitation": {
+        "docId": "RVS-US-P4-0015",
+        "docVersion": "2.0",
+        "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1002,
+        "charEnd": 1028,
+        "quote": "Microcrystalline cellulose",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "RVS-US-P4-0015::Peppermint flavour",
+      "unitId": "RVS-US-P4-0015",
+      "key": "Peppermint flavour",
+      "splitCitation": {
+        "docId": "RVS-US-P4-0015",
+        "docVersion": "2.0",
+        "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1187,
+        "charEnd": 1205,
+        "quote": "Peppermint flavour",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "TLV-EU-P4-0000::Colloidal silicon dioxide",
+      "unitId": "TLV-EU-P4-0000",
+      "key": "Colloidal silicon dioxide",
+      "splitCitation": {
+        "docId": "TLV-EU-P4-0000",
+        "docVersion": "1.0",
+        "chunkId": "TLV-EU-P4-0000@1.0#p1.c3",
+        "page": 1,
+        "charStart": 1193,
+        "charEnd": 1218,
+        "quote": "Colloidal silicon dioxide",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "TLV-EU-P4-0000::Croscarmellose sodium",
+      "unitId": "TLV-EU-P4-0000",
+      "key": "Croscarmellose sodium",
+      "splitCitation": {
+        "docId": "TLV-EU-P4-0000",
+        "docVersion": "1.0",
+        "chunkId": "TLV-EU-P4-0000@1.0#p1.c3",
+        "page": 1,
+        "charStart": 1076,
+        "charEnd": 1097,
+        "quote": "Croscarmellose sodium",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "TLV-EU-P4-0000::Lactose monohydrate",
+      "unitId": "TLV-EU-P4-0000",
+      "key": "Lactose monohydrate",
+      "splitCitation": {
+        "docId": "TLV-EU-P4-0000",
+        "docVersion": "1.0",
+        "chunkId": "TLV-EU-P4-0000@1.0#p1.c3",
+        "page": 1,
+        "charStart": 1013,
+        "charEnd": 1032,
+        "quote": "Lactose monohydrate",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "TLV-EU-P4-0000::Magnesium stearate",
+      "unitId": "TLV-EU-P4-0000",
+      "key": "Magnesium stearate",
+      "splitCitation": {
+        "docId": "TLV-EU-P4-0000",
+        "docVersion": "1.0",
+        "chunkId": "TLV-EU-P4-0000@1.0#p1.c3",
+        "page": 1,
+        "charStart": 1250,
+        "charEnd": 1268,
+        "quote": "Magnesium stearate",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "TLV-EU-P4-0000::Microcrystalline cellulose",
+      "unitId": "TLV-EU-P4-0000",
+      "key": "Microcrystalline cellulose",
+      "splitCitation": {
+        "docId": "TLV-EU-P4-0000",
+        "docVersion": "1.0",
+        "chunkId": "TLV-EU-P4-0000@1.0#p1.c3",
+        "page": 1,
+        "charStart": 894,
+        "charEnd": 920,
+        "quote": "Microcrystalline cellulose",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "TLV-EU-P4-0000::Sodium lauryl sulfate",
+      "unitId": "TLV-EU-P4-0000",
+      "key": "Sodium lauryl sulfate",
+      "splitCitation": {
+        "docId": "TLV-EU-P4-0000",
+        "docVersion": "1.0",
+        "chunkId": "TLV-EU-P4-0000@1.0#p1.c3",
+        "page": 1,
+        "charStart": 1134,
+        "charEnd": 1155,
+        "quote": "Sodium lauryl sulfate",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "TLV-US-P4-0001::Colloidal silicon dioxide",
+      "unitId": "TLV-US-P4-0001",
+      "key": "Colloidal silicon dioxide",
+      "splitCitation": {
+        "docId": "TLV-US-P4-0001",
+        "docVersion": "1.0",
+        "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+        "page": 1,
+        "charStart": 1187,
+        "charEnd": 1212,
+        "quote": "Colloidal silicon dioxide",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "TLV-US-P4-0001::Croscarmellose sodium",
+      "unitId": "TLV-US-P4-0001",
+      "key": "Croscarmellose sodium",
+      "splitCitation": {
+        "docId": "TLV-US-P4-0001",
+        "docVersion": "1.0",
+        "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+        "page": 1,
+        "charStart": 1070,
+        "charEnd": 1091,
+        "quote": "Croscarmellose sodium",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "TLV-US-P4-0001::Lactose monohydrate",
+      "unitId": "TLV-US-P4-0001",
+      "key": "Lactose monohydrate",
+      "splitCitation": {
+        "docId": "TLV-US-P4-0001",
+        "docVersion": "1.0",
+        "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+        "page": 1,
+        "charStart": 1007,
+        "charEnd": 1026,
+        "quote": "Lactose monohydrate",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "TLV-US-P4-0001::Magnesium stearate",
+      "unitId": "TLV-US-P4-0001",
+      "key": "Magnesium stearate",
+      "splitCitation": {
+        "docId": "TLV-US-P4-0001",
+        "docVersion": "1.0",
+        "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+        "page": 1,
+        "charStart": 1244,
+        "charEnd": 1262,
+        "quote": "Magnesium stearate",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "TLV-US-P4-0001::Microcrystalline cellulose",
+      "unitId": "TLV-US-P4-0001",
+      "key": "Microcrystalline cellulose",
+      "splitCitation": {
+        "docId": "TLV-US-P4-0001",
+        "docVersion": "1.0",
+        "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+        "page": 1,
+        "charStart": 888,
+        "charEnd": 914,
+        "quote": "Microcrystalline cellulose",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "TLV-US-P4-0001::Sodium lauryl sulfate",
+      "unitId": "TLV-US-P4-0001",
+      "key": "Sodium lauryl sulfate",
+      "splitCitation": {
+        "docId": "TLV-US-P4-0001",
+        "docVersion": "1.0",
+        "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+        "page": 1,
+        "charStart": 1128,
+        "charEnd": 1149,
+        "quote": "Sodium lauryl sulfate",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "ZPR-EU-P4-0000::Crospovidone",
+      "unitId": "ZPR-EU-P4-0000",
+      "key": "Crospovidone",
+      "splitCitation": {
+        "docId": "ZPR-EU-P4-0000",
+        "docVersion": "1.0",
+        "chunkId": "ZPR-EU-P4-0000@1.0#p1.c3",
+        "page": 1,
+        "charStart": 1231,
+        "charEnd": 1243,
+        "quote": "Crospovidone",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "ZPR-EU-P4-0000::Film former",
+      "unitId": "ZPR-EU-P4-0000",
+      "key": "Film former",
+      "splitCitation": {
+        "docId": "ZPR-EU-P4-0000",
+        "docVersion": "1.0",
+        "chunkId": "ZPR-EU-P4-0000@1.0#p1.c3",
+        "page": 1,
+        "charStart": 1444,
+        "charEnd": 1455,
+        "quote": "Film former",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "ZPR-EU-P4-0000::Hypromellose",
+      "unitId": "ZPR-EU-P4-0000",
+      "key": "Hypromellose",
+      "splitCitation": {
+        "docId": "ZPR-EU-P4-0000",
+        "docVersion": "1.0",
+        "chunkId": "ZPR-EU-P4-0000@1.0#p1.c3",
+        "page": 1,
+        "charStart": 1135,
+        "charEnd": 1147,
+        "quote": "Hypromellose",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "ZPR-EU-P4-0000::Macrogol 3350",
+      "unitId": "ZPR-EU-P4-0000",
+      "key": "Macrogol 3350",
+      "splitCitation": {
+        "docId": "ZPR-EU-P4-0000",
+        "docVersion": "1.0",
+        "chunkId": "ZPR-EU-P4-0000@1.0#p1.c3",
+        "page": 1,
+        "charStart": 1521,
+        "charEnd": 1534,
+        "quote": "Macrogol 3350",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "ZPR-EU-P4-0000::Mannitol",
+      "unitId": "ZPR-EU-P4-0000",
+      "key": "Mannitol",
+      "splitCitation": {
+        "docId": "ZPR-EU-P4-0000",
+        "docVersion": "1.0",
+        "chunkId": "ZPR-EU-P4-0000@1.0#p1.c3",
+        "page": 1,
+        "charStart": 930,
+        "charEnd": 938,
+        "quote": "Mannitol",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "ZPR-EU-P4-0000::Microcrystalline cellulose",
+      "unitId": "ZPR-EU-P4-0000",
+      "key": "Microcrystalline cellulose",
+      "splitCitation": {
+        "docId": "ZPR-EU-P4-0000",
+        "docVersion": "1.0",
+        "chunkId": "ZPR-EU-P4-0000@1.0#p1.c3",
+        "page": 1,
+        "charStart": 1026,
+        "charEnd": 1052,
+        "quote": "Microcrystalline cellulose",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "ZPR-EU-P4-0000::Sodium stearyl fumarate",
+      "unitId": "ZPR-EU-P4-0000",
+      "key": "Sodium stearyl fumarate",
+      "splitCitation": {
+        "docId": "ZPR-EU-P4-0000",
+        "docVersion": "1.0",
+        "chunkId": "ZPR-EU-P4-0000@1.0#p1.c3",
+        "page": 1,
+        "charStart": 1287,
+        "charEnd": 1310,
+        "quote": "Sodium stearyl fumarate",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "ZPR-EU-P4-0000::Talc",
+      "unitId": "ZPR-EU-P4-0000",
+      "key": "Talc",
+      "splitCitation": {
+        "docId": "ZPR-EU-P4-0000",
+        "docVersion": "1.0",
+        "chunkId": "ZPR-EU-P4-0000@1.0#p1.c3",
+        "page": 1,
+        "charStart": 1343,
+        "charEnd": 1347,
+        "quote": "Talc",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "ZPR-US-P4-0010::Crospovidone",
+      "unitId": "ZPR-US-P4-0010",
+      "key": "Crospovidone",
+      "splitCitation": {
+        "docId": "ZPR-US-P4-0010",
+        "docVersion": "2.0",
+        "chunkId": "ZPR-US-P4-0010@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1223,
+        "charEnd": 1235,
+        "quote": "Crospovidone",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "ZPR-US-P4-0010::Film former",
+      "unitId": "ZPR-US-P4-0010",
+      "key": "Film former",
+      "splitCitation": {
+        "docId": "ZPR-US-P4-0010",
+        "docVersion": "2.0",
+        "chunkId": "ZPR-US-P4-0010@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1441,
+        "charEnd": 1452,
+        "quote": "Film former",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "ZPR-US-P4-0010::Hypromellose",
+      "unitId": "ZPR-US-P4-0010",
+      "key": "Hypromellose",
+      "splitCitation": {
+        "docId": "ZPR-US-P4-0010",
+        "docVersion": "2.0",
+        "chunkId": "ZPR-US-P4-0010@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1129,
+        "charEnd": 1141,
+        "quote": "Hypromellose",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "ZPR-US-P4-0010::Macrogol 3350",
+      "unitId": "ZPR-US-P4-0010",
+      "key": "Macrogol 3350",
+      "splitCitation": {
+        "docId": "ZPR-US-P4-0010",
+        "docVersion": "2.0",
+        "chunkId": "ZPR-US-P4-0010@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1518,
+        "charEnd": 1531,
+        "quote": "Macrogol 3350",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "ZPR-US-P4-0010::Mannitol",
+      "unitId": "ZPR-US-P4-0010",
+      "key": "Mannitol",
+      "splitCitation": {
+        "docId": "ZPR-US-P4-0010",
+        "docVersion": "2.0",
+        "chunkId": "ZPR-US-P4-0010@2.0#p1.c3",
+        "page": 1,
+        "charStart": 924,
+        "charEnd": 932,
+        "quote": "Mannitol",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "ZPR-US-P4-0010::Microcrystalline cellulose",
+      "unitId": "ZPR-US-P4-0010",
+      "key": "Microcrystalline cellulose",
+      "splitCitation": {
+        "docId": "ZPR-US-P4-0010",
+        "docVersion": "2.0",
+        "chunkId": "ZPR-US-P4-0010@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1020,
+        "charEnd": 1046,
+        "quote": "Microcrystalline cellulose",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "ZPR-US-P4-0010::Sodium stearyl fumarate",
+      "unitId": "ZPR-US-P4-0010",
+      "key": "Sodium stearyl fumarate",
+      "splitCitation": {
+        "docId": "ZPR-US-P4-0010",
+        "docVersion": "2.0",
+        "chunkId": "ZPR-US-P4-0010@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1279,
+        "charEnd": 1302,
+        "quote": "Sodium stearyl fumarate",
+        "verified": true
+      }
+    },
+    {
+      "rowId": "ZPR-US-P4-0010::Talc",
+      "unitId": "ZPR-US-P4-0010",
+      "key": "Talc",
+      "splitCitation": {
+        "docId": "ZPR-US-P4-0010",
+        "docVersion": "2.0",
+        "chunkId": "ZPR-US-P4-0010@2.0#p1.c3",
+        "page": 1,
+        "charStart": 1335,
+        "charEnd": 1339,
+        "quote": "Talc",
+        "verified": true
+      }
+    }
+  ],
+  "splitCells": {
+    "NXF-US-P4-0009": {
+      "value": {
+        "items": [
+          "Purified water",
+          "Glycerin",
+          "Propylene glycol",
+          "Sweetener",
+          "Sucralose",
+          "Sodium benzoate",
+          "Citric acid monohydrate",
+          "Polysorbate 80",
+          "Cherry flavour 501044"
+        ]
+      },
+      "status": "ok",
+      "citations": [
+        {
+          "docId": "NXF-US-P4-0009",
+          "docVersion": "2.0",
+          "chunkId": "NXF-US-P4-0009@2.0#p1.c2",
+          "page": 1,
+          "charStart": 918,
+          "charEnd": 932,
+          "quote": "Purified water",
+          "verified": true
+        },
+        {
+          "docId": "NXF-US-P4-0009",
+          "docVersion": "2.0",
+          "chunkId": "NXF-US-P4-0009@2.0#p1.c2",
+          "page": 1,
+          "charStart": 970,
+          "charEnd": 978,
+          "quote": "Glycerin",
+          "verified": true
+        },
+        {
+          "docId": "NXF-US-P4-0009",
+          "docVersion": "2.0",
+          "chunkId": "NXF-US-P4-0009@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1100,
+          "charEnd": 1116,
+          "quote": "Propylene glycol",
+          "verified": true
+        },
+        {
+          "docId": "NXF-US-P4-0009",
+          "docVersion": "2.0",
+          "chunkId": "NXF-US-P4-0009@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1225,
+          "charEnd": 1234,
+          "quote": "Sweetener",
+          "verified": true
+        },
+        {
+          "docId": "NXF-US-P4-0009",
+          "docVersion": "2.0",
+          "chunkId": "NXF-US-P4-0009@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1290,
+          "charEnd": 1299,
+          "quote": "Sucralose",
+          "verified": true
+        },
+        {
+          "docId": "NXF-US-P4-0009",
+          "docVersion": "2.0",
+          "chunkId": "NXF-US-P4-0009@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1319,
+          "charEnd": 1334,
+          "quote": "Sodium benzoate",
+          "verified": true
+        },
+        {
+          "docId": "NXF-US-P4-0009",
+          "docVersion": "2.0",
+          "chunkId": "NXF-US-P4-0009@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1368,
+          "charEnd": 1391,
+          "quote": "Citric acid monohydrate",
+          "verified": true
+        },
+        {
+          "docId": "NXF-US-P4-0009",
+          "docVersion": "2.0",
+          "chunkId": "NXF-US-P4-0009@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1421,
+          "charEnd": 1435,
+          "quote": "Polysorbate 80",
+          "verified": true
+        },
+        {
+          "docId": "NXF-US-P4-0009",
+          "docVersion": "2.0",
+          "chunkId": "NXF-US-P4-0009@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1458,
+          "charEnd": 1479,
+          "quote": "Cherry flavour 501044",
+          "verified": true
+        }
+      ],
+      "tier": "small",
+      "tokensUsed": 1807
+    },
+    "RVS-US-P4-0015": {
+      "value": {
+        "items": [
+          "Mannitol",
+          "Microcrystalline cellulose",
+          "Crospovidone",
+          "Aspartame",
+          "Peppermint flavour",
+          "Colloidal silicon dioxide",
+          "Magnesium stearate",
+          "Disintegrant / binder",
+          "Calcium silicate",
+          "Iron oxide red"
+        ]
+      },
+      "status": "ok",
+      "citations": [
+        {
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "chunkId": "RVS-US-P4-0015@2.0#p1.c2",
+          "page": 1,
+          "charStart": 930,
+          "charEnd": 938,
+          "quote": "Mannitol",
+          "verified": true
+        },
+        {
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1002,
+          "charEnd": 1028,
+          "quote": "Microcrystalline cellulose",
+          "verified": true
+        },
+        {
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1084,
+          "charEnd": 1096,
+          "quote": "Crospovidone",
+          "verified": true
+        },
+        {
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1145,
+          "charEnd": 1154,
+          "quote": "Aspartame",
+          "verified": true
+        },
+        {
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1187,
+          "charEnd": 1205,
+          "quote": "Peppermint flavour",
+          "verified": true
+        },
+        {
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1254,
+          "charEnd": 1279,
+          "quote": "Colloidal silicon dioxide",
+          "verified": true
+        },
+        {
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1310,
+          "charEnd": 1328,
+          "quote": "Magnesium stearate",
+          "verified": true
+        },
+        {
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1384,
+          "charEnd": 1405,
+          "quote": "Disintegrant / binder",
+          "verified": true
+        },
+        {
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1477,
+          "charEnd": 1493,
+          "quote": "Calcium silicate",
+          "verified": true
+        },
+        {
+          "docId": "RVS-US-P4-0015",
+          "docVersion": "2.0",
+          "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1524,
+          "charEnd": 1538,
+          "quote": "Iron oxide red",
+          "verified": true
+        }
+      ],
+      "tier": "small",
+      "tokensUsed": 1688
+    },
+    "TLV-EU-P4-0000": {
+      "value": {
+        "items": [
+          "Microcrystalline cellulose",
+          "Lactose monohydrate",
+          "Croscarmellose sodium",
+          "Sodium lauryl sulfate",
+          "Colloidal silicon dioxide",
+          "Magnesium stearate"
+        ]
+      },
+      "status": "ok",
+      "citations": [
+        {
+          "docId": "TLV-EU-P4-0000",
+          "docVersion": "1.0",
+          "chunkId": "TLV-EU-P4-0000@1.0#p1.c3",
+          "page": 1,
+          "charStart": 894,
+          "charEnd": 920,
+          "quote": "Microcrystalline cellulose",
+          "verified": true
+        },
+        {
+          "docId": "TLV-EU-P4-0000",
+          "docVersion": "1.0",
+          "chunkId": "TLV-EU-P4-0000@1.0#p1.c3",
+          "page": 1,
+          "charStart": 1013,
+          "charEnd": 1032,
+          "quote": "Lactose monohydrate",
+          "verified": true
+        },
+        {
+          "docId": "TLV-EU-P4-0000",
+          "docVersion": "1.0",
+          "chunkId": "TLV-EU-P4-0000@1.0#p1.c3",
+          "page": 1,
+          "charStart": 1076,
+          "charEnd": 1097,
+          "quote": "Croscarmellose sodium",
+          "verified": true
+        },
+        {
+          "docId": "TLV-EU-P4-0000",
+          "docVersion": "1.0",
+          "chunkId": "TLV-EU-P4-0000@1.0#p1.c3",
+          "page": 1,
+          "charStart": 1134,
+          "charEnd": 1155,
+          "quote": "Sodium lauryl sulfate",
+          "verified": true
+        },
+        {
+          "docId": "TLV-EU-P4-0000",
+          "docVersion": "1.0",
+          "chunkId": "TLV-EU-P4-0000@1.0#p1.c3",
+          "page": 1,
+          "charStart": 1193,
+          "charEnd": 1218,
+          "quote": "Colloidal silicon dioxide",
+          "verified": true
+        },
+        {
+          "docId": "TLV-EU-P4-0000",
+          "docVersion": "1.0",
+          "chunkId": "TLV-EU-P4-0000@1.0#p1.c3",
+          "page": 1,
+          "charStart": 1250,
+          "charEnd": 1268,
+          "quote": "Magnesium stearate",
+          "verified": true
+        }
+      ],
+      "tier": "small",
+      "tokensUsed": 1625
+    },
+    "TLV-US-P4-0001": {
+      "value": {
+        "items": [
+          "Microcrystalline cellulose",
+          "Lactose monohydrate",
+          "Croscarmellose sodium",
+          "Sodium lauryl sulfate",
+          "Colloidal silicon dioxide",
+          "Magnesium stearate"
+        ]
+      },
+      "status": "ok",
+      "citations": [
+        {
+          "docId": "TLV-US-P4-0001",
+          "docVersion": "1.0",
+          "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+          "page": 1,
+          "charStart": 888,
+          "charEnd": 914,
+          "quote": "Microcrystalline cellulose",
+          "verified": true
+        },
+        {
+          "docId": "TLV-US-P4-0001",
+          "docVersion": "1.0",
+          "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+          "page": 1,
+          "charStart": 1007,
+          "charEnd": 1026,
+          "quote": "Lactose monohydrate",
+          "verified": true
+        },
+        {
+          "docId": "TLV-US-P4-0001",
+          "docVersion": "1.0",
+          "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+          "page": 1,
+          "charStart": 1070,
+          "charEnd": 1091,
+          "quote": "Croscarmellose sodium",
+          "verified": true
+        },
+        {
+          "docId": "TLV-US-P4-0001",
+          "docVersion": "1.0",
+          "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+          "page": 1,
+          "charStart": 1128,
+          "charEnd": 1149,
+          "quote": "Sodium lauryl sulfate",
+          "verified": true
+        },
+        {
+          "docId": "TLV-US-P4-0001",
+          "docVersion": "1.0",
+          "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+          "page": 1,
+          "charStart": 1187,
+          "charEnd": 1212,
+          "quote": "Colloidal silicon dioxide",
+          "verified": true
+        },
+        {
+          "docId": "TLV-US-P4-0001",
+          "docVersion": "1.0",
+          "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+          "page": 1,
+          "charStart": 1244,
+          "charEnd": 1262,
+          "quote": "Magnesium stearate",
+          "verified": true
+        }
+      ],
+      "tier": "small",
+      "tokensUsed": 1612
+    },
+    "ZPR-EU-P4-0000": {
+      "value": {
+        "items": [
+          "Mannitol",
+          "Microcrystalline cellulose",
+          "Hypromellose",
+          "Crospovidone",
+          "Sodium stearyl fumarate",
+          "Talc",
+          "Film former",
+          "Macrogol 3350"
+        ]
+      },
+      "status": "ok",
+      "citations": [
+        {
+          "docId": "ZPR-EU-P4-0000",
+          "docVersion": "1.0",
+          "chunkId": "ZPR-EU-P4-0000@1.0#p1.c3",
+          "page": 1,
+          "charStart": 930,
+          "charEnd": 938,
+          "quote": "Mannitol",
+          "verified": true
+        },
+        {
+          "docId": "ZPR-EU-P4-0000",
+          "docVersion": "1.0",
+          "chunkId": "ZPR-EU-P4-0000@1.0#p1.c3",
+          "page": 1,
+          "charStart": 1026,
+          "charEnd": 1052,
+          "quote": "Microcrystalline cellulose",
+          "verified": true
+        },
+        {
+          "docId": "ZPR-EU-P4-0000",
+          "docVersion": "1.0",
+          "chunkId": "ZPR-EU-P4-0000@1.0#p1.c3",
+          "page": 1,
+          "charStart": 1135,
+          "charEnd": 1147,
+          "quote": "Hypromellose",
+          "verified": true
+        },
+        {
+          "docId": "ZPR-EU-P4-0000",
+          "docVersion": "1.0",
+          "chunkId": "ZPR-EU-P4-0000@1.0#p1.c3",
+          "page": 1,
+          "charStart": 1231,
+          "charEnd": 1243,
+          "quote": "Crospovidone",
+          "verified": true
+        },
+        {
+          "docId": "ZPR-EU-P4-0000",
+          "docVersion": "1.0",
+          "chunkId": "ZPR-EU-P4-0000@1.0#p1.c3",
+          "page": 1,
+          "charStart": 1287,
+          "charEnd": 1310,
+          "quote": "Sodium stearyl fumarate",
+          "verified": true
+        },
+        {
+          "docId": "ZPR-EU-P4-0000",
+          "docVersion": "1.0",
+          "chunkId": "ZPR-EU-P4-0000@1.0#p1.c3",
+          "page": 1,
+          "charStart": 1343,
+          "charEnd": 1347,
+          "quote": "Talc",
+          "verified": true
+        },
+        {
+          "docId": "ZPR-EU-P4-0000",
+          "docVersion": "1.0",
+          "chunkId": "ZPR-EU-P4-0000@1.0#p1.c3",
+          "page": 1,
+          "charStart": 1444,
+          "charEnd": 1455,
+          "quote": "Film former",
+          "verified": true
+        },
+        {
+          "docId": "ZPR-EU-P4-0000",
+          "docVersion": "1.0",
+          "chunkId": "ZPR-EU-P4-0000@1.0#p1.c3",
+          "page": 1,
+          "charStart": 1521,
+          "charEnd": 1534,
+          "quote": "Macrogol 3350",
+          "verified": true
+        }
+      ],
+      "tier": "small",
+      "tokensUsed": 1630
+    },
+    "ZPR-US-P4-0010": {
+      "value": {
+        "items": [
+          "Mannitol",
+          "Microcrystalline cellulose",
+          "Hypromellose",
+          "Crospovidone",
+          "Sodium stearyl fumarate",
+          "Talc",
+          "Film former",
+          "Macrogol 3350"
+        ]
+      },
+      "status": "ok",
+      "citations": [
+        {
+          "docId": "ZPR-US-P4-0010",
+          "docVersion": "2.0",
+          "chunkId": "ZPR-US-P4-0010@2.0#p1.c3",
+          "page": 1,
+          "charStart": 924,
+          "charEnd": 932,
+          "quote": "Mannitol",
+          "verified": true
+        },
+        {
+          "docId": "ZPR-US-P4-0010",
+          "docVersion": "2.0",
+          "chunkId": "ZPR-US-P4-0010@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1020,
+          "charEnd": 1046,
+          "quote": "Microcrystalline cellulose",
+          "verified": true
+        },
+        {
+          "docId": "ZPR-US-P4-0010",
+          "docVersion": "2.0",
+          "chunkId": "ZPR-US-P4-0010@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1129,
+          "charEnd": 1141,
+          "quote": "Hypromellose",
+          "verified": true
+        },
+        {
+          "docId": "ZPR-US-P4-0010",
+          "docVersion": "2.0",
+          "chunkId": "ZPR-US-P4-0010@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1223,
+          "charEnd": 1235,
+          "quote": "Crospovidone",
+          "verified": true
+        },
+        {
+          "docId": "ZPR-US-P4-0010",
+          "docVersion": "2.0",
+          "chunkId": "ZPR-US-P4-0010@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1279,
+          "charEnd": 1302,
+          "quote": "Sodium stearyl fumarate",
+          "verified": true
+        },
+        {
+          "docId": "ZPR-US-P4-0010",
+          "docVersion": "2.0",
+          "chunkId": "ZPR-US-P4-0010@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1335,
+          "charEnd": 1339,
+          "quote": "Talc",
+          "verified": true
+        },
+        {
+          "docId": "ZPR-US-P4-0010",
+          "docVersion": "2.0",
+          "chunkId": "ZPR-US-P4-0010@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1441,
+          "charEnd": 1452,
+          "quote": "Film former",
+          "verified": true
+        },
+        {
+          "docId": "ZPR-US-P4-0010",
+          "docVersion": "2.0",
+          "chunkId": "ZPR-US-P4-0010@2.0#p1.c3",
+          "page": 1,
+          "charStart": 1518,
+          "charEnd": 1531,
+          "quote": "Macrogol 3350",
+          "verified": true
+        }
+      ],
+      "tier": "small",
+      "tokensUsed": 1630
+    }
+  },
+  "cells": {
+    "NXF-US-P4-0009::Cherry flavour 501044": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for cherry flavour 501044 is Natural and artificial flavour; supplier specification;"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "NXF-US-P4-0009",
+            "docVersion": "2.0",
+            "chunkId": "NXF-US-P4-0009@2.0#p2.c5",
+            "page": 2,
+            "charStart": 4355,
+            "charEnd": 4459,
+            "quote": "The grade specified for cherry flavour 501044 is Natural and artificial flavour; supplier specification;",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1807
+      }
+    },
+    "NXF-US-P4-0009::Citric acid monohydrate": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for citric acid monohydrate is USP / Ph. Eur."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "NXF-US-P4-0009",
+            "docVersion": "2.0",
+            "chunkId": "NXF-US-P4-0009@2.0#p2.c4",
+            "page": 2,
+            "charStart": 3910,
+            "charEnd": 3975,
+            "quote": "The grade specified for citric acid monohydrate is USP / Ph. Eur.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1807
+      }
+    },
+    "NXF-US-P4-0009::Glycerin": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for glycerin is USP; diethylene glycol and ethylene glycol each not more than 0.10%, tested on every lot."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "NXF-US-P4-0009",
+            "docVersion": "2.0",
+            "chunkId": "NXF-US-P4-0009@2.0#p2.c1",
+            "page": 2,
+            "charStart": 2183,
+            "charEnd": 2308,
+            "quote": "The grade specified for glycerin is USP; diethylene glycol and ethylene glycol each not more than 0.10%, tested on every lot.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1807
+      }
+    },
+    "NXF-US-P4-0009::Polysorbate 80": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for polysorbate 80 is NF."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "NXF-US-P4-0009",
+            "docVersion": "2.0",
+            "chunkId": "NXF-US-P4-0009@2.0#p2.c4",
+            "page": 2,
+            "charStart": 4117,
+            "charEnd": 4162,
+            "quote": "The grade specified for polysorbate 80 is NF.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1807
+      }
+    },
+    "NXF-US-P4-0009::Propylene glycol": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for propylene glycol is USP; diethylene glycol and ethylene glycol each not more than 0.10%, tested on every lot."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "NXF-US-P4-0009",
+            "docVersion": "2.0",
+            "chunkId": "NXF-US-P4-0009@2.0#p2.c2",
+            "page": 2,
+            "charStart": 2711,
+            "charEnd": 2844,
+            "quote": "The grade specified for propylene glycol is USP; diethylene glycol and ethylene glycol each not more than 0.10%, tested on every lot.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1807
+      }
+    },
+    "NXF-US-P4-0009::Purified water": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for purified water is USP / Ph. Eur."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "NXF-US-P4-0009",
+            "docVersion": "2.0",
+            "chunkId": "NXF-US-P4-0009@2.0#p1.c4",
+            "page": 1,
+            "charStart": 1859,
+            "charEnd": 1915,
+            "quote": "The grade specified for purified water is USP / Ph. Eur.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1807
+      }
+    },
+    "NXF-US-P4-0009::Sodium benzoate": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for sodium benzoate is NF / Ph. Eur."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "NXF-US-P4-0009",
+            "docVersion": "2.0",
+            "chunkId": "NXF-US-P4-0009@2.0#p2.c3",
+            "page": 2,
+            "charStart": 3681,
+            "charEnd": 3737,
+            "quote": "The grade specified for sodium benzoate is NF / Ph. Eur.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1807
+      }
+    },
+    "NXF-US-P4-0009::Sucralose": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for sucralose is NF."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "NXF-US-P4-0009",
+            "docVersion": "2.0",
+            "chunkId": "NXF-US-P4-0009@2.0#p2.c3",
+            "page": 2,
+            "charStart": 3503,
+            "charEnd": 3543,
+            "quote": "The grade specified for sucralose is NF.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1807
+      }
+    },
+    "RVS-US-P4-0015::Aspartame": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for aspartame is NF / Ph. Eur."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "RVS-US-P4-0015",
+            "docVersion": "2.0",
+            "chunkId": "RVS-US-P4-0015@2.0#p2.c1",
+            "page": 2,
+            "charStart": 2744,
+            "charEnd": 2794,
+            "quote": "The grade specified for aspartame is NF / Ph. Eur.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1688
+      }
+    },
+    "RVS-US-P4-0015::Calcium silicate": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for calcium silicate is NF."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "RVS-US-P4-0015",
+            "docVersion": "2.0",
+            "chunkId": "RVS-US-P4-0015@2.0#p2.c3",
+            "page": 2,
+            "charStart": 3945,
+            "charEnd": 3992,
+            "quote": "The grade specified for calcium silicate is NF.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1688
+      }
+    },
+    "RVS-US-P4-0015::Colloidal silicon dioxide": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for colloidal silicon dioxide is NF / Ph. Eur."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "RVS-US-P4-0015",
+            "docVersion": "2.0",
+            "chunkId": "RVS-US-P4-0015@2.0#p2.c2",
+            "page": 2,
+            "charStart": 3158,
+            "charEnd": 3224,
+            "quote": "The grade specified for colloidal silicon dioxide is NF / Ph. Eur.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1688
+      }
+    },
+    "NXF-US-P4-0009::Sweetener": {
+      "grade": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: NXF-US-P4-0009 v2.0 (all 3 pages).",
+        "tier": "frontier",
+        "tokensUsed": 3614
+      }
+    },
+    "RVS-US-P4-0015::Crospovidone": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for crospovidone is NF / Ph. Eur.;"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "RVS-US-P4-0015",
+            "docVersion": "2.0",
+            "chunkId": "RVS-US-P4-0015@2.0#p2.c1",
+            "page": 2,
+            "charStart": 2459,
+            "charEnd": 2513,
+            "quote": "The grade specified for crospovidone is NF / Ph. Eur.;",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1688
+      }
+    },
+    "RVS-US-P4-0015::Disintegrant / binder": {
+      "grade": {
+        "value": {
+          "text": "Disintegrant / binder 10.0 mg NF / JP; grade LH-11"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "RVS-US-P4-0015",
+            "docVersion": "2.0",
+            "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+            "page": 1,
+            "charStart": 1384,
+            "charEnd": 1434,
+            "quote": "Disintegrant / binder 10.0 mg NF / JP; grade LH-11",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1688
+      }
+    },
+    "RVS-US-P4-0015::Iron oxide red": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for iron oxide red is NF;"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "RVS-US-P4-0015",
+            "docVersion": "2.0",
+            "chunkId": "RVS-US-P4-0015@2.0#p2.c3",
+            "page": 2,
+            "charStart": 4136,
+            "charEnd": 4181,
+            "quote": "The grade specified for iron oxide red is NF;",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1688
+      }
+    },
+    "RVS-US-P4-0015::Magnesium stearate": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for magnesium stearate is NF / Ph. Eur.; vegetable origin only."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "RVS-US-P4-0015",
+            "docVersion": "2.0",
+            "chunkId": "RVS-US-P4-0015@2.0#p2.c2",
+            "page": 2,
+            "charStart": 3383,
+            "charEnd": 3466,
+            "quote": "The grade specified for magnesium stearate is NF / Ph. Eur.; vegetable origin only.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1688
+      }
+    },
+    "RVS-US-P4-0015::Mannitol": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for mannitol is USP / Ph. Eur.; spray-dried (Pearlitol 200 SD)."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "RVS-US-P4-0015",
+            "docVersion": "2.0",
+            "chunkId": "RVS-US-P4-0015@2.0#p1.c4",
+            "page": 1,
+            "charStart": 1854,
+            "charEnd": 1937,
+            "quote": "The grade specified for mannitol is USP / Ph. Eur.; spray-dried (Pearlitol 200 SD).",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1688
+      }
+    },
+    "RVS-US-P4-0015::Microcrystalline cellulose": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 102."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "RVS-US-P4-0015",
+            "docVersion": "2.0",
+            "chunkId": "RVS-US-P4-0015@2.0#p1.c5",
+            "page": 1,
+            "charStart": 2130,
+            "charEnd": 2223,
+            "quote": "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 102.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1688
+      }
+    },
+    "RVS-US-P4-0015::Peppermint flavour": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for peppermint flavour is Natural peppermint flavour;"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "RVS-US-P4-0015",
+            "docVersion": "2.0",
+            "chunkId": "RVS-US-P4-0015@2.0#p2.c1",
+            "page": 2,
+            "charStart": 2942,
+            "charEnd": 3015,
+            "quote": "The grade specified for peppermint flavour is Natural peppermint flavour;",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1688
+      }
+    },
+    "TLV-EU-P4-0000::Colloidal silicon dioxide": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for colloidal silicon dioxide is NF / Ph. Eur."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "TLV-EU-P4-0000",
+            "docVersion": "1.0",
+            "chunkId": "TLV-EU-P4-0000@1.0#p2.c2",
+            "page": 2,
+            "charStart": 3459,
+            "charEnd": 3525,
+            "quote": "The grade specified for colloidal silicon dioxide is NF / Ph. Eur.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1625
+      }
+    },
+    "TLV-EU-P4-0000::Croscarmellose sodium": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for croscarmellose sodium is NF / Ph. Eur."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "TLV-EU-P4-0000",
+            "docVersion": "1.0",
+            "chunkId": "TLV-EU-P4-0000@1.0#p2.c1",
+            "page": 2,
+            "charStart": 2763,
+            "charEnd": 2825,
+            "quote": "The grade specified for croscarmellose sodium is NF / Ph. Eur.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1625
+      }
+    },
+    "TLV-EU-P4-0000::Lactose monohydrate": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for lactose monohydrate is NF / Ph. Eur.; spray-dried."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "TLV-EU-P4-0000",
+            "docVersion": "1.0",
+            "chunkId": "TLV-EU-P4-0000@1.0#p1.c5",
+            "page": 1,
+            "charStart": 2104,
+            "charEnd": 2178,
+            "quote": "The grade specified for lactose monohydrate is NF / Ph. Eur.; spray-dried.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1625
+      }
+    },
+    "TLV-EU-P4-0000::Magnesium stearate": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for magnesium stearate is Ph. Eur. / NF; vegetable origin only."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "TLV-EU-P4-0000",
+            "docVersion": "1.0",
+            "chunkId": "TLV-EU-P4-0000@1.0#p2.c2",
+            "page": 2,
+            "charStart": 3787,
+            "charEnd": 3870,
+            "quote": "The grade specified for magnesium stearate is Ph. Eur. / NF; vegetable origin only.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1625
+      }
+    },
+    "TLV-EU-P4-0000::Microcrystalline cellulose": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 102 (nominal median 100 µm)."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "TLV-EU-P4-0000",
+            "docVersion": "1.0",
+            "chunkId": "TLV-EU-P4-0000@1.0#p1.c4",
+            "page": 1,
+            "charStart": 1621,
+            "charEnd": 1738,
+            "quote": "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 102 (nominal median 100 µm).",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1625
+      }
+    },
+    "TLV-EU-P4-0000::Sodium lauryl sulfate": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for sodium lauryl sulfate is NF / Ph. Eur."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "TLV-EU-P4-0000",
+            "docVersion": "1.0",
+            "chunkId": "TLV-EU-P4-0000@1.0#p2.c1",
+            "page": 2,
+            "charStart": 3113,
+            "charEnd": 3175,
+            "quote": "The grade specified for sodium lauryl sulfate is NF / Ph. Eur.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1625
+      }
+    },
+    "TLV-US-P4-0001::Colloidal silicon dioxide": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for colloidal silicon dioxide is NF / Ph. Eur."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "TLV-US-P4-0001",
+            "docVersion": "1.0",
+            "chunkId": "TLV-US-P4-0001@1.0#p2.c3",
+            "page": 2,
+            "charStart": 3430,
+            "charEnd": 3496,
+            "quote": "The grade specified for colloidal silicon dioxide is NF / Ph. Eur.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1612
+      }
+    },
+    "TLV-US-P4-0001::Croscarmellose sodium": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for croscarmellose sodium is NF / Ph. Eur."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "TLV-US-P4-0001",
+            "docVersion": "1.0",
+            "chunkId": "TLV-US-P4-0001@1.0#p2.c2",
+            "page": 2,
+            "charStart": 2734,
+            "charEnd": 2796,
+            "quote": "The grade specified for croscarmellose sodium is NF / Ph. Eur.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1612
+      }
+    },
+    "TLV-US-P4-0001::Lactose monohydrate": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for lactose monohydrate is NF / Ph. Eur.; spray-dried."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "TLV-US-P4-0001",
+            "docVersion": "1.0",
+            "chunkId": "TLV-US-P4-0001@1.0#p2.c1",
+            "page": 2,
+            "charStart": 2158,
+            "charEnd": 2232,
+            "quote": "The grade specified for lactose monohydrate is NF / Ph. Eur.; spray-dried.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1612
+      }
+    },
+    "TLV-US-P4-0001::Magnesium stearate": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for magnesium stearate is NF / Ph. Eur."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "TLV-US-P4-0001",
+            "docVersion": "1.0",
+            "chunkId": "TLV-US-P4-0001@1.0#p2.c3",
+            "page": 2,
+            "charStart": 3758,
+            "charEnd": 3817,
+            "quote": "The grade specified for magnesium stearate is NF / Ph. Eur.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1612
+      }
+    },
+    "TLV-US-P4-0001::Microcrystalline cellulose": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 102 (nominal median 100 µm)."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "TLV-US-P4-0001",
+            "docVersion": "1.0",
+            "chunkId": "TLV-US-P4-0001@1.0#p1.c4",
+            "page": 1,
+            "charStart": 1592,
+            "charEnd": 1709,
+            "quote": "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 102 (nominal median 100 µm).",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1612
+      }
+    },
+    "TLV-US-P4-0001::Sodium lauryl sulfate": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for sodium lauryl sulfate is NF / Ph. Eur."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "TLV-US-P4-0001",
+            "docVersion": "1.0",
+            "chunkId": "TLV-US-P4-0001@1.0#p2.c2",
+            "page": 2,
+            "charStart": 3084,
+            "charEnd": 3146,
+            "quote": "The grade specified for sodium lauryl sulfate is NF / Ph. Eur.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1612
+      }
+    },
+    "ZPR-EU-P4-0000::Crospovidone": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for crospovidone is NF / Ph. Eur.;"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "ZPR-EU-P4-0000",
+            "docVersion": "1.0",
+            "chunkId": "ZPR-EU-P4-0000@1.0#p2.c1",
+            "page": 2,
+            "charStart": 2994,
+            "charEnd": 3048,
+            "quote": "The grade specified for crospovidone is NF / Ph. Eur.;",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1630
+      }
+    },
+    "ZPR-EU-P4-0000::Hypromellose": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for hypromellose is USP / Ph. Eur.; substitution type 2910, nominal viscosity 3–6 mPa·s."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "ZPR-EU-P4-0000",
+            "docVersion": "1.0",
+            "chunkId": "ZPR-EU-P4-0000@1.0#p2.c1",
+            "page": 2,
+            "charStart": 2656,
+            "charEnd": 2764,
+            "quote": "The grade specified for hypromellose is USP / Ph. Eur.; substitution type 2910, nominal viscosity 3–6 mPa·s.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1630
+      }
+    },
+    "ZPR-EU-P4-0000::Macrogol 3350": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for macrogol 3350 is NF / Ph. Eur.; macrogol 3350."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "ZPR-EU-P4-0000",
+            "docVersion": "1.0",
+            "chunkId": "ZPR-EU-P4-0000@1.0#p2.c3",
+            "page": 2,
+            "charStart": 4050,
+            "charEnd": 4120,
+            "quote": "The grade specified for macrogol 3350 is NF / Ph. Eur.; macrogol 3350.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1630
+      }
+    },
+    "ZPR-EU-P4-0000::Mannitol": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for mannitol is USP / Ph. Eur.; crystalline, direct-compression grade (Pearlitol 160C)."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "ZPR-EU-P4-0000",
+            "docVersion": "1.0",
+            "chunkId": "ZPR-EU-P4-0000@1.0#p1.c4",
+            "page": 1,
+            "charStart": 1862,
+            "charEnd": 1969,
+            "quote": "The grade specified for mannitol is USP / Ph. Eur.; crystalline, direct-compression grade (Pearlitol 160C).",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1630
+      }
+    },
+    "ZPR-EU-P4-0000::Film former": {
+      "grade": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: ZPR-EU-P4-0000 v1.0 (all 2 pages).",
+        "tier": "frontier",
+        "tokensUsed": 3260
+      }
+    },
+    "ZPR-EU-P4-0000::Microcrystalline cellulose": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 101 (nominal median 50 µm)."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "ZPR-EU-P4-0000",
+            "docVersion": "1.0",
+            "chunkId": "ZPR-EU-P4-0000@1.0#p1.c5",
+            "page": 1,
+            "charStart": 2244,
+            "charEnd": 2360,
+            "quote": "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 101 (nominal median 50 µm).",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1630
+      }
+    },
+    "ZPR-EU-P4-0000::Sodium stearyl fumarate": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for sodium stearyl fumarate is NF / Ph. Eur."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "ZPR-EU-P4-0000",
+            "docVersion": "1.0",
+            "chunkId": "ZPR-EU-P4-0000@1.0#p2.c2",
+            "page": 2,
+            "charStart": 3253,
+            "charEnd": 3317,
+            "quote": "The grade specified for sodium stearyl fumarate is NF / Ph. Eur.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1630
+      }
+    },
+    "ZPR-EU-P4-0000::Talc": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for talc is Ph. Eur.; free from asbestos per Ph. Eur. monograph 0438."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "ZPR-EU-P4-0000",
+            "docVersion": "1.0",
+            "chunkId": "ZPR-EU-P4-0000@1.0#p2.c2",
+            "page": 2,
+            "charStart": 3503,
+            "charEnd": 3592,
+            "quote": "The grade specified for talc is Ph. Eur.; free from asbestos per Ph. Eur. monograph 0438.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1630
+      }
+    },
+    "ZPR-US-P4-0010::Crospovidone": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for crospovidone is NF / Ph. Eur.;"
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "ZPR-US-P4-0010",
+            "docVersion": "2.0",
+            "chunkId": "ZPR-US-P4-0010@2.0#p2.c2",
+            "page": 2,
+            "charStart": 2989,
+            "charEnd": 3043,
+            "quote": "The grade specified for crospovidone is NF / Ph. Eur.;",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1630
+      }
+    },
+    "ZPR-US-P4-0010::Hypromellose": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for hypromellose is USP / Ph. Eur.; substitution type 2910, nominal viscosity 5 mPa·s."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "ZPR-US-P4-0010",
+            "docVersion": "2.0",
+            "chunkId": "ZPR-US-P4-0010@2.0#p2.c1",
+            "page": 2,
+            "charStart": 2653,
+            "charEnd": 2759,
+            "quote": "The grade specified for hypromellose is USP / Ph. Eur.; substitution type 2910, nominal viscosity 5 mPa·s.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1630
+      }
+    },
+    "ZPR-US-P4-0010::Macrogol 3350": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for macrogol 3350 is NF / Ph. Eur.; macrogol 3350."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "ZPR-US-P4-0010",
+            "docVersion": "2.0",
+            "chunkId": "ZPR-US-P4-0010@2.0#p2.c4",
+            "page": 2,
+            "charStart": 4050,
+            "charEnd": 4120,
+            "quote": "The grade specified for macrogol 3350 is NF / Ph. Eur.; macrogol 3350.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1630
+      }
+    },
+    "ZPR-US-P4-0010::Mannitol": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for mannitol is USP / Ph. Eur.; crystalline, direct-compression grade (Pearlitol 160C)."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "ZPR-US-P4-0010",
+            "docVersion": "2.0",
+            "chunkId": "ZPR-US-P4-0010@2.0#p1.c4",
+            "page": 1,
+            "charStart": 1859,
+            "charEnd": 1966,
+            "quote": "The grade specified for mannitol is USP / Ph. Eur.; crystalline, direct-compression grade (Pearlitol 160C).",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1630
+      }
+    },
+    "ZPR-US-P4-0010::Film former": {
+      "grade": {
+        "value": null,
+        "status": "not_found",
+        "citations": [],
+        "searchedScope": "Read in full: ZPR-US-P4-0010 v2.0 (all 2 pages).",
+        "tier": "frontier",
+        "tokensUsed": 3260
+      }
+    },
+    "ZPR-US-P4-0010::Microcrystalline cellulose": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 101 (nominal median 50 µm)."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "ZPR-US-P4-0010",
+            "docVersion": "2.0",
+            "chunkId": "ZPR-US-P4-0010@2.0#p2.c1",
+            "page": 2,
+            "charStart": 2324,
+            "charEnd": 2440,
+            "quote": "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 101 (nominal median 50 µm).",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1630
+      }
+    },
+    "ZPR-US-P4-0010::Sodium stearyl fumarate": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for sodium stearyl fumarate is NF / Ph. Eur."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "ZPR-US-P4-0010",
+            "docVersion": "2.0",
+            "chunkId": "ZPR-US-P4-0010@2.0#p2.c2",
+            "page": 2,
+            "charStart": 3248,
+            "charEnd": 3312,
+            "quote": "The grade specified for sodium stearyl fumarate is NF / Ph. Eur.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1630
+      }
+    },
+    "ZPR-US-P4-0010::Talc": {
+      "grade": {
+        "value": {
+          "text": "The grade specified for talc is USP; absence of asbestos confirmed per the USP Talc monograph."
+        },
+        "status": "ok",
+        "citations": [
+          {
+            "docId": "ZPR-US-P4-0010",
+            "docVersion": "2.0",
+            "chunkId": "ZPR-US-P4-0010@2.0#p2.c3",
+            "page": 2,
+            "charStart": 3498,
+            "charEnd": 3592,
+            "quote": "The grade specified for talc is USP; absence of asbestos confirmed per the USP Talc monograph.",
+            "verified": true
+          }
+        ],
+        "tier": "small",
+        "tokensUsed": 1630
+      }
+    }
+  },
+  "jobs": [
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "NXF-US-P4-0009",
+      "questionId": "excipients",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "f786a077d1beba00e63c99921761c37e6865d21753342cdc2f6f1da247033d73"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "RVS-US-P4-0015",
+      "questionId": "excipients",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "a057c350f98e5563e357df83bfe12b15515aa11859f77c40d30ea8e265d78c02"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "TLV-EU-P4-0000",
+      "questionId": "excipients",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "a88dbab3b0f4a474eb1306e0b255aa01a529c9f9361ade3f597db36377e33d37"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "TLV-US-P4-0001",
+      "questionId": "excipients",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "0406bb5e398d13ae8d2577ac33ffc9a5bcf05449f4a73b858fd63661d73b4803"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "ZPR-EU-P4-0000",
+      "questionId": "excipients",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "73de788ffd0550e43ec1c5d7508a4baca5ad860d6a44a33ae4e04273f7acc219"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "ZPR-US-P4-0010",
+      "questionId": "excipients",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "b00c3ce4d74e3af1e700a238594c90e4082cce24b22f79dc6faeb234f345d9a9"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "NXF-US-P4-0009::Cherry flavour 501044",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "aa665b8f346aa80198f21dc7d29e9267845421849b32bc212e94ebd6ffb943f9"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "NXF-US-P4-0009::Citric acid monohydrate",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "543f2035995c401dc0d4a08feebc3e2e734c3e5937b5f336ff2da5b328454b7c"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "NXF-US-P4-0009::Glycerin",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "fe7feaa929e737ef3956ebf41e7ac5a4c451fe7619fa3cf3138b686895a89388"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "NXF-US-P4-0009::Polysorbate 80",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "bd933f33a3bb6a018853873793a5bb24a027921bfdc1dd3f836d350dd8d83ede"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "NXF-US-P4-0009::Propylene glycol",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "b988a156c8a8de101f603e4beaf268876b308ed616182215f6b516e6e0348e76"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "NXF-US-P4-0009::Purified water",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "1baf4910a8865527ce0b41a9e629716bc0e52ac2c361d955ccefaa6508356383"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "NXF-US-P4-0009::Sodium benzoate",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "e4d7be8be596f0e869916f0b85579835d656d0dde1150147d0177a37953e8d86"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "NXF-US-P4-0009::Sucralose",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "d8d878efefffe6cc4531eb3b1ba31c813da090b29e3a4660cbc8ad14d98e82dc"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "RVS-US-P4-0015::Aspartame",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "80f90f2d445e99239a135e2ac62b36cc62855faf00023b1d2fa98753eb3efb42"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "RVS-US-P4-0015::Calcium silicate",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "612d1d63b4df85c364e183e6983f02a09b4eacb5ca78d72d7220aeea9b008e5a"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "RVS-US-P4-0015::Colloidal silicon dioxide",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "a326998c4068a5d930452b61cf067ae3c650a758b5fcf7641fe1d729519da35a"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "NXF-US-P4-0009::Sweetener",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "5e6f09f6c63e82afa8e9ec5edc49973eb990b237f30594955ab0eab6cf4631f4",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "RVS-US-P4-0015::Crospovidone",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "b5d35f7577d9d1145a045ce79f4fecf0f7a619e340d75b164147a274246ffc55"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "RVS-US-P4-0015::Disintegrant / binder",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "36aa276c75519f45383ee0e1b98a10c079813b732296a92bd5e3dd3564febe3e"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "RVS-US-P4-0015::Iron oxide red",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "1e86fcc7fa4ab48b214e1b280fc7bd744d321adb12dcac2012f784379993ee8d"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "RVS-US-P4-0015::Magnesium stearate",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "d3644d65d8185474286a739eea44408dfb6f64eb024844e59496c85a0f908a2b"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "RVS-US-P4-0015::Mannitol",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "4fe3a2fa5c50f26b1529ed71d5079604fd01c20a7422e0d93d144ed7ca3d4e29"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "RVS-US-P4-0015::Microcrystalline cellulose",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "d446e1b35797c40676db149f8176b67a6c597f38cb976992d674fc74f413c5cf"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "RVS-US-P4-0015::Peppermint flavour",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "62d34a9cc6748d07b5fcf0fd620f6132d50a4ba52a0d40e342936d019c3dc136"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "TLV-EU-P4-0000::Colloidal silicon dioxide",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "7fecea7b11c2c568e2c8bd65d0e669912361eccf5ee2d107d34efe851358c668"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "TLV-EU-P4-0000::Croscarmellose sodium",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "185d5e5b806ecd06e6da05cf4e4a141fd098e8b0339f5bc1e73b2f66c9473339"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "TLV-EU-P4-0000::Lactose monohydrate",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "30b593b921784ea69068bab8a3c22964b225fc079dd4104eaedc88cafd5affdc"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "TLV-EU-P4-0000::Magnesium stearate",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "7ac6371ff85483254c61bcddafc32ce425e71ae453421bb36703786301950dab"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "TLV-EU-P4-0000::Microcrystalline cellulose",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "b61146c82b7e38dad396811c744d35db28f69960c3f03cf323baf20668a68bd0"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "TLV-EU-P4-0000::Sodium lauryl sulfate",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "e7a747f4e1a1d446587250d924dc473601033b6f13ed806431a569cc76154e05"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "TLV-US-P4-0001::Colloidal silicon dioxide",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "b110cdfa49ac057b66714571e17144402c87abb4cbe61711f00992ce216040b1"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "TLV-US-P4-0001::Croscarmellose sodium",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "ed28277841395f0b40062fb366a312bd02fbb5d93b636330b5f43d19c7d632d1"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "TLV-US-P4-0001::Lactose monohydrate",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "745b9f1a3a187d8cd12d3aa05fe86b7fa579dac5f2e8f1cab8e07044d7182b76"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "TLV-US-P4-0001::Magnesium stearate",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "5ebed1e439570a2f099db74ba1f804f823f4084199565a217d4fbb4551fedd9d"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "TLV-US-P4-0001::Microcrystalline cellulose",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "4c015ccaccb71353debf1af80785c460ad0504942dd283949b0f87f68b996db4"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "TLV-US-P4-0001::Sodium lauryl sulfate",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "4e3b86ff7ce490b71d440bec87755a347a4f6ca1d288b729694ba21f1b552667"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "ZPR-EU-P4-0000::Crospovidone",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "c9497175241d61a33431d38c48eb3ac9bd9b8fa656e36a16d74cb58e4eb19436"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "ZPR-EU-P4-0000::Hypromellose",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "840efa95bd1575436891a7281d48e9541249ed31ade63ab9a431fdf75121d730"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "ZPR-EU-P4-0000::Macrogol 3350",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "aa70b356ab44a765c481741ed27a883e7c6bf1e2a657f1fd5c9ad3a207ab4f0b"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "ZPR-EU-P4-0000::Mannitol",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "a9950931abd1bc2e821242b57e7aae27819327e3764f4a91152f688ab7f146a7"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "ZPR-EU-P4-0000::Film former",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "708f2746dc7514213a0031b09d16c4deb0a82a58accde07ca4cc93acb214a610",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "ZPR-EU-P4-0000::Microcrystalline cellulose",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "123c84e04acaf2dbcf0c488fb99bc507a5aa45fd87338cfe54b62f54269bccef"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "ZPR-EU-P4-0000::Sodium stearyl fumarate",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "6621784e95d6b7edb239c7034bc91f9faf0b1cc753587fc6adcbb5db84500bfd"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "ZPR-EU-P4-0000::Talc",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "f310b0b932864a0b94092d560e5155f5cf9a1a911b1895c9bdbf6c38b772d8da"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "ZPR-US-P4-0010::Crospovidone",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "f07540ccb35cc72f1f5d58081d364de82d7ca3ee1d24b470ba2df479f81e6430"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "ZPR-US-P4-0010::Hypromellose",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "3455e252c3e2b30f60891022c2a8bfca732ec31119bcbc20a752e23fbefbbcf8"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "ZPR-US-P4-0010::Macrogol 3350",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "88192f88a0015d4662cab0dce56e9f644d7a5691f9dfdb2161f847c81c7d6ffd"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "ZPR-US-P4-0010::Mannitol",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "25aa2739f2dffe22b4d6bbfe1f8cca8130feac9feec962c2691b1b33e584060c"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "ZPR-US-P4-0010::Film former",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 2,
+      "cacheKey": "3e354a355623e6d5eeb420780a9222ca0408c03555e8789811629128775b7b48",
+      "failureKind": "absent"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "ZPR-US-P4-0010::Microcrystalline cellulose",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "b609e2f5928c57e3df9760f42736d26a69d56deaae3e1d6fb933a831c3a3d741"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "ZPR-US-P4-0010::Sodium stearyl fumarate",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "90543c2677a2ea894369fb45a83fd30fb327111eab1435b23ebb926652d358b1"
+    },
+    {
+      "runId": "8f2ee390-62d2-45d7-9a65-be22632e8da2",
+      "rowId": "ZPR-US-P4-0010::Talc",
+      "questionId": "grade",
+      "status": "done",
+      "attempts": 1,
+      "cacheKey": "763b4fa70d0f93d917f44d5e071b5d4e7b67a543ee3856d55d18859b1d4aed34"
+    }
+  ],
+  "attempts": {
+    "NXF-US-P4-0009|excipients": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1807,
+        "claimed": {
+          "found": true,
+          "value": [
+            "Purified water",
+            "Glycerin",
+            "Propylene glycol",
+            "Sweetener",
+            "Sucralose",
+            "Sodium benzoate",
+            "Citric acid monohydrate",
+            "Polysorbate 80",
+            "Cherry flavour 501044"
+          ],
+          "citations": [
+            {
+              "chunkId": "NXF-US-P4-0009@2.0#p1.c2",
+              "quote": "Purified water"
+            },
+            {
+              "chunkId": "NXF-US-P4-0009@2.0#p1.c2",
+              "quote": "Glycerin"
+            },
+            {
+              "chunkId": "NXF-US-P4-0009@2.0#p1.c3",
+              "quote": "Propylene glycol"
+            },
+            {
+              "chunkId": "NXF-US-P4-0009@2.0#p1.c3",
+              "quote": "Sweetener"
+            },
+            {
+              "chunkId": "NXF-US-P4-0009@2.0#p1.c3",
+              "quote": "Sucralose"
+            },
+            {
+              "chunkId": "NXF-US-P4-0009@2.0#p1.c3",
+              "quote": "Sodium benzoate"
+            },
+            {
+              "chunkId": "NXF-US-P4-0009@2.0#p1.c3",
+              "quote": "Citric acid monohydrate"
+            },
+            {
+              "chunkId": "NXF-US-P4-0009@2.0#p1.c3",
+              "quote": "Polysorbate 80"
+            },
+            {
+              "chunkId": "NXF-US-P4-0009@2.0#p1.c3",
+              "quote": "Cherry flavour 501044"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "RVS-US-P4-0015|excipients": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1688,
+        "claimed": {
+          "found": true,
+          "value": [
+            "Mannitol",
+            "Microcrystalline cellulose",
+            "Crospovidone",
+            "Aspartame",
+            "Peppermint flavour",
+            "Colloidal silicon dioxide",
+            "Magnesium stearate",
+            "Disintegrant / binder",
+            "Calcium silicate",
+            "Iron oxide red"
+          ],
+          "citations": [
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p1.c2",
+              "quote": "Mannitol"
+            },
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+              "quote": "Microcrystalline cellulose"
+            },
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+              "quote": "Crospovidone"
+            },
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+              "quote": "Aspartame"
+            },
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+              "quote": "Peppermint flavour"
+            },
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+              "quote": "Colloidal silicon dioxide"
+            },
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+              "quote": "Magnesium stearate"
+            },
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+              "quote": "Disintegrant / binder"
+            },
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+              "quote": "Calcium silicate"
+            },
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+              "quote": "Iron oxide red"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "TLV-EU-P4-0000|excipients": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1625,
+        "claimed": {
+          "found": true,
+          "value": [
+            "Microcrystalline cellulose",
+            "Lactose monohydrate",
+            "Croscarmellose sodium",
+            "Sodium lauryl sulfate",
+            "Colloidal silicon dioxide",
+            "Magnesium stearate"
+          ],
+          "citations": [
+            {
+              "chunkId": "TLV-EU-P4-0000@1.0#p1.c3",
+              "quote": "Microcrystalline cellulose"
+            },
+            {
+              "chunkId": "TLV-EU-P4-0000@1.0#p1.c3",
+              "quote": "Lactose monohydrate"
+            },
+            {
+              "chunkId": "TLV-EU-P4-0000@1.0#p1.c3",
+              "quote": "Croscarmellose sodium"
+            },
+            {
+              "chunkId": "TLV-EU-P4-0000@1.0#p1.c3",
+              "quote": "Sodium lauryl sulfate"
+            },
+            {
+              "chunkId": "TLV-EU-P4-0000@1.0#p1.c3",
+              "quote": "Colloidal silicon dioxide"
+            },
+            {
+              "chunkId": "TLV-EU-P4-0000@1.0#p1.c3",
+              "quote": "Magnesium stearate"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "TLV-US-P4-0001|excipients": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1612,
+        "claimed": {
+          "found": true,
+          "value": [
+            "Microcrystalline cellulose",
+            "Lactose monohydrate",
+            "Croscarmellose sodium",
+            "Sodium lauryl sulfate",
+            "Colloidal silicon dioxide",
+            "Magnesium stearate"
+          ],
+          "citations": [
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+              "quote": "Microcrystalline cellulose"
+            },
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+              "quote": "Lactose monohydrate"
+            },
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+              "quote": "Croscarmellose sodium"
+            },
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+              "quote": "Sodium lauryl sulfate"
+            },
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+              "quote": "Colloidal silicon dioxide"
+            },
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p1.c3",
+              "quote": "Magnesium stearate"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "ZPR-EU-P4-0000|excipients": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1630,
+        "claimed": {
+          "found": true,
+          "value": [
+            "Mannitol",
+            "Microcrystalline cellulose",
+            "Hypromellose",
+            "Crospovidone",
+            "Sodium stearyl fumarate",
+            "Talc",
+            "Film former",
+            "Macrogol 3350"
+          ],
+          "citations": [
+            {
+              "chunkId": "ZPR-EU-P4-0000@1.0#p1.c3",
+              "quote": "Mannitol"
+            },
+            {
+              "chunkId": "ZPR-EU-P4-0000@1.0#p1.c3",
+              "quote": "Microcrystalline cellulose"
+            },
+            {
+              "chunkId": "ZPR-EU-P4-0000@1.0#p1.c3",
+              "quote": "Hypromellose"
+            },
+            {
+              "chunkId": "ZPR-EU-P4-0000@1.0#p1.c3",
+              "quote": "Crospovidone"
+            },
+            {
+              "chunkId": "ZPR-EU-P4-0000@1.0#p1.c3",
+              "quote": "Sodium stearyl fumarate"
+            },
+            {
+              "chunkId": "ZPR-EU-P4-0000@1.0#p1.c3",
+              "quote": "Talc"
+            },
+            {
+              "chunkId": "ZPR-EU-P4-0000@1.0#p1.c3",
+              "quote": "Film former"
+            },
+            {
+              "chunkId": "ZPR-EU-P4-0000@1.0#p1.c3",
+              "quote": "Macrogol 3350"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "ZPR-US-P4-0010|excipients": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1630,
+        "claimed": {
+          "found": true,
+          "value": [
+            "Mannitol",
+            "Microcrystalline cellulose",
+            "Hypromellose",
+            "Crospovidone",
+            "Sodium stearyl fumarate",
+            "Talc",
+            "Film former",
+            "Macrogol 3350"
+          ],
+          "citations": [
+            {
+              "chunkId": "ZPR-US-P4-0010@2.0#p1.c3",
+              "quote": "Mannitol"
+            },
+            {
+              "chunkId": "ZPR-US-P4-0010@2.0#p1.c3",
+              "quote": "Microcrystalline cellulose"
+            },
+            {
+              "chunkId": "ZPR-US-P4-0010@2.0#p1.c3",
+              "quote": "Hypromellose"
+            },
+            {
+              "chunkId": "ZPR-US-P4-0010@2.0#p1.c3",
+              "quote": "Crospovidone"
+            },
+            {
+              "chunkId": "ZPR-US-P4-0010@2.0#p1.c3",
+              "quote": "Sodium stearyl fumarate"
+            },
+            {
+              "chunkId": "ZPR-US-P4-0010@2.0#p1.c3",
+              "quote": "Talc"
+            },
+            {
+              "chunkId": "ZPR-US-P4-0010@2.0#p1.c3",
+              "quote": "Film former"
+            },
+            {
+              "chunkId": "ZPR-US-P4-0010@2.0#p1.c3",
+              "quote": "Macrogol 3350"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "NXF-US-P4-0009::Cherry flavour 501044|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1807,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for cherry flavour 501044 is Natural and artificial flavour; supplier specification;",
+          "citations": [
+            {
+              "chunkId": "NXF-US-P4-0009@2.0#p2.c5",
+              "quote": "The grade specified for cherry flavour 501044 is Natural and artificial flavour; supplier specification;"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "NXF-US-P4-0009::Citric acid monohydrate|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1807,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for citric acid monohydrate is USP / Ph. Eur.",
+          "citations": [
+            {
+              "chunkId": "NXF-US-P4-0009@2.0#p2.c4",
+              "quote": "The grade specified for citric acid monohydrate is USP / Ph. Eur."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "NXF-US-P4-0009::Glycerin|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1807,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for glycerin is USP; diethylene glycol and ethylene glycol each not more than 0.10%, tested on every lot.",
+          "citations": [
+            {
+              "chunkId": "NXF-US-P4-0009@2.0#p2.c1",
+              "quote": "The grade specified for glycerin is USP; diethylene glycol and ethylene glycol each not more than 0.10%, tested on every lot."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "NXF-US-P4-0009::Polysorbate 80|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1807,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for polysorbate 80 is NF.",
+          "citations": [
+            {
+              "chunkId": "NXF-US-P4-0009@2.0#p2.c4",
+              "quote": "The grade specified for polysorbate 80 is NF."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "NXF-US-P4-0009::Propylene glycol|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1807,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for propylene glycol is USP; diethylene glycol and ethylene glycol each not more than 0.10%, tested on every lot.",
+          "citations": [
+            {
+              "chunkId": "NXF-US-P4-0009@2.0#p2.c2",
+              "quote": "The grade specified for propylene glycol is USP; diethylene glycol and ethylene glycol each not more than 0.10%, tested on every lot."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "NXF-US-P4-0009::Purified water|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1807,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for purified water is USP / Ph. Eur.",
+          "citations": [
+            {
+              "chunkId": "NXF-US-P4-0009@2.0#p1.c4",
+              "quote": "The grade specified for purified water is USP / Ph. Eur."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "NXF-US-P4-0009::Sodium benzoate|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1807,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for sodium benzoate is NF / Ph. Eur.",
+          "citations": [
+            {
+              "chunkId": "NXF-US-P4-0009@2.0#p2.c3",
+              "quote": "The grade specified for sodium benzoate is NF / Ph. Eur."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "NXF-US-P4-0009::Sucralose|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1807,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for sucralose is NF.",
+          "citations": [
+            {
+              "chunkId": "NXF-US-P4-0009@2.0#p2.c3",
+              "quote": "The grade specified for sucralose is NF."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "RVS-US-P4-0015::Aspartame|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1688,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for aspartame is NF / Ph. Eur.",
+          "citations": [
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p2.c1",
+              "quote": "The grade specified for aspartame is NF / Ph. Eur."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "RVS-US-P4-0015::Calcium silicate|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1688,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for calcium silicate is NF.",
+          "citations": [
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p2.c3",
+              "quote": "The grade specified for calcium silicate is NF."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "RVS-US-P4-0015::Colloidal silicon dioxide|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1688,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for colloidal silicon dioxide is NF / Ph. Eur.",
+          "citations": [
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p2.c2",
+              "quote": "The grade specified for colloidal silicon dioxide is NF / Ph. Eur."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "NXF-US-P4-0009::Sweetener|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1807,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 1807,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "RVS-US-P4-0015::Crospovidone|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1688,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for crospovidone is NF / Ph. Eur.;",
+          "citations": [
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p2.c1",
+              "quote": "The grade specified for crospovidone is NF / Ph. Eur.;"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "RVS-US-P4-0015::Disintegrant / binder|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1688,
+        "claimed": {
+          "found": true,
+          "value": "Disintegrant / binder 10.0 mg NF / JP; grade LH-11",
+          "citations": [
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p1.c3",
+              "quote": "Disintegrant / binder 10.0 mg NF / JP; grade LH-11"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "RVS-US-P4-0015::Iron oxide red|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1688,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for iron oxide red is NF;",
+          "citations": [
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p2.c3",
+              "quote": "The grade specified for iron oxide red is NF;"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "RVS-US-P4-0015::Magnesium stearate|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1688,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for magnesium stearate is NF / Ph. Eur.; vegetable origin only.",
+          "citations": [
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p2.c2",
+              "quote": "The grade specified for magnesium stearate is NF / Ph. Eur.; vegetable origin only."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "RVS-US-P4-0015::Mannitol|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1688,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for mannitol is USP / Ph. Eur.; spray-dried (Pearlitol 200 SD).",
+          "citations": [
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p1.c4",
+              "quote": "The grade specified for mannitol is USP / Ph. Eur.; spray-dried (Pearlitol 200 SD)."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "RVS-US-P4-0015::Microcrystalline cellulose|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1688,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 102.",
+          "citations": [
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p1.c5",
+              "quote": "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 102."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "RVS-US-P4-0015::Peppermint flavour|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1688,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for peppermint flavour is Natural peppermint flavour;",
+          "citations": [
+            {
+              "chunkId": "RVS-US-P4-0015@2.0#p2.c1",
+              "quote": "The grade specified for peppermint flavour is Natural peppermint flavour;"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "TLV-EU-P4-0000::Colloidal silicon dioxide|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1625,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for colloidal silicon dioxide is NF / Ph. Eur.",
+          "citations": [
+            {
+              "chunkId": "TLV-EU-P4-0000@1.0#p2.c2",
+              "quote": "The grade specified for colloidal silicon dioxide is NF / Ph. Eur."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "TLV-EU-P4-0000::Croscarmellose sodium|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1625,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for croscarmellose sodium is NF / Ph. Eur.",
+          "citations": [
+            {
+              "chunkId": "TLV-EU-P4-0000@1.0#p2.c1",
+              "quote": "The grade specified for croscarmellose sodium is NF / Ph. Eur."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "TLV-EU-P4-0000::Lactose monohydrate|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1625,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for lactose monohydrate is NF / Ph. Eur.; spray-dried.",
+          "citations": [
+            {
+              "chunkId": "TLV-EU-P4-0000@1.0#p1.c5",
+              "quote": "The grade specified for lactose monohydrate is NF / Ph. Eur.; spray-dried."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "TLV-EU-P4-0000::Magnesium stearate|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1625,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for magnesium stearate is Ph. Eur. / NF; vegetable origin only.",
+          "citations": [
+            {
+              "chunkId": "TLV-EU-P4-0000@1.0#p2.c2",
+              "quote": "The grade specified for magnesium stearate is Ph. Eur. / NF; vegetable origin only."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "TLV-EU-P4-0000::Microcrystalline cellulose|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1625,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 102 (nominal median 100 µm).",
+          "citations": [
+            {
+              "chunkId": "TLV-EU-P4-0000@1.0#p1.c4",
+              "quote": "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 102 (nominal median 100 µm)."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "TLV-EU-P4-0000::Sodium lauryl sulfate|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1625,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for sodium lauryl sulfate is NF / Ph. Eur.",
+          "citations": [
+            {
+              "chunkId": "TLV-EU-P4-0000@1.0#p2.c1",
+              "quote": "The grade specified for sodium lauryl sulfate is NF / Ph. Eur."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "TLV-US-P4-0001::Colloidal silicon dioxide|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1612,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for colloidal silicon dioxide is NF / Ph. Eur.",
+          "citations": [
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p2.c3",
+              "quote": "The grade specified for colloidal silicon dioxide is NF / Ph. Eur."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "TLV-US-P4-0001::Croscarmellose sodium|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1612,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for croscarmellose sodium is NF / Ph. Eur.",
+          "citations": [
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p2.c2",
+              "quote": "The grade specified for croscarmellose sodium is NF / Ph. Eur."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "TLV-US-P4-0001::Lactose monohydrate|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1612,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for lactose monohydrate is NF / Ph. Eur.; spray-dried.",
+          "citations": [
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p2.c1",
+              "quote": "The grade specified for lactose monohydrate is NF / Ph. Eur.; spray-dried."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "TLV-US-P4-0001::Magnesium stearate|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1612,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for magnesium stearate is NF / Ph. Eur.",
+          "citations": [
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p2.c3",
+              "quote": "The grade specified for magnesium stearate is NF / Ph. Eur."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "TLV-US-P4-0001::Microcrystalline cellulose|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1612,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 102 (nominal median 100 µm).",
+          "citations": [
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p1.c4",
+              "quote": "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 102 (nominal median 100 µm)."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "TLV-US-P4-0001::Sodium lauryl sulfate|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1612,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for sodium lauryl sulfate is NF / Ph. Eur.",
+          "citations": [
+            {
+              "chunkId": "TLV-US-P4-0001@1.0#p2.c2",
+              "quote": "The grade specified for sodium lauryl sulfate is NF / Ph. Eur."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "ZPR-EU-P4-0000::Crospovidone|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1630,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for crospovidone is NF / Ph. Eur.;",
+          "citations": [
+            {
+              "chunkId": "ZPR-EU-P4-0000@1.0#p2.c1",
+              "quote": "The grade specified for crospovidone is NF / Ph. Eur.;"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "ZPR-EU-P4-0000::Hypromellose|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1630,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for hypromellose is USP / Ph. Eur.; substitution type 2910, nominal viscosity 3–6 mPa·s.",
+          "citations": [
+            {
+              "chunkId": "ZPR-EU-P4-0000@1.0#p2.c1",
+              "quote": "The grade specified for hypromellose is USP / Ph. Eur.; substitution type 2910, nominal viscosity 3–6 mPa·s."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "ZPR-EU-P4-0000::Macrogol 3350|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1630,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for macrogol 3350 is NF / Ph. Eur.; macrogol 3350.",
+          "citations": [
+            {
+              "chunkId": "ZPR-EU-P4-0000@1.0#p2.c3",
+              "quote": "The grade specified for macrogol 3350 is NF / Ph. Eur.; macrogol 3350."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "ZPR-EU-P4-0000::Mannitol|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1630,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for mannitol is USP / Ph. Eur.; crystalline, direct-compression grade (Pearlitol 160C).",
+          "citations": [
+            {
+              "chunkId": "ZPR-EU-P4-0000@1.0#p1.c4",
+              "quote": "The grade specified for mannitol is USP / Ph. Eur.; crystalline, direct-compression grade (Pearlitol 160C)."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "ZPR-EU-P4-0000::Film former|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1630,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 1630,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "ZPR-EU-P4-0000::Microcrystalline cellulose|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1630,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 101 (nominal median 50 µm).",
+          "citations": [
+            {
+              "chunkId": "ZPR-EU-P4-0000@1.0#p1.c5",
+              "quote": "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 101 (nominal median 50 µm)."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "ZPR-EU-P4-0000::Sodium stearyl fumarate|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1630,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for sodium stearyl fumarate is NF / Ph. Eur.",
+          "citations": [
+            {
+              "chunkId": "ZPR-EU-P4-0000@1.0#p2.c2",
+              "quote": "The grade specified for sodium stearyl fumarate is NF / Ph. Eur."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "ZPR-EU-P4-0000::Talc|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1630,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for talc is Ph. Eur.; free from asbestos per Ph. Eur. monograph 0438.",
+          "citations": [
+            {
+              "chunkId": "ZPR-EU-P4-0000@1.0#p2.c2",
+              "quote": "The grade specified for talc is Ph. Eur.; free from asbestos per Ph. Eur. monograph 0438."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "ZPR-US-P4-0010::Crospovidone|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1630,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for crospovidone is NF / Ph. Eur.;",
+          "citations": [
+            {
+              "chunkId": "ZPR-US-P4-0010@2.0#p2.c2",
+              "quote": "The grade specified for crospovidone is NF / Ph. Eur.;"
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "ZPR-US-P4-0010::Hypromellose|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1630,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for hypromellose is USP / Ph. Eur.; substitution type 2910, nominal viscosity 5 mPa·s.",
+          "citations": [
+            {
+              "chunkId": "ZPR-US-P4-0010@2.0#p2.c1",
+              "quote": "The grade specified for hypromellose is USP / Ph. Eur.; substitution type 2910, nominal viscosity 5 mPa·s."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "ZPR-US-P4-0010::Macrogol 3350|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1630,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for macrogol 3350 is NF / Ph. Eur.; macrogol 3350.",
+          "citations": [
+            {
+              "chunkId": "ZPR-US-P4-0010@2.0#p2.c4",
+              "quote": "The grade specified for macrogol 3350 is NF / Ph. Eur.; macrogol 3350."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "ZPR-US-P4-0010::Mannitol|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1630,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for mannitol is USP / Ph. Eur.; crystalline, direct-compression grade (Pearlitol 160C).",
+          "citations": [
+            {
+              "chunkId": "ZPR-US-P4-0010@2.0#p1.c4",
+              "quote": "The grade specified for mannitol is USP / Ph. Eur.; crystalline, direct-compression grade (Pearlitol 160C)."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "ZPR-US-P4-0010::Film former|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1630,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      },
+      {
+        "tier": "frontier",
+        "model": "mock-frontier",
+        "tokensUsed": 1630,
+        "claimed": {
+          "found": false,
+          "value": null,
+          "citations": []
+        },
+        "outcome": "not_found",
+        "reasons": []
+      }
+    ],
+    "ZPR-US-P4-0010::Microcrystalline cellulose|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1630,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 101 (nominal median 50 µm).",
+          "citations": [
+            {
+              "chunkId": "ZPR-US-P4-0010@2.0#p2.c1",
+              "quote": "The grade specified for microcrystalline cellulose is NF / Ph. Eur.; particle-size grade 101 (nominal median 50 µm)."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "ZPR-US-P4-0010::Sodium stearyl fumarate|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1630,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for sodium stearyl fumarate is NF / Ph. Eur.",
+          "citations": [
+            {
+              "chunkId": "ZPR-US-P4-0010@2.0#p2.c2",
+              "quote": "The grade specified for sodium stearyl fumarate is NF / Ph. Eur."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ],
+    "ZPR-US-P4-0010::Talc|grade": [
+      {
+        "tier": "small",
+        "model": "mock-small",
+        "tokensUsed": 1630,
+        "claimed": {
+          "found": true,
+          "value": "The grade specified for talc is USP; absence of asbestos confirmed per the USP Talc monograph.",
+          "citations": [
+            {
+              "chunkId": "ZPR-US-P4-0010@2.0#p2.c3",
+              "quote": "The grade specified for talc is USP; absence of asbestos confirmed per the USP Talc monograph."
+            }
+          ]
+        },
+        "outcome": "ok",
+        "reasons": []
+      }
+    ]
+  }
+}

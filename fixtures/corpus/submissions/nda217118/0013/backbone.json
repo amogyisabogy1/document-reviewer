@@ -1,0 +1,14 @@
+{
+  "application": "NDA 217118",
+  "sequence": "0013",
+  "leaves": [
+    {
+      "leafId": "L-RVS-US-P41-002-DEL",
+      "operation": "delete",
+      "modifiedLeafId": "L-RVS-US-P41-002",
+      "section": "3.2.P.4.1",
+      "title": "Specifications (Excipients)",
+      "href": null
+    }
+  ]
+}
