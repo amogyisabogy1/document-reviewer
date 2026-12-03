@@ -3,7 +3,6 @@ import { Button, Card, Classes, H3, HTMLTable, NonIdealState, Spinner, Tag } fro
 import { useEffect, useState } from "react";
 import { api, href, type ReviewItem } from "./api.ts";
 import { DeleteReview } from "./DeleteReview.tsx";
-import { modelLabel } from "./labels.ts";
 
 const docCount = (i: ReviewItem["instance"]) => {
   const d = i.documents;
@@ -48,7 +47,7 @@ export function ReviewsList() {
                   {summary && summary.flagged === 0 && summary.overdue === 0 && <Tag intent="success" minimal>nothing flagged</Tag>}
                   {!summary && !running && <Tag minimal>not run</Tag>}
                 </td>
-                <td>{lastRun ? <>{new Date(lastRun.startedAt).toLocaleString()} <span className={Classes.TEXT_MUTED}>{modelLabel(lastRun.model).replace(/ \(.*/, "")}</span></> : <span className={Classes.TEXT_MUTED}>Never</span>}</td>
+                <td>{lastRun ? <>{new Date(lastRun.startedAt).toLocaleString()}</> : <span className={Classes.TEXT_MUTED}>Never</span>}</td>
                 <td onClick={(e) => e.stopPropagation()}>{!running && <DeleteReview small id={i.id} name={i.name} onDeleted={load} />}</td>
               </tr>
             ))}
